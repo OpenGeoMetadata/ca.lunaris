@@ -1,0 +1,47 @@
+{
+  "dcat_bbox": "ENVELOPE(-144.0, -52.0, 84.0, 41.0)",
+  "dcat_keyword_sm": [
+    "Hydrogeology",
+    "Eau souterraine",
+    "Utilisation de l'eau souterraine",
+    "Hydrogéologie",
+    "Groundwater",
+    "Groundwater usage"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_alternative_sm": [
+    "Utilisation de l'eau souterraine, Programme géoscientifique des eaux souterraines"
+  ],
+  "dct_creator_sm": [
+    "Francois Letourneau."
+  ],
+  "dct_description_sm": [
+    "The amount of groundwater exploited is estimated in m³/year. Groundwater usages are classified in four categories: agricultural, industrial, domestic and energy. Typically, groundwater usage should be represented as a series of sub-polygons or points fitting inside the boundary of the hydrogeological unit. The scope and method used to estimate the amount of water are described in the metadata associated with the dataset. The dataset identifies the main usages for the hydrogeological unit. It features numbers and percentages describing groundwater usages for a predetermined scope. The groundwater usage is frequently compiled by municipalities or counties. It could then be possible to display the usage by superimposing a series of pie charts depicting the groundwater usages over multiples administrative areas.",
+    "La quantité d'eau souterraine exploitée est estimée en m³/an. Les utilisations de l'eau souterraines sont divisées en quatre catégories: agricole, industrielle, domestique et énergétique. En général, l'utilisation de l'eau souterraine est représentée comme un ensemble de sous-polygones ou de points localisés à l'intérieur de la limite de l'unité hydrogéologique. L'échelle spatiale et la méthode employée pour estimer les quantités d'eau sont décrites dans le fichier des métadonnées associé au jeu de données. Le jeu de données identifie les utilisations principales de l'eau souterraines à travers l'unité hydrogéologique. Il intègre les nombres et pourcentages décrivant l'utilisation de l'eau pour une échelle spatiale prédéterminée. L'utilisation de l'eau souterraine est fréquemment compilée par les municipalités ou comtés. Il est ensuite possible d'utiliser les diagrammes circulaires pour illustrer l'utilisation de l'eau souterraine des multiples domaines administratifs."
+  ],
+  "dct_identifier_sm": [
+    "https://open.canada.ca/data/en/dataset/f7b14dc0-d30a-1628-d90e-cc2867c88d2d"
+  ],
+  "dct_issued_s": "2014-10-01",
+  "dct_publisher_sm": [
+    "Natural Resources Canada | Ressources naturelles Canada"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://open.canada.ca/data/en/dataset/f7b14dc0-d30a-1628-d90e-cc2867c88d2d\"}",
+  "dct_rights_sm": [
+    "Open Government Licence - Canada\nhttps://open.canada.ca/en/open-government-licence-canada"
+  ],
+  "dct_subject_sm": [
+    "form_descriptors",
+    "nature_and_environment",
+    "science_and_technology"
+  ],
+  "dct_title_s": "Groundwater Usage, Groundwater Geoscience Program",
+  "gbl_mdModified_dt": "2020-05-05T17:45:11Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "5a943f0c-a868-5eae-ac7b-56aab7d0d8d1",
+  "locn_geometry": "ENVELOPE(-144.0, -52.0, 84.0, 41.0)",
+  "schema_provider_s": "Open Data Canada"
+}

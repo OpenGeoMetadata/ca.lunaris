@@ -1,0 +1,55 @@
+{
+  "dcat_bbox": "ENVELOPE(-81.0, -56.0, 63.0, 44.0)",
+  "dcat_keyword_sm": [
+    "Altitude",
+    "Laser",
+    "Lidar",
+    "Points lidar",
+    "MNT",
+    "Nuage de points",
+    "Aéroporté",
+    "Élévation",
+    "Analyse spatiale",
+    "LAZ",
+    "3D",
+    "Télédétection",
+    "Perspective",
+    "Information gouvernementale",
+    "DGIG",
+    "Laser aéroporté",
+    "Trois dimensions"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Secteur de l'infrastructure foncière et de l'information géospatiale - Direction générale de l'information géospatiale."
+  ],
+  "dct_description_sm": [
+    "A lidar dataset (*light detection and ranging*) is a collection of 3D points represented in the form of a point cloud, generated from laser surveys (airborne).\n\nRemote sensing by airborne laser or lidar refers to a remote sensing or optical measurement technology based on the analysis of the properties of laser light returned to its emitter. The coordinates of the lidar points correspond to the precise positions where the laser pulses emitted by the lidar sensor have been reflected by objects or surfaces. In other words, each lidar spot represents a specific location where the light beam touched a surface and returned to the sensor. These coordinates are expressed in three dimensions (X, Y, Z) and make it possible to create very detailed and accurate representations of the terrain.\n\nIn particular, lidar data allows:\n\n* to generate, among other things, numerical terrain (DTM) and surface (MNS) models;\n\n* to visualize the territory in perspective;\n\n* to perform three-dimensional spatial analyses for various needs, including:\n\n * the identification of areas potentially exposed to landslides and bank erosion;\n\n * landslide modeling;\n\n * the production of by-products and analyses of forest sectors;\n\n * the delimitation of flood zones.\n\nThese datasets are the result of various intergovernmental collaborations, in particular with several ministries of the Government of Quebec, as well as with the federal government and the municipal sector. \n\nThe geographic coverage corresponds to the information available on the download map and will be improved according to the availability of new data. In most cases, the data shown on this map corresponds to classified data. In the absence of classified data, but in the presence of raw data, it is the latter that will be presented on the map. \n\n\nUsers of [*Open Forest*] (https://www.foretouverte.gouv.qc.ca/?pos=@-69.01196,50.56983&ctx=_telechargement&layers=236id,0v,38z;275id,272pid,1v,6z&groups=272id,T%C3%A9l%C3%A9chargement%20-%20Lidar%20(nuages%20de%20points)t,5z,1v,1e) can also download this data on this platform. \n\n**This third party metadata element was translated using an automated translation tool (Amazon Translate).**",
+    "Un jeu de données lidar (*light detection and ranging*) est une collection de points 3D représentée sous la forme de nuage de points, générés à partir des levés laser (aéroporté).\n\nLa télédétection par laser aéroporté ou lidar désigne une technologie de télédétection ou de mesure optique basée sur l'analyse des propriétés d'une lumière laser renvoyée vers son émetteur. Les coordonnées des points lidar correspondent aux positions précises où les impulsions laser émises par le capteur lidar ont été réfléchies par des objets ou des surfaces. En d'autres termes, chaque point lidar représente un endroit spécifique où le faisceau lumineux a touché une surface et est revenu au capteur. Ces coordonnées sont exprimées en trois dimensions (X, Y, Z) et permettent de créer des représentations très détaillées et précises des terrains.\n\nLes données lidar permettent notamment :\n\n* de générer, entre autres, des modèles numériques de terrain (MNT) et de surface (MNS);\n\n* de visualiser le territoire en perspective;\n\n* d'effectuer des analyses spatiales tridimensionnelles pour différents besoins, dont :\n\n * l’identification des zones potentiellement exposées aux glissements de terrain et à l’érosion des berges;\n\n * la modélisation des glissements de terrain;\n\n * la production des produits dérivés et des analyses des secteurs forestiers;\n\n * la délimitation des zones inondables.\n\nCes jeux de données sont issus de différentes collaborations intergouvernementales, notamment avec plusieurs ministères du gouvernement du Québec, ainsi qu’avec le gouvernement fédéral et le milieu municipal. \n\nLa couverture géographique correspond à l’information disponible sur la carte de téléchargement et sera bonifiée selon la disponibilité de nouvelles données. Les données affichées sur cette carte correspondent, dans la plupart des cas, à des données classifiées. En absence de données classifiées, mais en présence de données brutes, ce sont ces dernières qui seront présentées sur la carte. \n\n\nLes utilisateurs et utilisatrices de [*Forêt ouverte*](https://www.foretouverte.gouv.qc.ca/?pos=@-69.01196,50.56983&ctx=_telechargement&layers=236id,0v,38z;275id,272pid,1v,6z&groups=272id,T%C3%A9l%C3%A9chargement%20-%20Lidar%20(nuages%20de%20points)t,5z,1v,1e) peuvent également télécharger ces données sur cette plateforme."
+  ],
+  "dct_identifier_sm": [
+    "https://open.canada.ca/data/en/dataset/757bb61a-a5c5-4f38-947b-0130355a7917"
+  ],
+  "dct_issued_s": "2025-11-25",
+  "dct_publisher_sm": [
+    "Government and Municipalities of Québec | Gouvernement et municipalités du Québec"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://open.canada.ca/data/en/dataset/757bb61a-a5c5-4f38-947b-0130355a7917\"}",
+  "dct_rights_sm": [
+    "Creative Commons 4.0 Attribution (CC-BY) licence – Quebec\nhttps://www.donneesquebec.ca/fr/licence/"
+  ],
+  "dct_subject_sm": [
+    "form_descriptors",
+    "nature_and_environment",
+    "science_and_technology"
+  ],
+  "dct_title_s": "Données lidar du Québec",
+  "gbl_mdModified_dt": "2026-09-30T18:03:04Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "01e1499f-0780-5e7c-b46f-9a9f5363abfd",
+  "locn_geometry": "ENVELOPE(-81.0, -56.0, 63.0, 44.0)",
+  "schema_provider_s": "Open Data Canada"
+}

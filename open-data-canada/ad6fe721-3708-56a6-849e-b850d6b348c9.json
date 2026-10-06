@@ -1,0 +1,43 @@
+{
+  "dcat_bbox": "ENVELOPE(-95.15, -74.3, 56.85, 41.67)",
+  "dcat_keyword_sm": [
+    "Economy and Business",
+    "Government information",
+    "Environment and Natural Resources",
+    "Environment and energy"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_alternative_sm": [
+    "Sites de gestion des déchets"
+  ],
+  "dct_creator_sm": [
+    "Government of Ontario | Gouvernement de l'Ontario."
+  ],
+  "dct_description_sm": [
+    "This new data class brings over data from the Waste Management Information System (WMIS), which is a Microsoft Access based database used by the Ministry of Natural Resources (MNR) to track Waste Management Sites. This was married with the spatial data from Waste Disposal Sites where possible Different Waste Disposal Site types collected by the Ministry of Natural Resources include: * Compost Disposal * Hazardous Waste Disposal * Household Waste Disposal * Industrial Waste Disposal * Septic Drying Bed * Septic Field * Sewage Disposal * Tile Bed * Transfer Station This product requires the use of geographic information system (GIS) software.",
+    "Ce nouvel ensemble de donnees puise ses donnees du Waste Management Information System (systeme d'information sur la gestion des dechets), une base de donnees MS Access dont se sert le MRN pour faire le suivi des sites de gestion des dechets. Lorsque cela s'averait possible, on a associe certaines donnees de cet ensemble aux donnees spatiales sur les lieux d'elimination des dechets. Les donnees sur les types de lieux d'elimination des dechets recueillies par le ministere des Richesses naturelles portent notamment sur les types de lieux ci-dessous. * Lieux de compostage * Lieux d'elimination des dechets dangereux * Lieux d'elimination des ordures menageres * Lieux d'elimination des dechets industriels * Lits de sechage de boues de fosses septiques * Champs d'epuration * Lieux d'elimination des eaux d'egout * Champs d'epandage * Stations de transfert Ce produit necessite l'utilisation de logiciels du SIG. *[MRN]: ministère des Richesses naturelles *[SIG]: système d’information géographique *[MS]: Microsoft** Cet élément de métadonnées provenant d’une tierce partie. Les valeurs françaises pour le titre et la description du jeu de données proviennent de la province de l’Ontario alors que celles des mots-clés et des noms des ressources sont le résultat d'une traduction automatique (Amazon Translate) **"
+  ],
+  "dct_identifier_sm": [
+    "https://open.canada.ca/data/en/dataset/cdab7073-728d-47f0-b967-51b96f5680c8"
+  ],
+  "dct_issued_s": "2020-01-11",
+  "dct_publisher_sm": [
+    "Government of Ontario | Gouvernement de l'Ontario"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://open.canada.ca/data/en/dataset/cdab7073-728d-47f0-b967-51b96f5680c8\"}",
+  "dct_rights_sm": [
+    "Open Government Licence – Ontario\nhttps://www.ontario.ca/page/open-government-licence-ontario"
+  ],
+  "dct_subject_sm": [
+    "economics_and_industry"
+  ],
+  "dct_title_s": "Waste Management Site",
+  "gbl_mdModified_dt": "2026-06-29T18:26:11Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "ad6fe721-3708-56a6-849e-b850d6b348c9",
+  "locn_geometry": "ENVELOPE(-95.15, -74.3, 56.85, 41.67)",
+  "schema_provider_s": "Open Data Canada"
+}

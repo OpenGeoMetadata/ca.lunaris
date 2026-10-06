@@ -1,0 +1,30 @@
+{
+  "dcat_bbox": "ENVELOPE(-80.0, -56.0, 63.0, 44.0)",
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Canadian Watershed Information Network (CanWIN)."
+  ],
+  "dct_description_sm": [
+    "__The link: * Access the data directory* is available in the section*Dataset description sheets; Additional information*__.\n\n\nHydrographic derivatives from LiDAR (Light Detection and Ranging) were produced as part of the provincial LiDAR sensor data acquisition project. These products provide information on the geographical position of water flow beds on the territory as well as their nature (permanent or intermittent watercourse). These layers represent the path that water should take depending on the topography. It is therefore a potential flow bed that does not take into account the nature of the surface deposit or underground pipes. \n\nThese vector layers are preliminary and do not replace reference hydrographic layers such as the Quebec Hydrographic Network Geobase (GRHQ). They are primarily used to support forest operations. These layers will also be improved over the coming years thanks to a collective effort by two ministries, namely the Ministry of Natural Resources and Forests (MRNF) and the Ministry of the Environment, the Fight against Climate Change, and Wildlife and Parks (MELCCFP).\n\nData on potential flow beds are distributed, as of March 2022, by water drainage unit (UDH), a division that respects the natural boundaries of the watershed. This division uses the same codes and approximately the same spatial limits of the UDHs of the GRHQ. Data for each UDH is available in Geodatabase (GDB) or GeoPackage (GPKG) format.**This third party metadata element was translated using an automated translation tool (Amazon Translate).**"
+  ],
+  "dct_identifier_sm": [
+    "https://canwin-datahub.ad.umanitoba.ca/data/dataset/404f3b0c-a4a7-4e86-8cdc-ddfa233254a2"
+  ],
+  "dct_issued_s": "2020-12-08",
+  "dct_publisher_sm": [
+    "Canadian Watershed Information Network (CanWIN)"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://canwin-datahub.ad.umanitoba.ca/data/dataset/404f3b0c-a4a7-4e86-8cdc-ddfa233254a2\"}",
+  "dct_rights_sm": [
+    "Creative Commons 4.0 Attribution (CC-BY) licence – Quebec\nhttps://www.donneesquebec.ca/fr/licence/"
+  ],
+  "dct_title_s": "Potential flow bed from LiDAR",
+  "gbl_mdModified_dt": "2026-09-23T18:03:49Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "a7694b46-e705-5a11-abec-e6bfe7f0cfef",
+  "locn_geometry": "ENVELOPE(-80.0, -56.0, 63.0, 44.0)",
+  "schema_provider_s": "Canadian Watershed Information Network (CanWIN)"
+}

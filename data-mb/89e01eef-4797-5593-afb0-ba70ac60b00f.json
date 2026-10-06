@@ -1,0 +1,42 @@
+{
+  "dcat_bbox": "ENVELOPE(-102.215362, -93.342634, 58.882703, 48.913416)",
+  "dcat_keyword_sm": [
+    "Municipal Boundaries",
+    "Province of Manitoba",
+    "Municipality",
+    "Canada",
+    "Government",
+    "Manitoba Government",
+    "Manitoba",
+    "Municipalities",
+    "Public"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Manitoba Government."
+  ],
+  "dct_description_sm": [
+    "<p>This dataset is comprised of boundary geometry for all of the incorporated municipalities and Northern Affairs Communities within the Province of Manitoba. </p><p>The boundaries in this dataset represent the descriptions set forth in the Municipal Status and Boundaries Regulation (567/88R) and subsequent amendments, and regulations under The Northern Affairs Act. </p><p>The geospatial referencing of the Municipal Boundaries is based on the best available land parcel data for each municipality and Northern Affairs Community.  Where available, cadastral data based on registered survey plans was used.  Otherwise, the Manitoba Property Assessment Information dataset produced by Manitoba Municipal Relations was used.  The delineation of the boundaries was established according to the regulation establishing or amending the boundary of a municipality or Northern Affairs Community.  Dataset content is subject to: </p><p></p><ol><li>Ongoing changes in municipal status and boundary and Northern Affairs Community boundary alterations that are generated through annexations, amalgamations, dissolutions or formations, all of which are approved by regulations made under The Municipal Act (for incorporated municipalities) and The Northern Affairs Act (for Northern Affairs Communities).  This dataset content is current to the most recent effective date of any such regulation amendment.  </li><li>Ongoing development and maintenance of the land parcel datasets.  Improvements to the cadastral data are used to improve the positional accuracy of the municipal boundary polygons.  </li></ol><p></p><p>As of the publication date of this dataset the following known issues remain: </p><p></p><ol><li>For municipal boundaries and Northern Affairs Communities that include water boundaries, such as in the Lake Winnipeg and Lake Manitoba areas the water boundary portion that best reflects the municipal boundary was used.    </li><li>In some instances, road allowances on a municipal boundary are included in both of the adjoining municipalities.  </li></ol><p></p><p>Please visit the Manitoba Municipal Relations website for more information <a href='https://www.gov.mb.ca/mr/land_use_dev/index.html' target='_blank' rel='nofollow ugc noopener noreferrer'>www.gov.mb.ca/mr/land_use_dev/index.html</a>.  </p><p>The Manitoba Municipal Boundaries data reflects the status of municipal boundaries and Northern Affairs Communities at the time of export and was uploaded to Manitoba Maps as a feature layer.</p> <p><u>Fields Included:</u></p> <p>OBJECTID: Sequential unique whole numbers that are automatically generated <br /> MUNI_NO: Manitoba municipality identifier number <br /> MUNI_NAME: Legal name of municipality <br /> MUNI_TYPE: Type of municipality <br /> MUNI_LIST_NAME: Name of municipality suitable for alphabetical list <br /> MUNI_LIST_NAME_WITH_TYPE: Name of municipality suitable for alphabetical list including type</p>"
+  ],
+  "dct_identifier_sm": [
+    "8b64285c3bf6445a8d0d8ea4a1c43849",
+    "https://www.arcgis.com/home/item.html?id=8b64285c3bf6445a8d0d8ea4a1c43849"
+  ],
+  "dct_issued_s": "2016-12-14",
+  "dct_publisher_sm": [
+    "Manitoba Government"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://geoportal.gov.mb.ca/datasets/manitoba::municipality\"}",
+  "dct_rights_sm": [
+    "<p><u><font size='2'>DISCLAIMER:</font></u></p> <p><font size='2'>For data delivered on-line or by physical media by the Manitoba Government:</font></p> <p><font size='2'>Although extensive effort has been made to produce error free and complete data, all geographic information has limitations due to the scale, resolution, date and interpretation of the original source materials.</font></p> <p><font size='2'>These data may be subject to periodic change without prior notification.</font></p> <p><font size='2'>No Warranty: These data are provided as is, without any warranty, including but not limited to any guarantee as to their performance, merchantability, or fitness for any particular purpose.</font></p> <p><font size='2'>Liability: The entire risk as to the results of the use of these data is assumed by the user.</font></p> <p><font size='2'>The Manitoba Government is not responsible for any interpretation or conclusions based on these data made by those who acquire or use it.</font></p> <p><font size='2'>The Manitoba Government shall not be liable for any direct, indirect, special, incidental, compensatory or consequential damages or third party claims resulting from the use of these data, even if the Manitoba Government has been advised of the possibility of such potential loss or damage.</font></p>"
+  ],
+  "dct_title_s": "MUNICIPALITY",
+  "gbl_mdModified_dt": "2026-09-23T13:48:14Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "89e01eef-4797-5593-afb0-ba70ac60b00f",
+  "locn_geometry": "ENVELOPE(-102.215362, -93.342634, 58.882703, 48.913416)",
+  "schema_provider_s": "Data MB"
+}

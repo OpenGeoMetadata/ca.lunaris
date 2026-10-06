@@ -1,0 +1,44 @@
+{
+  "dcat_keyword_sm": [
+    "DIF",
+    "Arbre",
+    "Inventaire aérien",
+    "Inventaire écoforestier",
+    "Forêt",
+    "Peuplement",
+    "Cartographie",
+    "Direction inventaires forestiers"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "🍃 Secteur des Forêts, Direction des inventaires forestiers."
+  ],
+  "dct_description_sm": [
+    "<span style=\"border: 2px solid #206b82;\r\n            padding: 2px 8px;\r\n            border-radius: 16px;\r\n            white-space: pre-wrap;\r\n            display: block;\">__Le lien : *Accéder au répertoire de données* est disponible à la section *Fiches descriptives du jeu de données ; Informations complémentaires*__.\r\n</span>\r\n\r\nLes cartes écoforestières sont produites à l’échelle de 1/10 000 depuis 2025 (antérieurement, elles étaient diffusées à l’échelle de 1/20 000) et illustrent l’information forestière du territoire québécois jusqu’au 52e parallèle approximativement. Elles offrent une image de la <a href=\"https://www.donneesquebec.ca/recherche/dataset/carte-ecoforestiere-avec-perturbations\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"color: #0066cc; text-decoration: none;\"><strong>carte écoforestière à jour</strong></a> pour l’année de production.\r\n\r\nLes cartes représentent le résultat de la photo-interprétation des photographies aériennes prises lors du plus récent inventaire écoforestier du Québec méridional auquel on a ajouté les perturbations naturelles (feux, épidémies, chablis, etc.) et les interventions forestières (récolte, éclaircie et reboisement) effectuées en forêt publique à la suite de l’année de prise de vue. L’information sur la végétation propre à chaque peuplement est exprimée en essences détaillées (AIPF) lorsque l’information est disponible pour un feuillet complet. Dans le cas contraire, la végétation est exprimée en groupement d’essences.\r\n\r\nChaque carte à l’échelle de **1/10 000** couvre une superficie moyenne d’environ **62,5 km²** et présente l’information forestière du territoire visé. Sa précision est approximativement de ± 5 m. \r\n\r\nChaque carte à l’échelle de **1/20 000** couvre une superficie moyenne d’environ **250 km²** et présente l’information forestière du territoire visé. Sa précision est approximativement de ± 10 m. \r\n\r\n## Descriptions des cartes et composantes<br><br>\r\n\r\n### Cartes 2025 : \r\n+\tÉchelle (1/10 000);\r\n+\tRemplacement des courbes de niveau BDTQ par celles issues du lidar; \r\n+\tCaractérisation de la végétation par essences détaillées (AIPF) ou par groupement d’essences, selon la disponibilité de l’information;\r\n+\tCartes basées sur les cartes écoforestières à jour du 4e et du 5e inventaire. \r\n### Cartes 2021 à 2024 : \r\n+\tÉchelle (1/20 000);\r\n+\tCaractérisation de la végétation par essences détaillées (AIPF) ou par groupement d’essences, selon la disponibilité de l’information;\r\n+\tCartes basées sur les cartes écoforestières à jour du 4e et du 5e inventaire. \r\n### Cartes 2019 et 2020 : \r\n+\tÉchelle (1/20 000);\r\n+\tCaractérisation de la végétation par groupement d’essences;\r\n+\tCartes basées sur les cartes écoforestières à jour du 4e et du 5e inventaire.\r\n### Cartes 2015 : \r\n+\tÉchelle (1/20 000);\r\n+\tCaractérisation de la végétation par groupement d’essences;\r\n+\tCartes basées sur les cartes écoforestières à jour du 3e et du 4e inventaire.\r\n\r\n## ⚠️ Notes :\r\n+\tLes codes forestiers varient selon l’inventaire; **consulter la légende** de la carte.\r\n+\tLes cartes sont **géoréférencées** et optimisées pour l’impression.\r\n+\t**AIPF** : L’AIPF (**approche d’inventaire par peuplement forestier**) est une méthode utilisée au Québec pour la stratification écoforestière permettant de classer les forêts selon leurs peuplements et incluant des mises à jour par rapport aux inventaires précédents."
+  ],
+  "dct_identifier_sm": [
+    "https://www.donneesquebec.ca/recherche/fr/dataset/d7860bf2-d5b6-42b8-9136-0ffe75563ed0"
+  ],
+  "dct_issued_s": "2016-08-16",
+  "dct_publisher_sm": [
+    "Ministère des Ressources naturelles et des Forêts"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/d7860bf2-d5b6-42b8-9136-0ffe75563ed0\"}",
+  "dct_rights_sm": [
+    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+  ],
+  "dct_spatial_sm": [
+    "quebec-meridional"
+  ],
+  "dct_subject_sm": [
+    "Environnement, ressources naturelles et énergie"
+  ],
+  "dct_title_s": "Carte écoforestière en format PDF",
+  "gbl_mdModified_dt": "2025-12-03T16:28:02Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "904fc975-d7b6-5ac8-a9cd-a950a9c2b8e2",
+  "schema_provider_s": "Données Québec"
+}

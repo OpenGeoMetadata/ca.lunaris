@@ -1,0 +1,48 @@
+{
+  "dcat_keyword_sm": [
+    "eDNA",
+    "fish detection",
+    "brook trout",
+    "DNA extraction"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Myler, Erika (Department of Integrative Biology. College of Biological Science. University of Guelph.).",
+    "Milian-Garcia, Yoamel (Department of Integrative Biology. College of Biological Science. University of Guelph.). ORCID: https://orcid.org/0000-0001-6596-5063",
+    "Loeza-Quintana, Tzitziki (SLR Consulting (Canada) Ltd.).",
+    "Bourque, Danielle (SLR Consulting (Canada) Ltd.).",
+    "Hanner, Robert H. (Department of Integrative Biology. College of Biological Science. University of Guelph.)."
+  ],
+  "dct_description_sm": [
+    "The utility of eDNA for fish species and community monitoring is well-established using targeted amplification (i.e., qPCR and ddPCR) and passive sequencing approaches (i.e., metabarcoding). However, the lack of optimized and standardized methods reduces the sensitivity of this approach and precludes the reliable comparison of findings across studies, respectively. DNA extraction is a prime target for optimization efforts because the extraction method is highly variable across eDNA studies despite being the most influential factor in detection efficiency across the entire post-collection workflow. Sequence analysis is arguably the least standardized step in the workflow, with new bioinformatics pipelines frequently emerging in the literature and being implemented with innumerable unique combinations of parameter values. The current study aimed to support the optimization and standardization of eDNA methods for fish detection by assessing two commercial DNA extraction kits manufactured by Qiagen and Macherey-Nagel on cost, time, and performance specifications and comparing the success of brook trout detection by metabarcoding across three bioinformatics pipelines, qPCR, and ddPCR. Our protocols were effective in detecting brook trout in all 20 samples analyzed. Brook trout eDNA was detected by ddPCR in nine (90%) Qiagen extracts but only seven (70%) Macherey-Nagel extracts. In comparison, detection success was equal across the two extraction kits using qPCR (70%) and metabarcoding (100%). The metabarcoding pipelines performed equally well in detecting brook trout with no significant differences in read numbers associated with the target species. Under our experimental conditions, the Qiagen kit was selected as the preferred kit due to its overall good performance and considerably lower cost despite a slightly longer extraction time."
+  ],
+  "dct_identifier_sm": [
+    "720085_76_41151_41152",
+    "https://doi.org/10.5683/SP3/XOQMFB"
+  ],
+  "dct_issued_s": "2024-04-16",
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/720085_76_41151_41152/contents\"}",
+  "dct_rights_sm": [
+    "CC BY-NC-ND 4.0"
+  ],
+  "dct_spatial_sm": [
+    "Ontario, Canada"
+  ],
+  "dct_subject_sm": [
+    "Earth and Environmental Sciences"
+  ],
+  "dct_title_s": "Optimization of environmental DNA-based methods: A case study for detecting brook trout (Salvelinus fontinalis)",
+  "gbl_mdModified_dt": "2026-05-29T19:00:59Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "324780b7-d823-5c89-a530-8e8dcd5a7ac7",
+  "pcdm_memberOf_sm": [
+    "Cross-disciplinary Research Data // College of Biological Science // Department of Integrative Biology"
+  ],
+  "schema_provider_s": "University of Guelph Dataverse"
+}

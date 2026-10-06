@@ -1,0 +1,42 @@
+{
+  "dcat_keyword_sm": [
+    "Custom tabulation"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Statistics Canada (Statisitcs Canada, Special Surveys Division, imtd-E-1994, Statistics Canada, StatCan, Statcan, Labour Satistics Division, Social and Aboriginal Division, Labour Statistics Division, Health Statistics Division, Centre for Income and Socioeconomic Well-being Statistics, Centre for Housing and Income Statistics, Government of Canada, Canada, Business Register Division)."
+  ],
+  "dct_description_sm": [
+    "<p>This dataset includes two tables which were custom ordered from Statistics Canada. One table includes information on shelter cost to income ratio and total shelter cost by tenure, household type, and household income. The other table includes variables on housing characteristics (total number of bedrooms, structural type, and tenure), and households (household size, household type, and age of primary household maintainer). </p>\n\n<p>The dataset is in Beyond 20/20 (.ivt) format. The Beyond 20/20 browser is required in order to open it. This software can be freely downloaded from the Statistics Canada website: https://www.statcan.gc.ca/eng/public/beyond20-20 (Windows only). <br />\nFor information on how to use Beyond 20/20, please see: <br />\nhttp://odesi2.scholarsportal.info/documentation/Beyond2020/beyond20-quickstart.pdf <br />\nhttps://wiki.ubc.ca/Library:Beyond_20/20_Guide\n</p>\n\n<p><b>Custom Order from Statistics Canada</b></p>\n\n<p><b>TABLE 1 includes the following dimensions and variables:</b></p>\n\n<p>Geography: Toronto CMA & Vancouver CMA to the census tract level</p>\n\n<p>Tenure: Owner (with and without mortgage), renter, subsidized, not subsidized </p>\n\n<p>Shelter Cost to Income Ratio: less than 15%, 15-30%, 30-50%, 50% or more, not applicable </p>\n\n<p>Household Type: <br />\n-Census-family households<br />\n-One-census family households without additional persons<br />\n-One couple census family without other persons in the household<br />\n-With children<br />\n-Without children<br />\n-One lone-parent census family without other persons in the household<br />\n-One-census-family households with additional persons<br />\n-One couple census family household with additional persons<br />\n-One lone-parent census family with additional persons in the household<br />\n-With children<br />\n-Without children<br />\n-One lone-parent census family with other persons in the household<br />\n-Multiple census-family households<br />\n-Non-census family household<br />\n-One person households<br />\n-Two or more person non-census households</p>\n\n<p>Total Shelter Cost: under $500 to over $3000 in intervals of $250 and $500 </p>\n\n<p>Household Income: in intervals of $10,000 up to $100,000 or more</p>\n\n<p><b>TABLE 2 includes the following dimensions and variables:</b></p>\n\n<p>Geography: Toronto CMA & Vancouver CMA to the census tract level</p>\n\n<p>Total number of bedrooms: No bedrooms to 4 or more bedrooms</p>\n\n<p>Tenure: Owner, renter</p>\n\n<p>Structural type: <br />\n-Single detached house<br />\n-Apartment with 5 or more stories<br />\n-Other attached dwelling<br />\n-Semi-detached house<br />\n-Row house<br />\n-Apartment or flat in a duplex<br />\n-Apartment, building with fewer than 5 stories<br />\n-Other single attached house<br />\n-Movable dwelling</p>\n\n<p>Age of Household Maintainer: Begins at 15 and continues in 9 year intervals until 75 and over.</p>\n<p>Condominium Status: Condominium, not a condominium</p>\n\n<p>Household Type:<br /> \n-Census-family households <br />\n-With children<br />\n-Without children<br />\n-Multiple census-family households<br />\n-Non-census family household</p>\n\n<p>Household Size: One person up to 5 or more persons</p>\n\n<p>Original file names:<br />\nEO2969 - Table 1 (Part 1) Cost income household _Toronto and Vancouver 2016.ivt<br />\nEO2969 - Table 2 Tenure and dwelling_Toronto and Vancouver 2016.ivt</p>"
+  ],
+  "dct_identifier_sm": [
+    "77169_73885",
+    "https://doi.org/10.5683/SP2/SGQVAE"
+  ],
+  "dct_issued_s": "2019-09-26",
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/77169_73885/contents\"}",
+  "dct_rights_sm": [
+    "<b>Statistics Canada Open Licence</b><br>\r\nThis licence is issued on behalf of Her Majesty the Queen in Right of Canada, as represented by the Minister for Statistics Canada (\"Statistics Canada\") to you (an individual or a legal entity that you are authorized to represent).\r\n<br>\r\nThe following are terms governing your use of the Information. Your use of any Information indicates your understanding and acceptance of the terms below. If you do not agree to these terms, you may not use the Information.\r\n<br>\r\nStatistics Canada may modify this licence at any time, and such modifications shall be effective immediately upon posting of the modified licence on the Statistics Canada website. Your use of the Information will be governed by the terms of the licence in force as of the date and time you accessed the Information.\r\n<br><br>\r\n<b>Definitions</b><br>\r\n\"Information\" means the compilation of non-confidential results from any Statistics Canada activities, including data files, databases, public use microdata files, publications, tables, graphs, maps, reports and text for which Statistics Canada is the owner or a licensee of all intellectual property rights and made available to you in accordance with this licence, at cost or no cost, either on the Statistics Canada website or by other means as a result of a contract for goods or services.\r\n<br>\r\n\"Value-added Products\" means any products you have produced by adapting or incorporating the Information, in whole or in part, in accordance with this licence."
+  ],
+  "dct_spatial_sm": [
+    "Toronto, Ontario, Canada",
+    "Vancouver, British Columbia, Canada"
+  ],
+  "dct_subject_sm": [
+    "Social Sciences"
+  ],
+  "dct_title_s": "2016 Census of Canada - Selected Characteristics for Housing - Vancouver, Toronto CMAs at the Census Tract (CT) Level [custom tabulation] 003",
+  "gbl_mdModified_dt": "2021-04-09T16:49:43Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "c8e0755c-3541-5478-8292-f91a8ed838f7",
+  "pcdm_memberOf_sm": [
+    "Housing Research Collaborative"
+  ],
+  "schema_provider_s": "UBC Dataverse"
+}

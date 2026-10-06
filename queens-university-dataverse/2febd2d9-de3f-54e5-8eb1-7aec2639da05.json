@@ -1,0 +1,48 @@
+{
+  "dcat_bbox": "ENVELOPE(63.2, 63.2, -76.86, -76.86)",
+  "dcat_keyword_sm": [
+    "Conductivity",
+    "Paleolimnology",
+    "Ocean spray",
+    "Training set",
+    "Environmental reconstruction",
+    "Common elders"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Duda, Matthew (Queen's University. Paleoecological Environmental Assessment and Research Lab (PEARL), Department of Biology, EcoMetrix). ORCID: https://orcid.org/0000-0002-9193-4137",
+    "Hargan, Kathryn, E. (University of Ottawa. Department of Biology). ORCID: https://orcid.org/0000-0002-2232-3711",
+    "Michelutti, Neal (Queen's University. Paleoecological Environmental Assessment and Research Lab (PEARL), Department of Biology). ORCID: https://orcid.org/0000-0002-5857-4811",
+    "Smol, John (Queen's University. Paleoecological Environmental Assessment and Research Lab (PEARL), Department of Biology, Queens University, Queen's University). ORCID: https://orcid.org/0000-0002-2499-6696"
+  ],
+  "dct_description_sm": [
+    "Nutrients and contaminants in wastes from seabird colonies can dramatically alter surrounding vegetation, water chemistry, and aquatic communities. Here we examine the effects of nesting Common Eiders (Somateria mollissima) on diatom assemblages from 21 ponds on islands in Hudson Strait, sub-Arctic Canada (63°12'N, 76°52'W). A total of 116 diatom taxa were identified, with assemblages dominated by benthic Diatoma and Nitzschia species typical of freshwater ponds influenced by seabird colonies. Canonical correspondence analysis (CCA), with forward selection and Monte Carlo permutation tests (999 repetitions), identified parameters correlated to seabird inputs, including specific conductivity, Al, and Cd concentrations, as the variables most closely linked to diatom species composition. A diatom-based conductivity inference model was developed using a weighted average with partial least squares (WA-PLS) model (r2boot = 0.723; RMSEP = 0.544) to describe the conductivity optima of the most commonly encountered taxa. Although we found increased numbers of eutrophilous taxa in highly eider-influenced ponds, the diatom assemblages were primarily influenced by conductivity, which was primarily linked to ocean spray, and statistical tests did not identify significant differences between the taxa of high and low eider-influence sites (ANOSIM; p = 0.429; r = 0.009). This calibration set exhibits the potential use of diatoms as indicators of seabird abundance and density across breeding sites; however, in coastal ponds, ocean spray (and hence conductivity) appears to be a confounding factor affecting diatom assemblages."
+  ],
+  "dct_identifier_sm": [
+    "96872",
+    "https://doi.org/10.5683/SP2/AAIP8A"
+  ],
+  "dct_issued_s": "2020-02-21",
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/96872/contents\"}",
+  "dct_rights_sm": [
+    "CC BY-NC 4.0"
+  ],
+  "dct_spatial_sm": [
+    "Canada"
+  ],
+  "dct_subject_sm": [
+    "Earth and Environmental Sciences"
+  ],
+  "dct_title_s": "Freshwater diatom assemblages from seabird-inhabited ponds in Hudson Strait, sub-Arctic Canada",
+  "gbl_mdModified_dt": "2020-02-21T18:50:30Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "2febd2d9-de3f-54e5-8eb1-7aec2639da05",
+  "locn_geometry": "ENVELOPE(63.2, 63.2, -76.86, -76.86)",
+  "schema_provider_s": "Queen's University Dataverse"
+}

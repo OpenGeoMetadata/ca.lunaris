@@ -1,0 +1,54 @@
+{
+  "dcat_keyword_sm": [
+    "Gulo gulo",
+    "Canis latrans",
+    "multi-scale occupancy",
+    "Lynx canadensis",
+    "Puma concolor",
+    "spatial replication",
+    "temporal replication",
+    "wolverine",
+    "Lynx",
+    "snow survey",
+    "Odocoileus",
+    "Alces alces"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Jesse, Whittington (Parks Canada, Park Canada, Banff National Park Resource Conservation).",
+    "Karsten, Heuer (Parks Canada, Yellowstone to Yukon Conservation Initiative; Canmore Alberta Canada).",
+    "Bill, Hunt (Parks Canada).",
+    "Mark, Hebblewhite (University of Montana).",
+    "Paul M., Lukacs (University of Montana)."
+  ],
+  "dct_description_sm": [
+    "Occupancy modelling is increasingly used to monitor changes in the spatial distribution of rare and threatened species.  Occupancy methods have traditionally relied on temporally replicated surveys to estimate detection probability.  Recently, occupancy models with spatial replication have been used to estimate detection probabilities over large geographic areas that are difficult to survey repeatedly.  We developed occupancy models that combine spatially and temporally replicated data and applied them to snow-tracking surveys of six species including wolverine Gulo gulo and Canadian lynx Lynx canadensis.  We surveyed thirty-nine 100 km2 cells and used one km trail segments within cells as spatial replicates.  We surveyed 56% of the cells once and 44% of the cells between two and 14 times resulting in a total of 872 km surveyed.  We compared four occupancy models that incorporated spatial correlation in detection probability and hierarchically estimated occupancy at two spatial scales: cell occupancy and segment presence. We detected strong serial correlation in probability of detection for all species.  Our models with serial correlation had higher occupancy estimates with larger confidence intervals than models assuming segments were independent and exchangeable.  Spatial and temporal replicates have identical power to detect decreases in occupancy when survey segments are independent but spatial correlation in detection probability can reduce the power of spatial replicates. The effects of spatial correlation are more pronounced when detection probability is low.  Application of temporal replicates to spatial replicated surveys increases the precision of occupancy estimates but sampling design trade-offs between number of sites and spatial versus temporal replicates need to balance levels of spatial correlation in detection probability with costs to visit sites."
+  ],
+  "dct_identifier_sm": [
+    "doi:10.5061/dryad.v4p20",
+    "https://doi.org/10.5061/dryad.v4p20"
+  ],
+  "dct_issued_s": "2015-05-02",
+  "dct_license_sm": [
+    "https://spdx.org/licenses/CC0-1.0.html"
+  ],
+  "dct_publisher_sm": [
+    "Dryad"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"http://datadryad.org/dataset/doi:10.5061/dryad.v4p20\"}",
+  "dct_spatial_sm": [
+    "Banff",
+    "Canada",
+    "Rocky Mountains",
+    "Alberta",
+    "Banff National Park"
+  ],
+  "dct_title_s": "Data from: Estimating occupancy using spatially and temporally replicated snow surveys",
+  "gbl_mdModified_dt": "2020-06-30T00:00:00Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "ced2072a-c3ac-5ba0-bb76-73e7055bfb16",
+  "schema_provider_s": "Dryad"
+}

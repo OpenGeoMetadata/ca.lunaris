@@ -1,0 +1,56 @@
+{
+  "dcat_bbox": "ENVELOPE(-128.6, -127.6, 52.08, 51.39)",
+  "dcat_keyword_sm": [
+    "isotopes-stables-du-carbone",
+    "island",
+    "food-web",
+    "isotopes",
+    "100-islands",
+    "other",
+    "oceans",
+    "marine-subsidies",
+    "autre",
+    "biogeography",
+    "stablecarbonisotopes"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_alternative_sm": [
+    "Étude du réseau alimentaire insulaire - Îles de la côte centrale (projet 100 îles) - avril à juillet 2015, 2016 et 2017"
+  ],
+  "dct_creator_sm": [
+    "Obrist, Debora (Simon Fraser University, Hakai Institute).",
+    "Ernst, Christopher M. (Hakai Institute).",
+    "Fitzpatrick, Owen (Hakai Institute).",
+    "Kennedy, J C (Hakai Institute).",
+    "Nijland, Wiebe (Hakai Institute).",
+    "Reshitnyk, Luba (Hakai Institute).",
+    "Wickham, S B (Hakai Institute).",
+    "Darimont, C T (Hakai Institute).",
+    "Starzomski, Brian (Hakai Institute).",
+    "Reynolds, John (Hakai Institute, Simon Fraser University)."
+  ],
+  "dct_description_sm": [
+    "This dataset contains raw stable isotope data for various taxa, and cleaned data used for analysis in Obrist et al. (2021), Biogeographic features mediate marine subsidies to terrestrial food webs. It also includes meta-data for all datafiles.\n\nIn this study, we have evaluated the enrichment of soil, plants, invertebrates, and songbirds using δ15N and δ13C stable isotopes, as well as a measure of available nitrogen (%N) on 97 islands. We determined the effects of island size, wrack biomass, island slope, and distance to shore at which the sample was collected.\nThe first data file, named “food-webs-ibt-2021.csv”, runs with the ibt-percent-n.RMD, ibt-d13c.RMD, and ibt-d15n.RMD scripts. It includes δ15N, δ13C, %N, and %C values of soil, salal (Gaultheria shallon), false lily-of-the-valley (Maiathemum dilatatum), herbivorous weevils (Curculionidae), detritivorous isopods (Isopoda), carnivorous ground-dwelling beetles (Coleoptera), as well as songbird feces and feather (rectrix) samples.\n\nData files named “ibt-sem-data-2021.csv” and “ibt-sem-data-2021-plants-combined.csv” run with the ibt-sem.RMD script. In this script, we outline decisions made in fitting structural equation models to track nutrient flow through island food webs. We find multicollinearity in our initial approach (using the “ibt-sem-data-2021.csv” file), and end up taking average values of δ15N and δ13C of all plant samples on each island for a single, island-wide plant δ15N and δ13C value for analysis (in “ibt-sem-data-2021-plants-combined.csv”).\n\nObrist DS, Ernst CE, Fitzpatrick OT, Kennedy JC, Nijland W, Reshitnyk L, Wickham SB, Darimont CT, Starzomski BM, Reynolds JD. https://doi.org/10.21966/8j4j-7039\n\nScripts can be accessed from https://github.com/debobrist/food-web-ibt.\n\nApril through July in 2015, 2016, and 2017",
+    "Cet ensemble de données contient des données brutes sur les isotopes stables pour divers taxons, ainsi que des données épurées utilisées pour l'analyse dans Obrist et al. (2021), Les caractéristiques biogéographiques médient les subventions marines aux réseaux trophiques terrestres. Il inclut également des métadonnées pour tous les fichiers de données.\n\nDans cette étude, nous avons évalué l'enrichissement du sol, des plantes, des invertébrés et des oiseaux chanteurs à l'aide d'isotopes stables δ15N et δ13C, ainsi que d'une mesure de l'azote disponible (% N) sur 97 îles. Nous avons déterminé les effets de la taille de l'île, de la biomasse de l'épi, de la pente de l'île et de la distance par rapport au rivage où l'échantillon a\nLe premier fichier de données, nommé « food-webs-ibt-2021.csv », s'exécute avec les scripts IBT-Percent-N.RMD, IBT-D13C.RMD et IBT-D15N.rmd. Il comprend les valeurs δ15N, δ13C, %N et %C du sol, du salal (Gaultheria shallon), du faux muguet (Maiathemum dilatatum), des charançons herbivores (Curculionidae), des isopodes détritivores (Isopodes), des coléoptères carnivores (Coléoptères), ainsi que des excréments d'oiseaux chanteurs et des échantillons de plume (rectrice).\n\nLes fichiers de données nommés « ibt-sem-data-2021.csv » et « ibt-sem-data-2021-plants-combined.csv » s'exécutent avec le script IBT-SEM.rmd. Dans ce script, nous décrivons les décisions prises pour ajuster des modèles d'équations structurelles afin de suivre le flux des nutriments dans les réseaux trophiques des îles. Nous trouvons la multicolinéarité dans notre approche initiale (à l'aide du fichier « ibt-sem-data-2021.csv ») et finissons par prendre des valeurs moyennes de δ15N et δ13C de tous les échantillons de plantes sur chaque île pour une seule valeur δ15N et δ13C de plante à l'échelle de l'île pour l'analyse (dans « ibt-sem-data-2021-plants-combined.csv »).\n\nObrist DS, Ernst CE, Fitzpatrick OT, Kennedy JC, Nijland W, Reshitnyk L, Wickham SB, Darimont CT, Starzomski BM, Reynolds JD.\n\nLes scripts sont accessibles sur https://github.com/debobrist/food-web-ibt.\n\nD'avril à juillet en 2015, 2016 et 2017"
+  ],
+  "dct_identifier_sm": [
+    "https://catalogue.cioos.ca/dataset/b47e53cd-74dd-4580-80d0-260860064f4b"
+  ],
+  "dct_issued_s": "2021-05-17",
+  "dct_publisher_sm": [
+    "SIOOC-Pacifique"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://catalogue.cioos.ca/dataset/b47e53cd-74dd-4580-80d0-260860064f4b\"}",
+  "dct_rights_sm": [
+    "Creative Commons Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  ],
+  "dct_title_s": "Island Food Web Study - Central Coast Islands (100 Islands Project) - April to July 2015, 2016, & 2017",
+  "gbl_mdModified_dt": "2026-09-16T20:35:04Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "f0c6fe3e-5dd0-5b24-aff6-c1914a478ce1",
+  "locn_geometry": "ENVELOPE(-128.6, -127.6, 52.08, 51.39)",
+  "schema_provider_s": "Canadian Integrated Ocean Observing System (CIOOS)"
+}

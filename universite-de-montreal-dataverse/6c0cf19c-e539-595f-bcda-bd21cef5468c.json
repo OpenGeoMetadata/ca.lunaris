@@ -1,0 +1,58 @@
+{
+  "dcat_bbox": "ENVELOPE(-136.9264, -63.2031, 61.2447, 45.543056)",
+  "dcat_keyword_sm": [
+    "Holocène",
+    "Taux d'accumulation de carbone",
+    "Industrialisation",
+    "Carbon accumulation rates (CAR)",
+    "Holocene",
+    "Boreal lakes",
+    "Lacs boréaux",
+    "Modèle de densité apparente-matière organique",
+    "Bulk density-organic matter model (BD-%OM)"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Flamand, Aude (Institut des sciences de la mer, Université de Montréal). ORCID: https://orcid.org/0000-0001-9983-4176",
+    "Talbot, Julie (Université de Montréal). ORCID: https://orcid.org/0000-0002-1417-2327",
+    "Lapierre, Jean-François (Université de Montréal, Groupe de recherche interuniversitaire en limnologie). ORCID: https://orcid.org/0000-0001-5862-7955"
+  ],
+  "dct_description_sm": [
+    "The file contain the variables : Elevation (m), SA (km²), Max depth (m), WSA (km²), WSA:SA (unitless), Mean annual temperature (1976–2005) (°C), Mean annual precipitation (1976–2005) (mm), Depth (cm), OM (%), BD (g cm⁻³), CalYearsBP (yr BP), YearsCE (Common Era, CE), OC (g C g⁻¹), OC_corr (g C g⁻¹), SAR (cm yr⁻¹), CAR (g C m⁻² yr⁻¹), CAR_corr (g C m⁻² yr⁻¹), Increase factor (unitless)",
+    "This dataset includes Holocene to recent lake-sediment measurements from boreal and temperate lakes in Canada and Minnesota (USA). It contains depth-resolved data on organic matter, bulk density, organic carbon (raw and diagenesis-corrected), sediment and carbon accumulation rates, along with lake morphometry, watershed characteristics, climate normals, and calibrated sediment ages. All raw data included in this dataset have been obtained from previously published sources."
+  ],
+  "dct_identifier_sm": [
+    "1014279_281357_281358",
+    "https://doi.org/10.5683/SP3/VXW0K8"
+  ],
+  "dct_issued_s": "2026-01-12",
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/1014279_281357_281358/contents\"}",
+  "dct_rights_sm": [
+    "CC0 1.0"
+  ],
+  "dct_spatial_sm": [
+    "Quebec, Canada",
+    "Ontario, Canada",
+    "British Columbia, Canada",
+    "Yukon, Canada",
+    "Minnesota, United States"
+  ],
+  "dct_subject_sm": [
+    "Earth and Environmental Sciences"
+  ],
+  "dct_title_s": "From the early Holocene to modern sediment geochemical and geochronological data from North American boreal and temperate lakes.",
+  "gbl_mdModified_dt": "2026-01-12T21:44:54Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "6c0cf19c-e539-595f-bcda-bd21cef5468c",
+  "locn_geometry": "ENVELOPE(-136.9264, -63.2031, 61.2447, 45.543056)",
+  "pcdm_memberOf_sm": [
+    "Jean-Francois Lapierre – Dataverse // GRIL (Groupe de recherche interuniversitaire en limnologie)"
+  ],
+  "schema_provider_s": "Université de Montréal Dataverse"
+}

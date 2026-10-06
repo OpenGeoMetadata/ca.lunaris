@@ -1,0 +1,44 @@
+{
+  "dcat_bbox": "ENVELOPE(-79.6, -57.0, 62.6, 45.0)",
+  "dcat_keyword_sm": [
+    "Géodésie",
+    "Planimétrie",
+    "Altimétrie",
+    "Repère",
+    "Information gouvernementale",
+    "DGIG"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Secteur de l'infrastructure foncière et de l'information géospatiale - Direction générale de l’information géospatiale."
+  ],
+  "dct_description_sm": [
+    "The GNSS (Global Navigation Satellite System), or satellite positioning system, includes all satellite navigation systems. It allows you to know your location, anywhere in the country.\n\nTheoretical GNSS specifications estimate the accuracy of the position obtained from a receiver to be approximately 15 meters in planimetry and 25 meters in altimetry. By combining the data with that of another receiver placed on a known geodesic point, the accuracy of the obtained position can vary from a few centimeters to a few meters, depending on the type of receiver used.\n\nIn order to increase accuracy, the Government of Quebec records data continuously through a network of 18 GNSS stations. These stations are located on geodetic points that are free of any obstacles and capture data from the GPS and GLONASS constellations. Some of these stations receive signals from the Galileo constellation.\n\nThis data is available in the standard exchange format*Receiver Independent Exchange Format* (RINEX), version 2.11. This format is recognized by the majority of GNSS data processing software.\n\nThe data is accessible on the __ [ftp server] (ftp://ftp.mrn.gouv.qc.ca/Public/GPS)__) of the MRNF or using the __ [Interactive Map] (https://geodesie.portailcartographique.gouv.qc.ca/)__) of the geodetic network. It should be noted that only data from the last 366 days is kept.\n\nThe structure of the directories and files on the __ [ftp server] (ftp://ftp.mrn.gouv.qc.ca/Public/GPS)__) as well as the coordinates of the stations are presented in the document __ [GNSS sensor stations] (https://diffusion.mern.gouv.qc.ca/diffusion/RGQ/Documentation/Geodesie/Stations_GNSS.pdf)__.\n\n# #État GNSS stations##\n\nYou can consult the status of the stations in the document __ [Status of GNSS stations] (https://diffusion.mern.gouv.qc.ca/diffusion/RGQ/Documentation/Geodesie/État_Stations_GNSS.pdf)__. You will be notified if a station is in service, out of service, or if equipment maintenance is planned.\n\n# #GNSS in real time by cell phone\n\nThe government also offers GNSS data by cellular telephone, which allows centimetric positioning work to be carried out in real time. Users of georeferenced data can thus, with a single multi-frequency GNSS receiver equipped with a modem by cellular telephone, identify or implement any physical detail with an accuracy of a few centimeters in the NAD 83 reference system (SCRS) (period 1997.0).\n\nThe signal that contains this data is available to everyone. The range depends on telephone coverage, ionospheric conditions and especially on the instruments used. For more information on using GNSS in real time, see document __ [Guidelines for GNSS RTK/RTN Surveys in Canada] (http://publications.gc.ca/site/fra/9.822883/publication.html)__.\n\n# #Détails techniques\n\nThe transmission of GNSS data as well as the station's NAD 83 (SCRS) coordinates (period 1997.0) is transmitted by cellular telephony from an IP address on the Internet. Each station transmits its data in one of the following two formats: CMR+ or RTCM V3.2. The document __ [GNSS capture stations] (https://diffusion.mern.gouv.qc.ca/diffusion/RGQ/Documentation/Geodesie/Stations_GNSS.pdf)__) gives for each city the IP address of the CMR+ or RTCM V3.2 formats as well as the antenna model. It should be noted that the data is not broadcast according to the*Networked Transport of RTCM protocol via Internet Protocol* (NTRIP).\n\n**This third party metadata element was translated using an automated translation tool (Amazon Translate).**",
+    "Le GNSS (Global Navigation Satellite System), ou système de positionnement par satellite, regroupe tous les systèmes de navigation satellitaire. Il vous permet de connaître votre position, n’importe où sur le territoire.\n\nLes spécifications théoriques du GNSS estiment l’exactitude de la position obtenue à partir d’un récepteur à environ 15 mètres en planimétrie et 25 mètres en altimétrie. En jumelant les données avec celles d’un autre récepteur placé sur un point géodésique connu, l’exactitude de la position obtenue peut varier de quelques centimètres à quelques mètres, selon le type de récepteur utilisé.\n\nAfin d’augmenter l’exactitude, le Gouvernement du Québec enregistre des données en continu grâce à un réseau de 18 stations GNSS. Ces stations sont situées sur des points géodésiques dégagés de tout obstacle et captent les données en provenance des constellations GPS et GLONASS. Certaines de ces stations captent les signaux de la constellation Galileo.\n\nCes données sont offertes en format d’échange standard *Receiver Independant Exchange Format* (RINEX), version 2.11. Ce format est reconnu par la majorité des logiciels de traitement de données GNSS.\n\nLes données sont accessibles sur le __[serveur ftp](ftp://ftp.mrn.gouv.qc.ca/Public/GPS)__ du MRNF ou à l'aide de la __[Carte interactive](https://geodesie.portailcartographique.gouv.qc.ca/)__ du réseau géodésique. Il faut noter que seules les données des 366 derniers jours sont conservées.\n\nLa structure des répertoires et des fichiers sur le __[serveur ftp](ftp://ftp.mrn.gouv.qc.ca/Public/GPS)__ ainsi que les coordonnées des stations sont présentées dans le document __[Stations de captage GNSS](https://diffusion.mern.gouv.qc.ca/diffusion/RGQ/Documentation/Geodesie/Stations_GNSS.pdf)__.\n\n##État des stations GNSS##\n\nVous pouvez consulter l’état des stations dans le document __[État des stations GNSS](https://diffusion.mern.gouv.qc.ca/diffusion/RGQ/Documentation/Geodesie/État_Stations_GNSS.pdf)__. Vous serez informé si une station est en service, hors service ou si une maintenance des équipements est prévue.\n\n##GNSS en temps réel par téléphonie cellulaire\n\nLe gouvernement offre également les données GNSS par téléphonie cellulaire qui permettent d’effectuer des travaux de positionnement centimétrique en temps réel. Les utilisateurs de données géoréférencées peuvent ainsi, avec un seul récepteur GNSS multifréquences muni d’un modem par téléphone cellulaire, relever ou implanter tout détail physique avec une précision de quelques centimètres dans le système de référence NAD 83 (SCRS) (époque 1997,0).\n\nLe signal qui contient ces données est accessible à tous. La portée dépend de la couverture téléphonique, des conditions ionosphériques et surtout des instruments utilisés. Pour plus d’information sur l’utilisation du GNSS en temps réel, consultez le document __[Lignes directrices concernant les levés GNSS en mode RTK/RTN au Canada](http://publications.gc.ca/site/fra/9.822883/publication.html)__.\n\n##Détails techniques\n\nLa transmission des données GNSS ainsi que des coordonnées NAD 83 (SCRS) (époque 1997,0) de la station se fait par téléphonie cellulaire à partir d’une adresse IP sur Internet. Chacune des stations transmet ses données dans un des deux formats suivants : CMR+ ou RTCM V3.2. Le document __[Stations de captage GNSS](https://diffusion.mern.gouv.qc.ca/diffusion/RGQ/Documentation/Geodesie/Stations_GNSS.pdf)__ donne pour chaque ville l’adresse IP des formats CMR+ ou RTCM V3.2 ainsi que le modèle de l’antenne. Il est à noter que les données ne sont pas diffusées selon le protocole *Networked Transport of RTCM via Internet Protocol* (NTRIP)."
+  ],
+  "dct_identifier_sm": [
+    "https://open.canada.ca/data/en/dataset/74f2472e-5bb9-4d2d-8be5-0931c96eeeff"
+  ],
+  "dct_issued_s": "2019-05-30",
+  "dct_publisher_sm": [
+    "Government and Municipalities of Québec | Gouvernement et municipalités du Québec"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://open.canada.ca/data/en/dataset/74f2472e-5bb9-4d2d-8be5-0931c96eeeff\"}",
+  "dct_rights_sm": [
+    "Creative Commons 4.0 Attribution (CC-BY) licence – Quebec\nhttps://www.donneesquebec.ca/fr/licence/"
+  ],
+  "dct_subject_sm": [
+    "form_descriptors",
+    "nature_and_environment",
+    "science_and_technology"
+  ],
+  "dct_title_s": "Données GNSS",
+  "gbl_mdModified_dt": "2026-09-30T17:32:16Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "a7b36697-f560-55b9-b12a-35d342e6d537",
+  "locn_geometry": "ENVELOPE(-79.6, -57.0, 62.6, 45.0)",
+  "schema_provider_s": "Open Data Canada"
+}

@@ -1,0 +1,96 @@
+{
+  "dcat_keyword_sm": [
+    "GPS",
+    "Bycanistes bucinator",
+    "Ursus arctos",
+    "Gyps coprotheres",
+    "Glyptemys insculpta",
+    "Cerdocyon thous",
+    "Eulemur rufifrons",
+    "Anthropocene",
+    "Sus scrofa",
+    "Ovis canadensis",
+    "Beatragus hunteri",
+    "Madoqua guentheri",
+    "Aepyceros melampus",
+    "Propithecus verreauxi"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Michael J., Noonan (University of British Columbia, University of Maryland, College Park, Smithsonian Conservation Biology Institute).",
+    "Marlee A., Tucker (Goethe University Frankfurt, Radboud University Nijmegen, Senckenberg - Leibniz Institution for Biodiversity and Earth System Research).",
+    "Christen H., Fleming (University of Maryland, College Park, Smithsonian Conservation Biology Institute).",
+    "Tom S., Akre (Smithsonian Conservation Biology Institute).",
+    "Susan C., Alberts (Duke University, National Museums of Kenya, aDepartment of Biology and).",
+    "Abdullahi H., Ali (Hirola Conservation Programme, Garissa, Kenya., University of Wyoming, Hirola Conservation Programme Garissa 1774‐70100 Kenya).",
+    "Jeanne, Altmann (Princeton University, Institute of Primate Research, National Museums of Kenya).",
+    "Pamela C., Antunes (Universidade Federal de Mato Grosso do Sul).",
+    "Jerrold L., Belant (Mississippi State University, State University of New York).",
+    "Dean, Beyer (Michigan Department of Natural Resources, Michigan State University, Philipps University of Marburg).",
+    "Niels, Blaum (University of Potsdam).",
+    "Katrin, Böhning-Gaese (Goethe University Frankfurt, Senckenberg - Leibniz Institution for Biodiversity and Earth System Research).",
+    "Laury, Cullen Jr. (Instituto de Pesquisas Ecológicas).",
+    "Rogerio, de Paula Cunha (National Research Center for Carnivores Conservation Chico Mendes Institute for the Conservation of Biodiversity Estrada Municipal Hisaichi Takebayashi 8600 Atibaia SP 12952‐011 Brazil).",
+    "Jasja, Dekker (Jasja Dekker Dierecologie Enkhuizenstraat 26 6843 WZ Arnhem The Netherlands).",
+    "Jonathan, Drescher-Lehman (Smithsonian Conservation Biology Institute).",
+    "Nina, Farwig (Philipps University of Marburg, Michigan Department of Natural Resources).",
+    "Claudia, Fichtel (German Primate Center).",
+    "Christina, Fischer (Technical University of Munich).",
+    "Adam T., Ford (University of British Columbia).",
+    "Jacob R., Goheen (University of Wyoming).",
+    "René, Janssen (Bionet Natuuronderzoek, 6171EL Stein, Netherlands., Bionet Natuuronderzoek Valderstraat 39 6171EL Stein The Netherlands).",
+    "Florian, Jeltsch (University of Potsdam).",
+    "Matthew, Kauffman (United States Geological Survey, University of Wyoming).",
+    "Peter M., Kappeler (German Primate Center).",
+    "Flávia, Koch (German Primate Center).",
+    "Scott, LaPoint (Columbia University, Max Planck Institute for Ornithology).",
+    "A. Catherine, Markham (Stony Brook University).",
+    "Emilia Patricia, Medici (International Union for Conservation of Nature (IUCN) Species Survival Commission (SSC) Tapir Specialist Group (TSG), Rua Licuala, 622, Damha 1, Campo Grande, CEP: 79046-150, Mato Grosso do Sul, Brazil., Instituto de Pesquisas Ecológicas).",
+    "Ronaldo G., Morato (Instituto Chico Mendes de Conservação da Biodiversidade, National Research Center for Carnivores Conservation Chico Mendes Institute for the Conservation of Biodiversity Estrada Municipal Hisaichi Takebayashi 8600 Atibaia SP 12952‐011 Brazil).",
+    "Ran, Nathan (Hebrew University of Jerusalem).",
+    "Luiz Gustavo R., Oliveira-Santos (Universidade Federal de Mato Grosso, Universidade Federal de Mato Grosso do Sul).",
+    "Kirk A., Olson (Wildlife Conservation Society, Mongolia Program, Ulaanbaatar, Mongolia., Smithsonian Conservation Biology Institute).",
+    "Bruce D., Patterson (Field Museum of Natural History).",
+    "Agustin, Paviolo (Instituto de Biología Subtropical).",
+    "Emiliano E., Ramalho (Institute for the Conservation of Neotropical Carnivores – Pro‐Carnívoros Atibaia SP 12945‐010 Brazil).",
+    "Sascha, Rosner (Michigan Department of Natural Resources).",
+    "Dana G., Schabo (Michigan Department of Natural Resources).",
+    "Nuria, Selva (Polish Academy of Sciences, Institute of Nature Conservation).",
+    "Agnieszka, Sergiel (Polish Academy of Sciences, Institute of Nature Conservation).",
+    "Marina X., da Silva (Projeto Carnívoros do Iguaçu Parque Nacional do Iguaçu BR‐469, Km 22.5, CEP 85851‐970 Foz do Iguaçu PR Brazil).",
+    "Orr, Spiegel (University of California, Davis, Tel Aviv University).",
+    "Peter, Thompson (University of Maryland, College Park).",
+    "Wiebke, Ullmann (University of Potsdam).",
+    "Filip, Zięba (Tatra National Park, 34-500 Zakopane, Poland., Tatra National Park, Tatra National Park Kuźnice 1 34‐500 Zakopane Poland).",
+    "Tomasz, Zwijacz-Kozica (Tatra National Park, 34-500 Zakopane, Poland., Tatra National Park, Tatra National Park Kuźnice 1 34‐500 Zakopane Poland).",
+    "William F., Fagan (University of Maryland, College Park).",
+    "Thomas, Mueller (Senckenberg Biodiversity and Climate Research Centre, Goethe University Frankfurt, Senckenberg - Leibniz Institution for Biodiversity and Earth System Research).",
+    "Justin M., Calabrese (Smithsonian Conservation Biology Institute, University of Maryland, College Park, Center for Advanced Systems Understanding (CASUS))."
+  ],
+  "dct_description_sm": [
+    "Home range estimation is routine practice in ecological research. While advances in animal tracking technology have increased our capacity to collect data to support home range analysis, these same advances have also resulted in increasingly autocorrelated data. Consequently, the question of which home range estimator to use on modern, highly autocorrelated tracking data remains open. This question is particularly relevant given that most estimators assume independently sampled data. Here, we provide a comprehensive evaluation of the effects of autocorrelation on home range estimation. We base our study on an extensive dataset of GPS locations from 369 individuals representing 27 species distributed across 5 continents. We first assemble a broad array of home range estimators, including Kernel Density Estimation (KDE) with four bandwidth optimizers (Gaussian reference function, autocorrelated-Gaussian reference function (AKDE), Silverman's rule of thumb, and least squares cross-validation), Minimum Convex Polygon, and Local Convex Hull methods. Notably, all of these estimators except AKDE assume independent and identically distributed (IID) data. We then employ half-sample cross-validation to objectively quantify estimator performance, and the recently introduced effective sample size for home range area estimation ($\\hat{N}_\\mathrm{area}$) to quantify the information content of each dataset. We found that AKDE 95\\% area estimates were larger than conventional IID-based estimates by a mean factor of 2. The median number of cross-validated locations included in the holdout sets by AKDE 95\\% (or 50\\%) estimates was 95.3\\% (or 50.1\\%), confirming the larger AKDE ranges were appropriately selective at the specified quantile. Conversely, conventional estimates exhibited negative bias that increased with decreasing $\\hat{N}_\\mathrm{area}$. To contextualize our empirical results, we performed a detailed simulation study to tease apart how sampling frequency, sampling duration, and the focal animal's movement conspire to affect range estimates. Paralleling our empirical results, the simulation study demonstrated that AKDE was generally more accurate than conventional methods, particularly for small $\\hat{N}_\\mathrm{area}$. While 72\\% of the 369 empirical datasets had \\textgreater1000 total observations, only 4\\% had an $\\hat{N}_\\mathrm{area}$ \\textgreater1000, where 30\\% had an $\\hat{N}_\\mathrm{area}$ \\textless30. In this frequently encountered scenario of small $\\hat{N}_\\mathrm{area}$, AKDE was the only estimator capable of producing an accurate home range estimate on autocorrelated data."
+  ],
+  "dct_identifier_sm": [
+    "doi:10.5061/dryad.v5051j2",
+    "https://doi.org/10.5061/dryad.v5051j2"
+  ],
+  "dct_issued_s": "2018-09-28",
+  "dct_license_sm": [
+    "https://spdx.org/licenses/CC0-1.0.html"
+  ],
+  "dct_publisher_sm": [
+    "Dryad"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"http://datadryad.org/dataset/doi:10.5061/dryad.v5051j2\"}",
+  "dct_spatial_sm": [
+    "Global"
+  ],
+  "dct_title_s": "Data from: A comprehensive analysis of autocorrelation and bias in home range estimation",
+  "gbl_mdModified_dt": "2020-06-24T00:00:00Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "38e2442a-33c8-50d4-8151-3b7fd1adfac9",
+  "schema_provider_s": "Dryad"
+}

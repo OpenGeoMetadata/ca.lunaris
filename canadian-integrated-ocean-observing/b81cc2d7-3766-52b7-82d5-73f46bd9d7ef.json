@@ -1,0 +1,48 @@
+{
+  "dcat_bbox": "ENVELOPE(-124.45265489, -124.43377214, 48.53061904, 48.52152402)",
+  "dcat_keyword_sm": [
+    "vancouver-island",
+    "other",
+    "nearshore",
+    "intertidal",
+    "downloadable-data",
+    "oceans",
+    "drone",
+    "autre",
+    "geospatial",
+    "terrain"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_alternative_sm": [
+    "Plage botanique - Parc provincial Juan de Fuca - Cartographie par drone"
+  ],
+  "dct_creator_sm": [
+    "McInnes, William (Hakai Institute).",
+    "Hakai Geospatial (Hakai Institute).",
+    "Hakai Institute (Hakai Institute)."
+  ],
+  "dct_description_sm": [
+    "This record contains an Orthomosaic and Digital Surface Model (DSM) of Botanical Beach, British Columbia, Canada, created from drone imagery. \n\nThe intertidal area of Botanical Beach was mapped at low tide on July 22, 2020 by Will McInnes of the Hakai Institute. This survey was done to continue efforts by Hakai and its collaborators to map the intertidal habitats found within Botanical Beach.\n\nThe images collected with the Phantom 4 Pro drone were stitched together in Pix4D Mapper to create an orthomosaic and digital surface model (DSM). A GNSS survey (Global Navigation Satellite System) was also conducted to collect ground control points for the drone survey. The survey and control point data allow the map information collected by the drone to be positioned accurately.\n\nAdditional details are available in the project report.\n\nDatasets:\n\n-Orthomosaic (GeoTiff)\n\n-Digital surface model (GeoTiff)\n\n-3D site model (.obj or .las)\n\n-PDF maps of site",
+    "Cet enregistrement contient un modèle orthomosaïque et numérique de surface (DSM) de Botanical Beach, en Colombie-Britannique, au Canada, créé à partir d'images de drones. \n\nLa zone intertidale de Botanical Beach a été cartographiée à marée basse le 22 juillet 2020 par Will McInnes de l'Institut Hakai. Cette étude a été réalisée dans le but de poursuivre les efforts déployés par Hakai et ses collaborateurs pour cartographier les habitats intertidaux de Botanical Beach.\n\nLes images collectées avec le drone Phantom 4 Pro ont été assemblées dans Pix4D Mapper pour créer un modèle de surface (DSM) orthomosaïque et numérique. Un levé GNSS (Système mondial de navigation par satellite) a également été réalisé afin de collecter des points de contrôle au sol pour le levé par drone. Les données de levé et de point de contrôle permettent de positionner avec précision les informations cartographiques collectées par le drone.\n\nDes détails supplémentaires sont disponibles dans le rapport de projet.\n\nEnsembles de données :\n\n-Orthomosaïque (GeoTIFF)\n\n-Modèle numérique de surface (GeoTIFF)\n\n-Modèle de site 3D (.obj ou .las)\n\n-Plans du site au format PDF"
+  ],
+  "dct_identifier_sm": [
+    "https://catalogue.cioos.ca/dataset/5ac3ac5f-702e-43d8-bcb7-79f30c4d9e08"
+  ],
+  "dct_issued_s": "2020-09-30",
+  "dct_publisher_sm": [
+    "SIOOC-Pacifique"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://catalogue.cioos.ca/dataset/5ac3ac5f-702e-43d8-bcb7-79f30c4d9e08\"}",
+  "dct_rights_sm": [
+    "Creative Commons Attribution 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+  ],
+  "dct_title_s": "Botanical Beach - Juan de Fuca Provincial Park - Drone Mapping",
+  "gbl_mdModified_dt": "2026-09-22T21:20:14Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "b81cc2d7-3766-52b7-82d5-73f46bd9d7ef",
+  "locn_geometry": "ENVELOPE(-124.45265489, -124.43377214, 48.53061904, 48.52152402)",
+  "schema_provider_s": "Canadian Integrated Ocean Observing System (CIOOS)"
+}

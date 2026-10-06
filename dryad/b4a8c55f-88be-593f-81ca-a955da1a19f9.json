@@ -1,0 +1,42 @@
+{
+  "dcat_keyword_sm": [
+    "Landscape change",
+    "landscape resistance",
+    "Voronoi tessellation",
+    "Rangifer tarandus caribou",
+    "Patch-based landscape graphs"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Paul, Galpern (University of Calgary, University of Manitoba).",
+    "Micheline, Manseau (Environment and Climate Change Canada, University of Manitoba, Trent University).",
+    "Paul, Wilson (Trent University)."
+  ],
+  "dct_description_sm": [
+    "Landscape genetic analyses are typically conducted at one spatial scale. Considering multiple scales may be essential for identifying landscape features influencing gene flow. We examined landscape connectivity for woodland caribou (Rangifer tarandus caribou) at multiple spatial scales using a new approach based on landscape graphs that creates a Voronoi tessellation of the landscape. To illustrate the potential of the method, we generated five resistance surfaces to explain how landscape pattern may influence gene flow across the range of this population. We tested each resistance surface using a raster at the spatial grain of available landscape data (200 m grid squares). We then used our method to produce up to 127 additional grains for each resistance surface. We applied a causal modelling framework with partial Mantel tests, where evidence of landscape resistance is tested against an alternative hypothesis of isolation-by-distance, and found statistically significant support for landscape resistance to gene flow in 89 of the 507 spatial grains examined. We found evidence that major roads as well as the cumulative effects of natural and anthropogenic disturbance may be contributing to the genetic structure. Using only the original grid surface yielded no evidence for landscape resistance to gene flow. Our results show that using multiple spatial grains can reveal landscape influences on genetic structure that may be overlooked with a single grain, and suggest that coarsening the grain of landcover data may be appropriate for highly-mobile species. We discuss how grains of connectivity and related analyses have potential landscape genetic applications in a broad range of systems."
+  ],
+  "dct_identifier_sm": [
+    "doi:10.5061/dryad.r3j5d",
+    "https://doi.org/10.5061/dryad.r3j5d"
+  ],
+  "dct_issued_s": "2012-05-22",
+  "dct_license_sm": [
+    "https://spdx.org/licenses/CC0-1.0.html"
+  ],
+  "dct_publisher_sm": [
+    "Dryad"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"http://datadryad.org/dataset/doi:10.5061/dryad.r3j5d\"}",
+  "dct_spatial_sm": [
+    "Canada",
+    "Saskatchewan"
+  ],
+  "dct_title_s": "Data from: Grains of connectivity: analysis at multiple spatial scales in landscape genetics",
+  "gbl_mdModified_dt": "2020-06-24T00:00:00Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "b4a8c55f-88be-593f-81ca-a955da1a19f9",
+  "schema_provider_s": "Dryad"
+}

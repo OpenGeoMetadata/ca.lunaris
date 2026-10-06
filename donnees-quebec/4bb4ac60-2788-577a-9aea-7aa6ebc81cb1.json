@@ -1,0 +1,59 @@
+{
+  "dcat_keyword_sm": [
+    "Parc",
+    "Territoire",
+    "Municipalité",
+    "Inventaire",
+    "Arbre",
+    "Infrastructure",
+    "Environnement",
+    "Santé",
+    "Schéma",
+    "Terrain",
+    "Forêt",
+    "Urbanisme",
+    "Aménagement",
+    "Écoforestier",
+    "Cartographie",
+    "Stationnement",
+    "HackQC22",
+    "Mobilité"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "DSET, Territoire, évaluation des impacts et adaptation au climat."
+  ],
+  "dct_description_sm": [
+    "La canopée se définit par la projection au sol de la cime (couronne) des arbres (incluant les feuilles, les branches et le tronc), qui est visible du ciel. Toute végétation ayant une hauteur supérieure à 2 m a été prise en compte. \r\n\r\nLa cartographie de la canopée a été réalisée par des méthodes d’apprentissage profond, basées sur des variables (résolution de 1 m) calculées depuis des données brutes lidar aéroporté de 2010 à 2020. Elle couvre les six régions métropolitaines de recensement (RMR) du Québec : Gatineau, Montréal, Québec, Saguenay, Sherbrooke et Trois-Rivières.\r\n\r\nPour plus de détails sur la création de la carte ainsi que sur les avantages, limites et utilisations potentielles, consultez la *[Technote](https://www.donneesquebec.ca/recherche/dataset/canopee-des-six-rmr-du-quebec/resource/3d6ed9d1-5760-43f8-95ed-b391b98a30bd)* (version vulgarisée) et/ou le *[rapport méthodologique](https://www.donneesquebec.ca/recherche/dataset/canopee-des-six-rmr-du-quebec/resource/09155478-3b52-4865-bda4-3ad4189fe0a5)* (version complète).\r\n\r\nLa production de ces données a été coordonnée par l’Institut national de santé publique du Québec (INSPQ) et réalisée par le laboratoire de télédétection forestière du Centre d’Enseignement et de Recherche en Foresterie de Sainte-Foy (CERFO).\r\n\r\nNOTE : La hauteur de canopée par pixel est disponible dans les fichiers rasters que vous pouvez télécharger (voir le guide de téléchargement des données dans la section « Documentation »)."
+  ],
+  "dct_identifier_sm": [
+    "https://www.donneesquebec.ca/recherche/fr/dataset/b90d077d-5df7-47b1-90c7-00c323ac25a4"
+  ],
+  "dct_issued_s": "2022-02-23",
+  "dct_publisher_sm": [
+    "Institut national de santé publique du Québec (INSPQ)"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/b90d077d-5df7-47b1-90c7-00c323ac25a4\"}",
+  "dct_rights_sm": [
+    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+  ],
+  "dct_spatial_sm": [
+    "Québec, Canada"
+  ],
+  "dct_subject_sm": [
+    "Éducation et recherche",
+    "Politiques sociales",
+    "Santé",
+    "Tourisme, sports et loisirs",
+    "Infrastructures",
+    "Environnement, ressources naturelles et énergie"
+  ],
+  "dct_title_s": "Canopée des six RMR du Québec 2022",
+  "gbl_mdModified_dt": "2026-07-24T19:22:03Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "4bb4ac60-2788-577a-9aea-7aa6ebc81cb1",
+  "schema_provider_s": "Données Québec"
+}

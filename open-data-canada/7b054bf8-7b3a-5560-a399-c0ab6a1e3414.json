@@ -1,0 +1,49 @@
+{
+  "dcat_bbox": "ENVELOPE(-141.0, -123.8, 69.7, 60.0)",
+  "dcat_keyword_sm": [
+    "seismic",
+    "geology",
+    "geoyukon-import-20250714",
+    "Government information",
+    "earthquake",
+    "geoyukon",
+    "canada",
+    "geoyukon-import"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_alternative_sm": [
+    "Épicentres sismiques - 250 km"
+  ],
+  "dct_creator_sm": [
+    "Government of Yukon | Gouvernement du Yukon."
+  ],
+  "dct_description_sm": [
+    "This layer is part of the Geological Survey of Canada's earthquake monitoring network. There are some blank fields toward the beginning of the listing, from the time the network was being installed and hence parameters were often unknown. Also, all depths in the table are \"fixed\" to a depth which is an integer multiple of 5km, according to lowest obtainable residuals and known crustal structure. The number and magnitude of located events are also dependent on the time recorded, as the magnitude threshold lowered as more stations were installed. The larger, potentially damaging earthquakes, however, were likely recorded from the inception of the network as these events produce waves which reach the entire western network.\n\nDistributed from [GeoYukon](https://yukon.ca/geoyukon) by the [Government of Yukon](https://yukon.ca/maps) . Discover more digital map data and interactive maps from Yukon's digital map data collection.\n\nFor more information: [geomatics.help@yukon.ca](mailto:geomatics.help@yukon.ca)",
+    "Cette couche fait partie du réseau de surveillance sismique de la Commission géologique du Canada. Il y a quelques champs vides vers le début de la liste, à partir du moment où le réseau a été installé et les paramètres étaient donc souvent inconnus. De plus, toutes les profondeurs du tableau sont « fixées » à une profondeur qui est un multiple entier de 5 km, selon les valeurs résiduelles les plus faibles pouvant être obtenues et la structure crustale connue. Le nombre et l'ampleur des événements localisés dépendent également de la durée enregistrée, car le seuil de magnitude a été abaissé à mesure que de nouvelles stations étaient installées. Les séismes les plus importants et potentiellement dommageables ont toutefois probablement été enregistrés dès la création du réseau, car ces événements produisent des vagues qui atteignent l'ensemble du réseau occidental.\n\nDistribué depuis [GeoYukon] (https://yukon.ca/geoyukon) par le [gouvernement du Yukon] (https://yukon.ca/maps). Découvrez d'autres données cartographiques numériques et des cartes interactives issues de la collection de données cartographiques numériques du Yukon.\n\nPour plus d'informations : [geomatics.help@yukon.ca] (mailto : geomatics.help@yukon.ca)"
+  ],
+  "dct_identifier_sm": [
+    "https://open.canada.ca/data/en/dataset/54654484-a0a5-4390-ac38-95502c29724b"
+  ],
+  "dct_issued_s": "2016-06-09",
+  "dct_publisher_sm": [
+    "Government of Yukon | Gouvernement du Yukon"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://open.canada.ca/data/en/dataset/54654484-a0a5-4390-ac38-95502c29724b\"}",
+  "dct_rights_sm": [
+    "Open Government Licence - Yukon\nhttps://open.yukon.ca/open-government-licence-yukon"
+  ],
+  "dct_subject_sm": [
+    "form_descriptors",
+    "nature_and_environment",
+    "science_and_technology"
+  ],
+  "dct_title_s": "Earthquake Epicentres - 250k",
+  "gbl_mdModified_dt": "2026-09-30T15:35:23Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "7b054bf8-7b3a-5560-a399-c0ab6a1e3414",
+  "locn_geometry": "ENVELOPE(-141.0, -123.8, 69.7, 60.0)",
+  "schema_provider_s": "Open Data Canada"
+}

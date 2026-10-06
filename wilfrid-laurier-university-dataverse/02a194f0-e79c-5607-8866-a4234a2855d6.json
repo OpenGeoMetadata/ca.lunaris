@@ -1,0 +1,53 @@
+{
+  "dcat_bbox": "ENVELOPE(-121.3, -121.3, 62.3, 62.3)",
+  "dcat_keyword_sm": [
+    "Permafrost Modelling",
+    "Deep Thermistors",
+    "Soil Temperature",
+    "Active Layer Refreeze",
+    "Freeze-Thaw Modelling",
+    "Permafrost",
+    "Peatlands",
+    "Discontinuous Permafrost"
+  ],
+  "dct_accessRights_s": "Restricted",
+  "dct_creator_sm": [
+    "Quinton, William L. (Wilfrid Laurier University). ORCID: https://orcid.org/0000-0001-5707-4519",
+    "Connon, Ryan F. (Wilfrid Laurier University). ORCID: https://orcid.org/0000-0002-2420-3609",
+    "Devoie, Élise G. (University of Waterloo). ORCID: https://orcid.org/0000-0003-1752-8437"
+  ],
+  "dct_description_sm": [
+    "NOTES ON DATA:<p> \r\nDatafiles with the appendix _logged refer to data collected half-hourly with thermistors. Refreeze and active layer data are field observations made using a frost probe or soil auger. Snow data was collected using typical snow survey techniques including depth and density measurements. The appendix _ag refers to files aggregating half-hourly data for multiple years into one representative year of daily data. The matlab file contains a program to predict permafrost degradation.<p> <p>\r\nNOTES ON AUTHORSHIP:<p>\r\nAuthorship on this dataset's code (i.e., MATLAB files) differs from dataset authorship.  Code authorship and attribution belongs solely to Devoie, Élise G.<p> <p>\r\nNOTES ON INSTRUMENTATION:<p>\r\nGround temperature collected using CS 109 or CS 107 or RBR or HOBO U20 Thermistors. Refreeze and permafrost thaw measurements were made using a frost probe, and snow data was collected using a ESC_30 Geo Scientific snow tube. R studio was used to aggregate and analyze data, while the included program runs on the MATLAB platform.<p> <p>\r\nNOTES ON ACCESS AND USE:<P>\r\nResearch data in this study is open under a Creative Commons CC BY-NS-SA 4.0 license. Code is restricted. Please contact Laurier Library Research Data Services for more information.<p> <p>\r\nNOTES ON BROWSING:<p>\r\nClick on the \"Tree\" view to browse individual files and folders.<p> <p>\r\nNOTES ON DOWNLOADING:<p>\r\nDownload the entire archive by choosing all files in the \"Table\" view.<p> <p>\r\nVersion Log:<br>\r\n1.0 - 20190315 - New, Published Dataset.<br>\r\n1.1 - 20191113 - Removed embargo on data and added related publication.<br>\r\n2.0 - 20200713 - Added new code and related publication; revised metadata.<br>",
+    "A physically-based one-dimensional sharp-interface model of active layer evolution and permafrost thaw is presented. This computationally efficient, semi-analytical, non-equilibrium solution to soil freeze-thaw problems in partially saturated media is proposed as a component of hydrological models to describe seasonal ground ice, active layer evolution and changes in permafrost temperature and extent. The model is developed and validated against the analytical Stefan solution and a finite volume coupled heat and mass transfer model of freeze-thaw in unsaturated porous media. Unlike analytic models, the interface model provides a non-equilibrium solution to the heat equation while permitting a wide range of temporally variable boundary conditions and supporting the simulation of multiple interfaces between frozen and unfrozen soils. The model is implemented for use in discontinuous permafrost peatlands where soil properties are highly dependent on soil ice content and infiltration capacity is high. It is demonstrated that the model is suitable for the representation of variably saturated active layer and permafrost evolution in cases both with and without a talik."
+  ],
+  "dct_identifier_sm": [
+    "73681_137_61989",
+    "https://doi.org/10.5683/SP2/BTRLHO"
+  ],
+  "dct_issued_s": "2019-03-15",
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/73681_137_61989/contents\"}",
+  "dct_rights_sm": [
+    "With the exception of original code and scripts, Access, Use, and Distribution of the data, metadata, and associated materials are governed by a Creative Commons CC BY-NC-SA 4.0 license.  <br> <br>\r\n\r\nThe terms of this license are available at: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode <br> <br>\r\n\r\nA plain language summary of CC BY-NS-SA 4.0 is below.  It does not replace the license.  Under CC BY-NS-SA 4.0, users of this data, metadata, associated materials, but not code and scripts, are free to:<br><br>\r\n\r\nShare — copy and redistribute the material in any medium or format<br>\r\nAdapt — remix, transform, and build upon the material<br><br>\r\n\r\nThe CC BY-NC-SA 4.0 license has the following requirements:<br><br>\r\n\r\nAttribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.<br>\r\n\r\nNonCommercial — You may not use the material for commercial purposes.<br>\r\n\r\nShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.<br>"
+  ],
+  "dct_spatial_sm": [
+    "Northwest Territories, Canada"
+  ],
+  "dct_subject_sm": [
+    "Earth and Environmental Sciences"
+  ],
+  "dct_title_s": "Permafrost Monitoring at Scotty Creek Research Station, 2011-2017 [Northwest Territories, Canada]",
+  "gbl_mdModified_dt": "2020-07-14T13:56:06Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "02a194f0-e79c-5607-8866-a4234a2855d6",
+  "locn_geometry": "ENVELOPE(-121.3, -121.3, 62.3, 62.3)",
+  "pcdm_memberOf_sm": [
+    "Wilfrid Laurier University Library Research Data Repository Dataverse // Scotty Creek Research Station"
+  ],
+  "schema_provider_s": "Wilfrid Laurier University Dataverse"
+}

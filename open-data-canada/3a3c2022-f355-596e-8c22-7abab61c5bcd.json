@@ -1,0 +1,54 @@
+{
+  "dcat_bbox": "ENVELOPE(-79.6, -57.0, 62.6, 45.0)",
+  "dcat_keyword_sm": [
+    "Images satellitaires historiques Québec",
+    "Mosaïque satellitaire",
+    "Images satellitaires annuelles",
+    "Observations de la Terre Québec",
+    "Imagerie satellitaire",
+    "Mosaïques Landsat",
+    "Landsat Québec 30 m",
+    "Mosaïques satellitaires Québec",
+    "Mosaïque temporelle",
+    "Image satellite",
+    "Landsat",
+    "Séries temporelles Landsat",
+    "Portrait territorial annuel",
+    "Imagerie",
+    "Information gouvernementale",
+    "DGIG"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Secteur de l'infrastructure foncière et de l'information géospatiale - Direction générale de l'information géospatiale."
+  ],
+  "dct_description_sm": [
+    "The annual Landsat mosaics offer a unique portrait of the whole of Quebec. They make it possible to analyze environmental and territorial changes over more than 40 years, in particular the evolution of natural environments, urban sprawl, agricultural and forestry activities, the transformations of protected areas as well as the modifications of water networks, such as reservoirs and dams.\n\n## #Principales characteristics of mosaics###\n\n* 30m resolution\n\n* GeoTIFF format\n\n* Images acquired between July and August \n\n* Time series covering 1984 to the present \n\n* Production based on the selection of the best optical quality pixel\n\n* Designed to provide a consistent representation from year to year\n\nThese mosaics are produced in collaboration with the Laurentian Forestry Center of the Canadian Forest Service (CFS). The SCF produces the mosaics and the Directorate-General for Geospatial Information of the Ministry of Natural Resources and Forests prepares them for dissemination.\n\nThe main components are as follows:\n\n### #Images GeoTIFF by spectral bands####\n\n* Unenhanced mosaics available by spectral bands in 16-bit GeoTIFF format \n\n(ex.: SR_L5789_HARM_BP_2013_B1_gapfill_mrnf_masked.tif). Each mosaic includes bands 1 (Blue), 2 (green), 2 (green), 3 (red), 3 (red), 4 (near infrared), 5 (medium infrared) and 7 (medium infrared);\n\n* Matrix showing the year of the images where the highest quality pixels were extracted \n\n(ex.: SR_L5789_HARM_BP_2013_year_gapfill_mrnf_masked.tif);\n\n* Matrix showing the Julian days of the highest quality pixels extracted. Julian days start on January 1, 1970, hence the JJ70 label (e.g.: SR_L5789_HARM_BP_2013_JJ70_gapfill_mrnf_masked.tif). They make it possible to find the exact date when the pixels were captured in each mosaic;\n\n* Matrix showing which Landsat satellite corresponds to each higher-quality pixel extracted \n\n(ex.: SR_L5789_HARM_BP_2013_sensor_gapfill_mrnf_masked.tif).\n\n### #Images enhanced mosaics####\n\nGeoTIFF mosaics bringing together the six spectral bands enhanced by Contrast Limited Adaptive Histogram Equalization (CLAHE) for each year (e.g.: Mosaique_Landsat_2013_CLAHE.tif).\n\n \n\nNotes to the user: \n\n1. Some artifacts may be present where no Landsat images acquired during the same year were free of clouds, airveils, or shadows. \n\n2. Mosaics from 1984 to 1989 include certain areas where there is no data due to limited acquisition capacity. The number of Landsat satellites in orbit at that time was not sufficient to ensure complete imaging coverage during the months of July and August.\n\n3. Use of images: This is not a requirement, but the following source citation may be used in publications or presentation materials to recognize the United States Geological Survey. \n\nLandsat Collection 2 Surface Reflectance (SR) courtesy of the U.S. Geological Survey.\n\n**This third party metadata element was translated using an automated translation tool (Amazon Translate).**",
+    "Les mosaïques annuelles Landsat offrent un portrait unique de l’ensemble du territoire québécois. Elles permettent d’analyser les changements environnementaux et territoriaux sur plus de 40 ans, notamment l’évolution des milieux naturels, l’étalement urbain, les activités agricoles et forestières, les transformations des zones protégées ainsi que les modifications des réseaux hydriques, comme les réservoirs et les barrages.\n\n###Principales caractéristiques des mosaïques###\n\n* Résolution de 30 m\n\n* Format GeoTIFF\n\n* Images acquises entre juillet et août \n\n* Série temporelle couvrant 1984 à aujourd’hui \n\n* Production basée sur la sélection du pixel de meilleure qualité optique\n\n* Conçues pour offrir une représentation homogène d’année en année\n\nCes mosaïques sont produites en collaboration avec le Centre de foresterie des Laurentides du Service canadien des forêts (SCF). Le SCF produit les mosaïques et la Direction générale de l’information géospatiale du ministère des Ressources naturelles et des Forêts en assure la préparation pour la diffusion\n\nLes grandes composantes sont les suivantes :\n\n####Images GeoTIFF par bandes spectrales####\n\n* Mosaïques non rehaussées disponibles par bandes spectrales en format GeoTIFF 16 bits \n\n(ex. : SR_L5789_HARM_BP_2013_B1_gapfill_mrnf_masked.tif). Chaque mosaïque comprend les bandes 1 (Bleu), 2 (vert), 3 (rouge), 4 (proche infrarouge), 5 (moyen infrarouge) et 7 (moyen infrarouge);\n\n* Matrice indiquant l’année des images où les pixels de meilleure qualité ont été extraits \n\n(ex. : SR_L5789_HARM_BP_2013_year_gapfill_mrnf_masked.tif);\n\n* Matrice indiquant les jours juliens des pixels de meilleure qualité extraits. Les jours juliens démarrent le 1er janvier 1970, d’où le libellé JJ70 (ex. : SR_L5789_HARM_BP_2013_JJ70_gapfill_mrnf_masked.tif). Ils permettent de retrouver la date exacte où les pixels ont été captés dans chaque mosaïque;\n\n* Matrice indiquant le satellite Landsat correspondant à chaque pixel de meilleure qualité extraits \n\n(ex. : SR_L5789_HARM_BP_2013_sensor_gapfill_mrnf_masked.tif).\n\n####Images mosaïques rehaussées####\n\nMosaïques GeoTIFF rassemblant les six bandes spectrales rehaussées par égalisation d’histogramme adaptatif à contraste limité (Contrast Limited Adaptive Histogram Equalization, CLAHE) pour chaque année (ex. : Mosaique_Landsat_2013_CLAHE.tif).\n\n \n\nNotes à l’usager ou l’usagère : \n\n1. Certains artefacts peuvent être présents aux endroits où aucune image Landsat acquise durant une même année n’était exempte de nuages, de voiles atmosphériques ou d’ombres. \n\n2. Les mosaïques de 1984 à 1989 comportent certaines zones d’absence de donnée (no data) en raison d’une capacité d’acquisition limitée. Le nombre de satellites Landsat en orbite à cette époque n’était pas suffisant pour assurer une couverture complète en imagerie durant les mois de juillet et d’août.\n\n3. Utilisation des images : Ce n’est pas une obligation, mais la mention de source suivante peut être utilisée dans des publications ou des supports de présentation pour reconnaître l’Institut d'études géologiques des États-Unis (United States Geological Survey). \n\nLandsat Collection 2 Surface Reflectance (SR) courtesy of the U.S. Geological Survey."
+  ],
+  "dct_identifier_sm": [
+    "https://open.canada.ca/data/en/dataset/84540326-ac97-4ce7-83e2-3ec0eb753693"
+  ],
+  "dct_issued_s": "2026-03-11",
+  "dct_publisher_sm": [
+    "Government and Municipalities of Québec | Gouvernement et municipalités du Québec"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://open.canada.ca/data/en/dataset/84540326-ac97-4ce7-83e2-3ec0eb753693\"}",
+  "dct_rights_sm": [
+    "Creative Commons 4.0 Attribution (CC-BY) licence – Quebec\nhttps://www.donneesquebec.ca/fr/licence/"
+  ],
+  "dct_subject_sm": [
+    "form_descriptors",
+    "nature_and_environment",
+    "science_and_technology"
+  ],
+  "dct_title_s": "Mosaïques annuelles Landsat du Québec",
+  "gbl_mdModified_dt": "2026-09-30T17:34:49Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "3a3c2022-f355-596e-8c22-7abab61c5bcd",
+  "locn_geometry": "ENVELOPE(-79.6, -57.0, 62.6, 45.0)",
+  "schema_provider_s": "Open Data Canada"
+}

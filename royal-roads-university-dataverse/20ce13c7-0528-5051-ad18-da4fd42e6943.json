@@ -1,0 +1,50 @@
+{
+  "dcat_keyword_sm": [
+    "electricity generation",
+    "Canada",
+    "electricity distribution",
+    "co-operatives",
+    "community energy",
+    "energy"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "MacArthur, Julie (Royal Roads University). ORCID: https://orcid.org/0000-0003-4796-503X",
+    "Tarhan, Derya (University of Guelph). ORCID: https://orcid.org/0000-0003-1686-9555",
+    "Janelle, Karl (HEC Montreal).",
+    "Blagogie, Lewis (Dalhousie University). ORCID: https://orcid.org/0000-0002-0219-5302",
+    "Argandona, Gladys (Royal Roads University)."
+  ],
+  "dct_description_sm": [
+    "Funding for this project was provided by the Social Sciences and Humanities Research Council of Canada (SSHRC) Insight Grant 'Pathways to Energy Democracy in Canada' led by J. Parkins, as well as the Canada Research Chairs Program.",
+    "This dataset consists of the tabular data files used to create a database of energy activities led by co-operatives, the Canadian Community and Co-operative Energy Database (CCED). The CCED and the map it enables, the Canadian Renewable Energy Co-operative Map, extends the analysis of energy activities done by Fezulla, Pare, and Parkins' 2024 Canadian Renewable Energy and Battery Storage Map (CREBS) project. \n\nThe CCED builds on existing outdated or more narrowly focused datasets of Canadian energy co-operatives, extending beyond power generation to grid ownership, electricity retailing, and installation of energy equipment for demand management and efficiency purposes. These key sources of data included the 2023 Census of Renewable Energy \nCo-operatives (Leonhardt, R., Pigeon, M.-A., & Boucher, M. 2022) which focused only on generation co-operatives but not the range and location of projects across Canada. It also included the outdated datasets in MacArthur (2016) and MacArthur and Hoicka (2018), and more geographically focused (Ontario) data from Tarhan (2025). The CCED updated and supplemented these existing datasets, classifying entries based on the primary activities and geographic location. Additional data sources included the Ontario Feed-in Tariff Program awarded projects data, the Nova Scotia Community Feed-in Tariff Program project data, the Bullfrog Community Projects website, the Federal Clean Energy for Rural and Remote Communities (CERRC) initiative, Community Energy Co-operative Canada (CECC), and online research based on Co-operatives and Mutuals Canada data. More detail on the data sources and gaps is outlined in the methodology section below. \n\nThe entries in the CCED database that were active as of March 2025 were mapped using ArcGIS Online to the Canadian Renewable Energy Electricity Co-operative Map, which shows the key projects and activities undertaken by co-operatives in the energy section. The names of the map layers created, Co-Operative Renewable Electricity Generation and Other-Co-operative Energy Activity, correspond to the names of the data files found in this dataset. Methodology and data sources, including information on data gaps, can be found in the included PDF."
+  ],
+  "dct_identifier_sm": [
+    "891679",
+    "https://doi.org/10.5683/SP3/ISWGR1"
+  ],
+  "dct_issued_s": "2025-05-16",
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/891679/contents\"}",
+  "dct_rights_sm": [
+    "CC-BY 4.0"
+  ],
+  "dct_spatial_sm": [
+    "Canada"
+  ],
+  "dct_subject_sm": [
+    "Business and Management",
+    "Social Sciences",
+    "Earth and Environmental Sciences"
+  ],
+  "dct_title_s": "Replication Data for: Canadian Community and Co-Operative Energy Database (CCED) Co-Operative Energy Map Layers",
+  "gbl_mdModified_dt": "2025-05-16T23:29:48Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "20ce13c7-0528-5051-ad18-da4fd42e6943",
+  "schema_provider_s": "Royal Roads University Dataverse"
+}

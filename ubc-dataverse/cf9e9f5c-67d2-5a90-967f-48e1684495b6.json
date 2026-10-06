@@ -1,0 +1,47 @@
+{
+  "dcat_keyword_sm": [
+    "Open"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Tripathy, Shreejoy (MSL and Department of Psychiatry, UBC).",
+    "Toker, Lilah (MSL and Department of Psychiatry, UBC, University of British Columbia).",
+    "Li, Brenna (MSL and Department of Psychiatry, UBC, University of British Columbia).",
+    "Crichlow, Cindy-Lee (MSL and Department of Psychiatry, UBC).",
+    "Tebaykin, Dmitry (University of British Columbia, MSL and Department of Psychiatry, UBC).",
+    "Mancarci, Ogan (MSL and Department of Psychiatry, UBC)."
+  ],
+  "dct_description_sm": [
+    "http://hdl.handle.net/11272/10485",
+    "How neuronal diversity emerges from complex patterns of gene expression remains poorly understood. Here we present an approach to understand electrophysiological diversity through gene expression by integrating pooled- and single-cell transcriptomics with intracellular electrophysiology. Using neuroinformatics methods, we compiled a brain-wide dataset of 34 neuron types with paired gene expression and intrinsic electrophysiological features from publically accessible sources, the largest such collection to date. We identified 420 genes whose expression levels significantly correlated with variability in one or more of 11 physiological parameters. We next trained statistical models to infer cellular features from multivariate gene expression. Such models were predictive of gene-electrophysiological relationships in an independent collection of 12 visual cortex cell types from the Allen Institute, suggesting that these correlations might reflect general principles relating expression patterns to phenotypic diversity across very different cell types. Many associations reported here have the potential to provide new insights into how neurons generate functional diversity, and correlations of ion channel genes like Gabrd and Scn1a (Nav1.1) with resting potential and spiking frequency are consistent with known causal mechanisms. Our work highlights the promise and inherent challenges in using cell type-specific transcriptomics to understand the mechanistic origins of neuronal diversity."
+  ],
+  "dct_identifier_sm": [
+    "74613_73890_74030",
+    "https://doi.org/10.5683/SP2/QJWYAH"
+  ],
+  "dct_issued_s": "2019-03-05",
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/74613_73890_74030/contents\"}",
+  "dct_rights_sm": [
+    "CC-BY 4.0"
+  ],
+  "dct_spatial_sm": [
+    "Canada"
+  ],
+  "dct_subject_sm": [
+    "Medicine, Health and Life Sciences"
+  ],
+  "dct_title_s": "Transcriptomic correlates of neuron electrophysiological diversity",
+  "gbl_mdModified_dt": "2019-03-05T22:05:20Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "cf9e9f5c-67d2-5a90-967f-48e1684495b6",
+  "pcdm_memberOf_sm": [
+    "UBC Michael Smith Laboratories // Dr. Paul Pavlidis"
+  ],
+  "schema_provider_s": "UBC Dataverse"
+}

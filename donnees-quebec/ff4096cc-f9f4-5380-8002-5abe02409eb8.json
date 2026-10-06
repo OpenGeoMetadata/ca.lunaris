@@ -1,0 +1,45 @@
+{
+  "dcat_keyword_sm": [
+    "Arret de bus",
+    "Ville de shawinigan",
+    "Rtcs",
+    "Carte interactive",
+    "Bus",
+    "Msp",
+    "Transport en commun",
+    "Autobus",
+    "Donnee ouverte"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Division de la Géomatique - TI - Ville de Shawinigan."
+  ],
+  "dct_description_sm": [
+    "Couche ponctuelle des arrêts d'autobus de la régie de transport en commun de Shawinigan (RTCS) sur le territoire de la ville de Shawinigan.\n\n![Logo de Shawinigan](https://jmap.shawinigan.ca/doc/photos/LogoShawinigan.jpg)\n![Logo du RTCS](https://jmap.shawinigan.ca/doc/photos/RTCS-Copie.jpg)\n\n**Contexte de collecte**\n  MAJ Google Maps également\n\n**Méthode de collecte**\n  Localisation à l’adresse correspondante\n\n**Attributs**\n\n* _objectid_ (_OID_) : \n* _direction_ (_String_) : Direction\n* _navette_ (_String_) : Navette\n* _hvoiture_a_ (_String_) : Express A\n* _hvoiture_b_ (_String_) : Express B\n* _hvoiture_n_ (_String_) : Navette 1\n* _hvoitur_nw_ (_String_) : Navette 2\n* _adresse_ (_String_) : Adresse\n* _sequence_a_ (_Integer_) : ID Stop\n* _abri_ (_String_) : Abri-bus\n* _mob_reduit_ (_String_) : Accès à mobilité réduite\n* _latitude_ (_Double_) : Latitude\n* _longitude_ (_Double_) : Longitude\n* _notes_ (_String_) : Notes\n\n\nPour plus d’informations, consultez <a href=\"https://open.isogeo.com/s/b6da64af30234cbda2afed3972a5fc3e/Urd8YxfJdWSzGaUmhHFMY60vx14s0/r/49098b82915f46389fe6b14424513da5\" target=\"_blank\">la métadonnée sur le catalogue Isogeo</a> (lien OpenCatalog)."
+  ],
+  "dct_identifier_sm": [
+    "https://www.donneesquebec.ca/recherche/fr/dataset/9cf0150c-4869-498c-ae64-2779542b0243"
+  ],
+  "dct_issued_s": "2025-10-06",
+  "dct_publisher_sm": [
+    "Ville de Shawinigan"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/9cf0150c-4869-498c-ae64-2779542b0243\"}",
+  "dct_rights_sm": [
+    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+  ],
+  "dct_spatial_sm": [
+    "Shawinigan, Québec, Canada"
+  ],
+  "dct_subject_sm": [
+    "Transport"
+  ],
+  "dct_title_s": "Arrets d'autobus (RTCS) - Ville de Shawinigan",
+  "gbl_mdModified_dt": "2026-07-27T07:42:38Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "ff4096cc-f9f4-5380-8002-5abe02409eb8",
+  "schema_provider_s": "Données Québec"
+}

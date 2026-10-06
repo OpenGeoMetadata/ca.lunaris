@@ -1,0 +1,43 @@
+{
+  "dcat_bbox": "ENVELOPE(-102.248445, -89.361219, 60.010288, 48.816861)",
+  "dcat_keyword_sm": [
+    "Administrative",
+    "Agreements",
+    "Treaty Land Entitlement",
+    "Boundary",
+    "First Nations",
+    "Crown Lands Act",
+    "Government",
+    "Manitoba Government",
+    "Manitoba",
+    "TLE"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Manitoba Government."
+  ],
+  "dct_description_sm": [
+    "<DIV STYLE=\"text-align:Left;\"><DIV><DIV><P><SPAN>The purpose of this dataset is to show Crown land selection boundaries and information as outlined by the Treaty Land Entitlement (TLE) Agreements in Manitoba, pursuant to the </SPAN><A href=\"https://web2.gov.mb.ca:443/laws/statutes/ccsm/c340.php\" STYLE=\"text-decoration:underline;\"><SPAN>Crown Lands Act 5(1)(d)</SPAN></A><SPAN>. This is a dynamic dataset </SPAN><SPAN>—</SPAN><SPAN> data can change daily.</SPAN></P><P><SPAN>Site selections are generally identified and submitted on hard copy 1:50</SPAN><SPAN>,</SPAN><SPAN>000 National Topographic System (NTS) maps by the applicable First Nations. Selections are digitized using, where possible, 1:50</SPAN><SPAN>,</SPAN><SPAN>000 NTS map sheet base mapping, satellite or aerial imagery in the background. The method used is dependent on the location of the selection and the availability of digital base mapping in the area. A record may contain multiple polygons that have been combined to form one record.</SPAN></P><P><SPAN>Best efforts have been taken to reasonably illustrate the parcels. All boundaries are to be considered approximate and for illustrative purposes only.</SPAN></P><P><SPAN>For more information on Treaty Land Entitlement (TLE) Agreements</SPAN><SPAN>,</SPAN><SPAN> please visit the Manitoba government website: </SPAN><A href=\"https://www.gov.mb.ca/inr/treaty-land-entitlement/index.html\" STYLE=\"text-decoration:underline;\"><SPAN>https://www.gov.mb.ca/inr/treaty-land-entitlement/index.html</SPAN></A></P><P><SPAN>Fields included [</SPAN><SPAN STYLE=\"font-weight:bold;\">Alias </SPAN><SPAN>(Field Name): Field description]</SPAN></P><UL><LI><P><SPAN STYLE=\"font-weight:bold;\">OBJECTID </SPAN><SPAN>(OBJECTID): Sequential unique whole numbers that are automatically generated</SPAN></P></LI><LI><P><SPAN STYLE=\"font-weight:bold;\">Site ID </SPAN><SPAN>(SITE_ID): Site ID number of the selected site</SPAN></P></LI><LI><P><SPAN STYLE=\"font-weight:bold;\">Area in Square Metres </SPAN><SPAN>(AREA): Area in square metres</SPAN></P></LI><LI><P><SPAN STYLE=\"font-weight:bold;\">Area in Acres </SPAN><SPAN>(ACREAGE): Area in acres</SPAN></P></LI><LI><P><SPAN STYLE=\"font-weight:bold;\">Band Council Resolution Number </SPAN><SPAN>(BCR_NO): Band Council Resolution number</SPAN></P></LI><LI><P><SPAN STYLE=\"font-weight:bold;\">Name of the First Nation Making the Land Selection </SPAN><SPAN>(BAND_NAME): Name of the First Nation making the land selection</SPAN></P></LI><LI><P><SPAN STYLE=\"font-weight:bold;\">Site Number </SPAN><SPAN>(SITE_NO): Site number of the selected site</SPAN></P></LI><LI><P><SPAN STYLE=\"font-weight:bold;\">Selection Name </SPAN><SPAN>(SELECTION): Name of the selected site</SPAN></P></LI><LI><P><SPAN STYLE=\"font-weight:bold;\">Status Description </SPAN><SPAN>(STATUS_DES): Land selection status description</SPAN></P></LI></UL></DIV></DIV></DIV>"
+  ],
+  "dct_identifier_sm": [
+    "07e0c19ea11443c6aa1f3d785eb02955",
+    "https://www.arcgis.com/home/item.html?id=07e0c19ea11443c6aa1f3d785eb02955"
+  ],
+  "dct_issued_s": "2022-02-16",
+  "dct_publisher_sm": [
+    "Manitoba Government"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://geoportal.gov.mb.ca/datasets/manitoba::treaty-land-entitlement-sites-in-manitoba\"}",
+  "dct_rights_sm": [
+    "<DIV STYLE=\"text-align:Left;\"><DIV><DIV><P><A href=\"https://manitoba.ca/legal/copyright.html\" STYLE=\"text-decoration:underline;\"><SPAN>Manitoba Open Data Licence</SPAN></A></P><P><SPAN>This is an active layer, data can change daily.  All departments and agencies impacted will receive all necessary updates.</SPAN></P></DIV></DIV></DIV>"
+  ],
+  "dct_title_s": "Treaty Land Entitlement Sites in Manitoba",
+  "gbl_mdModified_dt": "2026-07-22T20:50:19Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "ccbbe0e6-6457-52ff-adfc-ae96bc1020a0",
+  "locn_geometry": "ENVELOPE(-102.248445, -89.361219, 60.010288, 48.816861)",
+  "schema_provider_s": "Data MB"
+}
