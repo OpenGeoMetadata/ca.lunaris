@@ -1,17 +1,17 @@
 {
   "dcat_bbox": "ENVELOPE(-100.86828265990628, -69.40343890991463, 55.011806547879615, 40.42541851679751)",
   "dcat_keyword_sm": [
-    "LiDAR",
     "FRI",
-    "SPL",
     "forestry",
-    "elevation",
     "Classified Point Cloud",
-    "ODCSYNC",
     "LIDAR",
     "Forest Resources Inventory",
     "open data",
-    "Single Photon LiDAR"
+    "Single Photon LiDAR",
+    "LiDAR",
+    "SPL",
+    "elevation",
+    "ODCSYNC"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -30,7 +30,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://geohub.lio.gov.on.ca/maps/lio::forest-resources-inventory-leaf-on-lidar\"}",
   "dct_rights_sm": [
-    "<div><a href='https://www.ontario.ca/page/open-government-licence-ontario' rel='nofollow ugc'>Open Government Licence – Ontario</a></div>"
+    "Open Government Licence – Ontario"
   ],
   "dct_title_s": "Forest Resources Inventory leaf-on LiDAR",
   "gbl_mdModified_dt": "2026-03-18T15:27:25Z",

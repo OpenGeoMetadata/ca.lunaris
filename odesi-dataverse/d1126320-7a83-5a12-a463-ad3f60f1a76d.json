@@ -1,8 +1,5 @@
 {
   "dcat_keyword_sm": [
-    "Household",
-    "Labour force",
-    "Family",
     "Marital status",
     "Shelter",
     "Ethnic origin",
@@ -10,30 +7,33 @@
     "Age",
     "Commuting",
     "Full time work",
-    "Dwelling",
     "Unpaid work",
     "Language",
     "Mobility",
     "Immigration",
-    "Aboriginal",
     "Citizenship",
-    "Employment",
     "Self-employment",
     "Investment",
     "Income",
-    "Part time work",
-    "Wages",
-    "Education",
     "Visible minority",
     "Pension",
     "First Nation",
     "Birthplace",
     "Census of Population",
+    "Household",
+    "Labour force",
+    "Family",
+    "Dwelling",
+    "Aboriginal",
+    "Employment",
+    "Part time work",
+    "Wages",
+    "Education",
     "Mother tongue"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
-    "Statistics Canada (Statisitcs Canada, Special Surveys Division, imtd-E-1994, Statistics Canada, StatCan, Statcan, Labour Satistics Division, Social and Aboriginal Division, Labour Statistics Division, Health Statistics Division, Centre for Income and Socioeconomic Well-being Statistics, Centre for Housing and Income Statistics, Government of Canada, Canada, Business Register Division)."
+    "Statistics Canada (Statisitcs Canada, imtd-E-1994, Statcan, Statistics Canada, StatCan, Canada, Business Register Division, Health Statistics Division, Social and Aboriginal Division, Labour Satistics Division, Labour Statistics Division, Special Surveys Division, Centre for Housing and Income Statistics, Centre for Income and Socioeconomic Well-being Statistics, Government of Canada)."
   ],
   "dct_description_sm": [
     "Notes: <p><strong>Reduced level of detail</strong></p> <ul> <li>The smallest geographic unit in the 2016 PUMF is the census metropolitan area (CMA). Data at the scale of geographic areas smaller than CMAs are not provided for this product. Also, the user will find that this product contains only information on the largest census metropolitan areas and the provinces. The Yukon, the Northwest Territories and Nunavut are grouped under the term 'Northern Canada.'</li> <li>Furthermore, the data have been aggregated in such a way as to preserve confidentiality while, at the same time, providing as much detail as possible in order to maintain the analytical value of the file. For example, the data on ethnic origin do not indicate \"Inuit\", but the more general category \"North American Aboriginal origins\". This category also includes other aboriginal groups, such as \"Métis\".</li> </ul> <p><strong>Data not available</strong></p> <ul> <li>For some records, the codes for certain variables were changed to indicate ‘Not available,’ so as to ensure non-disclosure of individual respondent identity and characteristics. Users should be aware of the existence of this category when producing statistical tables as this may result in counts that are smaller than published counts.</li> </ul> <p><strong>Lower and upper income limits</strong></p> <ul> <li>The PUMF contains lower and upper income limits. Thus, the data on total income and sources of income are adjusted proportionally. Lower and upper limits are also applied to certain dwelling variables such as ‘value of dwelling.’</li> </ul> <p><strong>Rounding</strong></p> <ul> <li>For all quantitative variables, the data are rounded to base 100, 1,000 or 10,000.</li> </ul> <p><strong>Content changes</strong></p> <ul> <li>The removal of: <ul> <li>The religion variable, as religion was not asked in 2016.</li> <li>Low-income measure, market income (LOLIMMI).</li> <li>The replacement of Owner’s major payment (OMP) and Gross rent (GROSRT) by Shelter Cost (SHELCO)</li> </ul> </li> <li>The addition of: <ul> <li>Structural type of dwelling (DTYPE)</li> <li>Housing core need indicator (HCORENEED_IND)</li> <li>Immigration: Admission category - Summary (IMMCAT5)</li> <li>Education: Major field of study STEM & BHASE (non-STEM) groupings (CIP2011_STEM_SUM)</li> </ul> </li> <li>Additional categories have been added to the following variables <ul> <li>Other country of Citizenship (CITOTH)</li> <li>Place of birth (POB)</li> <li>Home language (HLANO)</li> <li>Mother tongue (MTNNO)</li> </ul> </li> </ul>;",
@@ -47,7 +47,7 @@
   "dct_publisher_sm": [
     "Borealis"
   ],
-  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/654060_47990_272725/contents\"}",
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP3/XYEZYH\"}",
   "dct_spatial_sm": [
     "Canada"
   ],

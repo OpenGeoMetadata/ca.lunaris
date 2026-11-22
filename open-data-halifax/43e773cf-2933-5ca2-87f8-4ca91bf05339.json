@@ -1,14 +1,14 @@
 {
   "dcat_bbox": "ENVELOPE(-64.24081169559312, -62.08575408716849, 45.2756193308028, 44.41677057309032)",
   "dcat_keyword_sm": [
-    "Commercial Area",
     "Administrative",
-    "Tax",
     "Boundaries",
-    "Business Parks",
     "Area",
     "Rate",
-    "Industrial Park"
+    "Industrial Park",
+    "Commercial Area",
+    "Tax",
+    "Business Parks"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -27,7 +27,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://data-hrm.hub.arcgis.com/datasets/HRM::commercial-general-rates\"}",
   "dct_rights_sm": [
-    "<a href='https://data-hrm.hub.arcgis.com/pages/open-data-licence' rel='nofollow ugc'><span style='font-family:&quot;Avenir Next&quot;; font-size:11.25pt; background-image:initial; background-position:initial; background-size:initial; background-repeat:initial; background-attachment:initial; background-origin:initial; background-clip:initial;'>Open Data\nLicence</span></a>"
+    "Open Data Licence"
   ],
   "dct_title_s": "Commercial General Rates",
   "gbl_mdModified_dt": "2026-09-20T09:43:25Z",

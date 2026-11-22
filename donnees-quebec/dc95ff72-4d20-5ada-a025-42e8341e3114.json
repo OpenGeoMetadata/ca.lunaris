@@ -1,13 +1,13 @@
 {
   "dcat_keyword_sm": [
-    "Feu",
     "Circulation",
     "Signalisation",
     "SUM",
-    "PoleARTM",
     "Coordonnées géoréférencées",
     "Feu tricolor",
-    "Intersection"
+    "Intersection",
+    "Feu",
+    "PoleARTM"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -20,12 +20,15 @@
     "https://www.donneesquebec.ca/recherche/fr/dataset/02ebdab9-cbf3-4f56-8c29-79fa0ed0ed2e"
   ],
   "dct_issued_s": "2013-10-06",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ville de Montréal"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/02ebdab9-cbf3-4f56-8c29-79fa0ed0ed2e\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "Montréal, Québec, Canada"
@@ -35,7 +38,7 @@
     "Infrastructures"
   ],
   "dct_title_s": "Feux de circulation – emplacements toutes intersections",
-  "gbl_mdModified_dt": "2026-09-22T04:00:40Z",
+  "gbl_mdModified_dt": "2026-11-17T05:00:52Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

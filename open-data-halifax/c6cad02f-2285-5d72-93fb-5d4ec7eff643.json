@@ -1,17 +1,17 @@
 {
   "dcat_bbox": "ENVELOPE(-64.25, -62.08, 45.27, 44.43)",
   "dcat_keyword_sm": [
-    "LiDAR",
     "Bare Earth",
     "Topology",
-    "HRM",
     "DEM",
-    "Halifax Open Data",
     "Halifax Regional Municipality",
-    "Land",
     "Derived Dataset",
     "Elevation",
-    "Boundaries Topo"
+    "Boundaries Topo",
+    "LiDAR",
+    "HRM",
+    "Halifax Open Data",
+    "Land"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -30,7 +30,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://data-hrm.hub.arcgis.com/documents/HRM::lidar-dem-5m-2007\"}",
   "dct_rights_sm": [
-    "<p><a href='https://data-hrm.hub.arcgis.com/pages/open-data-licence' target='_blank' rel='nofollow ugc noopener noreferrer'>Open Data Licence</a><br /></p>"
+    "Open Data Licence"
   ],
   "dct_title_s": "LiDAR DEM 5m 2007",
   "gbl_mdModified_dt": "2025-12-19T17:23:22Z",

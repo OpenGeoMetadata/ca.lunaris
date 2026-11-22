@@ -2,18 +2,18 @@
   "dcat_keyword_sm": [
     "Asymptomic",
     "Hospital status",
-    "Coronavirus",
     "COVID-19",
-    "Custom extraction",
     "Public health",
     "Occupation",
     "Health",
     "Gender",
+    "Coronavirus",
+    "Custom extraction",
     "Symptoms"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
-    "Statistics Canada (Statisitcs Canada, Special Surveys Division, imtd-E-1994, Statistics Canada, StatCan, Statcan, Labour Satistics Division, Social and Aboriginal Division, Labour Statistics Division, Health Statistics Division, Centre for Income and Socioeconomic Well-being Statistics, Centre for Housing and Income Statistics, Government of Canada, Canada, Business Register Division)."
+    "Statistics Canada (Statisitcs Canada, imtd-E-1994, Statcan, Statistics Canada, StatCan, Canada, Business Register Division, Health Statistics Division, Social and Aboriginal Division, Labour Satistics Division, Labour Statistics Division, Special Surveys Division, Centre for Housing and Income Statistics, Centre for Income and Socioeconomic Well-being Statistics, Government of Canada)."
   ],
   "dct_description_sm": [
     "<p>This dataset provides Canadians and researchers with preliminary data on the confirmed cases of coronavirus (COVID-19) in Canada. Given the rapidly-evolving nature of this situation, these data are considered preliminary.</p>\n<p>The dataset was downloaded from <a href=\"https://www150.statcan.gc.ca/n1/pub/13-26-0003/132600032020001-eng.htm\">Statistics Canada</a> as a CSV file. Due to the size of the data file, it was imported into SPSS from which 5 CSV files were exported based on the region variable. The regions are Atlantic, Quebec, Ontario and Nunavut, Prairies and Northwest Territories, and British Columbia and Yukon.</p>\n<p>This dataset is a custom extraction of <a href=\"https://www150.statcan.gc.ca/n1/pub/13-26-0003/132600032020001-eng.htm\">Preliminary dataset on confirmed cases of COVID-19, Public Health Agency of Canada</a></p>"
@@ -26,7 +26,7 @@
   "dct_publisher_sm": [
     "Borealis"
   ],
-  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/285567/contents\"}",
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP3/SX6NIY\"}",
   "dct_rights_sm": [
     "Statistics Canada Open Licence"
   ],

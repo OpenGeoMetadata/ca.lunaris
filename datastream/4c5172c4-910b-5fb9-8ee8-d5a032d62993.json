@@ -1,16 +1,16 @@
 {
   "dcat_bbox": "ENVELOPE(-93.79203, -93.713115, 49.745744, 49.649027)",
   "dcat_keyword_sm": [
-    " Hydrology",
     " Stream Chemistry",
     " Stream Temperature",
-    " Flow",
     " Water Quality",
     " Lake Flow",
-    " Lake Level",
     " Discharge",
     "IISD Experimental Lakes Area",
-    " LTER"
+    " LTER",
+    " Hydrology",
+    " Flow",
+    " Lake Level"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -31,7 +31,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.25976/2f23-gr01\"}",
   "dct_title_s": "IISD Experimental Lakes Area: Hydrology - Stream Flow, Stream Temperature, and Lake Level",
-  "gbl_mdModified_dt": "2026-09-18T19:43:55Z",
+  "gbl_mdModified_dt": "2026-10-07T17:01:01Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

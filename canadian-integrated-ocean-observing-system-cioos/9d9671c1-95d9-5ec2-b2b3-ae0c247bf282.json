@@ -1,0 +1,58 @@
+{
+  "dcat_bbox": "ENVELOPE(-144.070066, -132.075683, 46.058066, 57.010483)",
+  "dcat_keyword_sm": [
+    "abondance-et-distribution-de-poissons",
+    "international-year-of-the-salmon",
+    "specimen",
+    "north-pacific-ocean",
+    "trawl",
+    "oncorhynchus",
+    "salmonidae",
+    "fishabundanceanddistribution",
+    "animalia",
+    "chordata",
+    "salmoniformes",
+    "animalia",
+    "salmonidae",
+    "catch",
+    "oceans",
+    "chordata",
+    "oncorhynchus",
+    "salmoniformes"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_alternative_sm": [
+    "Données de chalutage du NGCC Sir John Franklin pendant l'expédition hivernale en haute mer de l'Année internationale du saumon dans le Pacifique 2022"
+  ],
+  "dct_creator_sm": [
+    "King, Jackie R. (Fisheries and Oceans Canada, Department of Fisheries and Oceans).",
+    "Tabata, Amy (Fisheries and Oceans Canada).",
+    "Freshwater, Cameron (Fisheries and Oceans Canada, Fisheries and Oceans Canada).",
+    "Zubkowski, Tyler (Fisheries and Oceans Canada).",
+    "North Pacific Anadromous Fish Commission."
+  ],
+  "dct_description_sm": [
+    "This data set contains the at sea data collected by Fisheries and Oceans Canada (DFO) in the eastern Gulf of Alaska, aboard the CCGS Sir John Franklin, in contribution to the 2022 International Year of the Salmon (IYS) Pan-Pacific Winter Expedition coordinated by the North Pacific Anadromous Fish Commission (NPAFC). This data package contains three separate components; event, catch, and specimen. The event data contains all of the sampling event information, including time, location, and duration. All dates and times are in UTC, depth measurements are in meters and distance measurements are in kilometers. The catch data contains all of the catch records, as counts and weights, for each species/taxa at each station. The sampling method for every catch weight should be total weight, and all weights are in kilograms. Weights too small to be weighed accurately are recorded as “Trace”. The specimen data contains individual lengths and weights for sampled individuals from each station. Specimen lengths are in millimeters and specimen weights are in grams. To join event information to catch or specimen information, join on the station event id field. To join catch and specimen data, join on the catch id field. \n\nThis data is contained in Canadian Technical Report of Fisheries and Aquatic Sciences, which should be referenced in any use of this data as follows: \n\nKing, J.R., Freshwater, C., Tabata, A.M., Zubkowski, T.B., Stanley, C., Wright, C., Anderson, E.D., and Flynn, K.L. 2022. Eastern Gulf of Alaska Pacific Salmon Trawl Survey, February 19 - March 21, 2022 onboard the CCGS Sir John Franklin as contribution to the International Year of the Salmon Pan-Pacific Winter High Seas Expedition. Can. Tech. Rep. Fish. Aquat. Sci. 3502: vii + 61 p.",
+    "Cet ensemble de données contient les données en mer recueillies par Pêches et Océans Canada (MPO) dans l'est du golfe d'Alaska, à bord du NGCC Sir John Franklin, en contribution à l'expédition hivernale panpacifique 2022 de l'Année internationale du saumon (IYS) coordonnée par la Commission des poissons anadromes du Pacifique Nord ( NPAC). Ce package de données contient trois composants distincts : événement, capture et spécimen. Les données d'événement contiennent toutes les informations d'événement d'échantillonnage, y compris l'heure, le lieu et la durée. Toutes les dates et heures sont en UTC, les mesures de profondeur en mètres et les mesures de distance en kilomètres. Les données de capture contiennent tous les enregistrements de captures, sous forme de dénombrements et de poids, pour chaque espèce/taxon à chaque station. La méthode d'échantillonnage pour chaque poids de prise doit être le poids total, et tous les poids sont exprimés en kilogrammes. Les poids trop petits pour être pesés avec précision sont enregistrés comme « Trace ». Les données des échantillons contiennent les longueurs et les poids individuels des individus échantillonnés à chaque station. La longueur des échantillons est exprimée en millimètres et le poids des échantillons en grammes. Pour joindre les informations d'événement aux informations de capture ou de spécimen, joignez-vous au champ ID d'événement de la station. Pour joindre les données de capture et de spécimen, joignez-les dans le champ ID de capture. \n\nCes données sont contenues dans le Rapport technique canadien des sciences halieutiques et aquatiques, qui doit être référencé dans toute utilisation de ces données comme suit : \n\nKing, J.R., Freshwater, C., Tabata, A.M., Zubkowski, T.B., Stanley, C., Wright, C., Anderson, E.D., et Flynn, K.L. 2022. Eastern Gulf of Alaska Pacific Salmon Trawl Survey, du 19 février au 21 mars 2022 à bord du NGCC Sir John Franklin en tant que contribution à l'expédition hivernale en haute mer de l'Année internationale du saumon dans le Pacifique. Pouvez. Technologie. Rép. Fish. Aquat. Sci. 3502 : vii + 61 p."
+  ],
+  "dct_identifier_sm": [
+    "https://catalogue.cioos.ca/dataset/a5659c13-e4ed-419f-ac46-76a4f89289ca"
+  ],
+  "dct_issued_s": "2022-02-22",
+  "dct_publisher_sm": [
+    "SIOOC-Pacifique"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://catalogue.cioos.ca/dataset/a5659c13-e4ed-419f-ac46-76a4f89289ca\"}",
+  "dct_rights_sm": [
+    "Creative Commons Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "dct_title_s": "Trawl Data from the CCGS Sir John Franklin during the 2022 International Year of the Salmon Pan-Pacific Winter High Seas Expedition",
+  "gbl_mdModified_dt": "2026-09-16T20:33:23Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "9d9671c1-95d9-5ec2-b2b3-ae0c247bf282",
+  "locn_geometry": "ENVELOPE(-144.070066, -132.075683, 46.058066, 57.010483)",
+  "schema_provider_s": "Canadian Integrated Ocean Observing System (CIOOS)"
+}

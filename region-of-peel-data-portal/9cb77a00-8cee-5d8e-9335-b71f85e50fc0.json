@@ -2,14 +2,14 @@
   "dcat_bbox": "ENVELOPE(-80.14909821289127, -79.52662506835937, 43.993596578844, 43.47840414381741)",
   "dcat_keyword_sm": [
     "Transportation",
-    "work",
     "Open Data",
-    "travel",
     "Demographics",
+    "commute",
+    "work",
+    "travel",
     "2016 Census",
     "Census",
-    "residence",
-    "commute"
+    "residence"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -28,7 +28,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://data.peelregion.ca/datasets/RegionofPeel::2016-census-commute-flows\"}",
   "dct_rights_sm": [
-    "<a href='https://www.statcan.gc.ca/eng/reference/licence' target='_blank'>Statistics Canada Open License</a>"
+    "Statistics Canada Open License"
   ],
   "dct_title_s": "2016 Census Commute Flows",
   "gbl_mdModified_dt": "2024-01-13T15:36:27Z",

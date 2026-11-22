@@ -2,13 +2,13 @@
   "dcat_bbox": "ENVELOPE(-123.0237, -122.8926, 49.2898, 49.1912)",
   "dcat_keyword_sm": [
     "Transportation",
-    "Intersection",
-    "Roads",
     "Roads & Traffic",
     "Traffic",
     "Streets",
-    "Burnaby",
-    "Traffic Signal"
+    "Traffic Signal",
+    "Intersection",
+    "Roads",
+    "Burnaby"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -27,7 +27,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://data.burnaby.ca/datasets/burnaby::traffic-signals\"}",
   "dct_rights_sm": [
-    "<a href='https://data.burnaby.ca/pages/open-government-licence' target='_blank' rel='nofollow ugc noopener noreferrer'>https://data.burnaby.ca/pages/open-government-licence</a>"
+    "https://data.burnaby.ca/pages/open-government-licence"
   ],
   "dct_title_s": "Traffic Signals",
   "gbl_mdModified_dt": "2023-08-25T19:24:25Z",

@@ -1,9 +1,9 @@
 {
   "dcat_bbox": "ENVELOPE(-139.0533, -110.423, 60.60766, 47.68929)",
   "dcat_keyword_sm": [
+    "Landscape ecology",
     "Wildlife",
     "Ursus arctos",
-    "Landscape ecology",
     "skull size",
     "Grizzly Bear"
   ],
@@ -11,7 +11,7 @@
   "dct_creator_sm": [
     "Van Elslander, Jonathan (University of British Columbia, University of British Columbia, Okanagan). ORCID: https://orcid.org/0000-0003-4854-1124",
     "Mowat, Garth (British Columbia Ministry of Water, Lands, and Resource Stewardship, University of British Columbia). ORCID: https://orcid.org/0000-0001-5576-2043",
-    "Bourbonnais, Mathieu (University of British Columbia, University of British Columbia, Okanagan). ORCID: https://orcid.org/0000-0002-8781-1978"
+    "Bourbonnais, Mathieu (University of British Columbia, Okanagan, University of British Columbia). ORCID: https://orcid.org/0000-0002-8781-1978"
   ],
   "dct_description_sm": [
     "Maps of grizzly bear skull size developed based on the data in the British Columbia's Compulsory Inspection database (<a href=\"https://catalogue.data.gov.bc.ca/dataset/45711667-7878-4d86-8b5e-d0be5997dd16\">url: https://catalogue.data.gov.bc.ca/dataset/45711667-7878-4d86-8b5e-d0be5997dd16</a>). NAD83/BC Albers projectiong (EPSG: 3005). 1km resolution.\n\nWe considered the skull length (in millimetres) of all male bears in the database over the age of seven (n = 3451) and female bears above the age of 5 (n = 5871), ages by which they are thought to have reached their full size (Mowat and Heard 2006, <a href=\"doi.org/10.1139/z06-016\">doi.org/10.1139/z06-016</a>). Using these data, we generated predicted maps of male and female skull size for the province by interpolating measured skull length using a simple kriging process based on a Gaussian variogram model with the R package gstat (Pebesma 2004, <a href=\"doi.org/10.1016/j.cageo.2004.03.012\">doi.org/10.1016/j.cageo.2004.03.012</a>), generating a raster with 1km resolution."
@@ -24,7 +24,7 @@
   "dct_publisher_sm": [
     "Borealis"
   ],
-  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/986967_73901/contents\"}",
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP3/RXSHWQ\"}",
   "dct_rights_sm": [
     "CC BY-NC 4.0"
   ],

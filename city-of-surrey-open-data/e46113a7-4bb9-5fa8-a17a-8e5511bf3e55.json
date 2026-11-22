@@ -1,11 +1,11 @@
 {
-  "dcat_bbox": "ENVELOPE(-123.0851352987687, -122.39442239585554, 49.24047113995973, 48.98382688907642)",
+  "dcat_bbox": "ENVELOPE(-122.91366256345718, -122.67874152490512, 49.219148085428195, 49.00201369661443)",
   "dcat_keyword_sm": [
     "transportation",
     "Open Data",
     "recreation",
-    "bike",
     "health",
+    "bike",
     "route",
     "bicycle",
     "fitness"
@@ -23,13 +23,16 @@
     "City of Surrey Open Data"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://opendata-surrey.hub.arcgis.com/datasets/surrey::bike-routes-1\"}",
+  "dct_rights_sm": [
+    "Dataset terms and usage guidelines are outlined in the Open Data License ."
+  ],
   "dct_title_s": "Bike Routes",
-  "gbl_mdModified_dt": "2026-02-20T01:11:26Z",
+  "gbl_mdModified_dt": "2026-11-11T02:52:20Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "id": "e46113a7-4bb9-5fa8-a17a-8e5511bf3e55",
-  "locn_geometry": "ENVELOPE(-123.0851352987687, -122.39442239585554, 49.24047113995973, 48.98382688907642)",
+  "locn_geometry": "ENVELOPE(-122.91366256345718, -122.67874152490512, 49.219148085428195, 49.00201369661443)",
   "schema_provider_s": "City of Surrey Open Data"
 }

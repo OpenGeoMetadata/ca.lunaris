@@ -1,17 +1,17 @@
 {
   "dcat_bbox": "ENVELOPE(-123.0851352987687, -122.39442239585554, 49.24047113995973, 48.98382688907642)",
   "dcat_keyword_sm": [
-    "grit",
     "Infrastructure",
     "Open Data",
-    "flow",
-    "sanitary",
-    "valve",
-    "chamber",
     "node",
     "Sanitary",
     "pigging",
-    "riser"
+    "riser",
+    "grit",
+    "flow",
+    "sanitary",
+    "valve",
+    "chamber"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -26,8 +26,11 @@
     "City of Surrey Open Data"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://opendata-surrey.hub.arcgis.com/datasets/surrey::sanitary-flow-system-nodes\"}",
+  "dct_rights_sm": [
+    "Dataset terms and usage guidelines are outlined in the Open Data License ."
+  ],
   "dct_title_s": "Sanitary Flow System Nodes",
-  "gbl_mdModified_dt": "2026-02-20T02:02:46Z",
+  "gbl_mdModified_dt": "2026-11-01T17:19:43Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

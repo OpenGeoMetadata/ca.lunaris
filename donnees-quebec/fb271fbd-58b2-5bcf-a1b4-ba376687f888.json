@@ -3,14 +3,14 @@
     "Nombre de départs",
     "Jours hospitalisation",
     "Chirurgie un jour",
+    "Hospitalisation",
+    "Soins physiques courte durée",
+    "Durée hospitalisation",
+    "Soins psychiatriques courte durée",
     "Med-Écho",
     "Soins post-mortem",
-    "Hospitalisation",
     "Soins courte durée",
-    "Soins physiques courte durée",
-    "Québec",
-    "Durée hospitalisation",
-    "Soins psychiatriques courte durée"
+    "Québec"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -23,12 +23,15 @@
     "https://www.donneesquebec.ca/recherche/fr/dataset/06f6f823-ff7b-490c-a926-8c18315ee656"
   ],
   "dct_issued_s": "2017-08-18",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ministère de la Santé et des services sociaux"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/06f6f823-ff7b-490c-a926-8c18315ee656\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "Québec, Canada"
@@ -37,7 +40,7 @@
     "Santé"
   ],
   "dct_title_s": "MED-ÉCHO - Rapport S17 - Sommaire des départs selon les jours d'hospitalisation par type de soins",
-  "gbl_mdModified_dt": "2026-04-29T19:17:37Z",
+  "gbl_mdModified_dt": "2026-10-21T17:40:56Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

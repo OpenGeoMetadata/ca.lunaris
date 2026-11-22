@@ -2,10 +2,10 @@
   "dcat_bbox": "ENVELOPE(-122.918837, -122.668523, 49.232301, 48.989585)",
   "dcat_keyword_sm": [
     "Open Data",
-    "recycling",
     "garbage",
-    "collection",
-    "community"
+    "community",
+    "recycling",
+    "collection"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -20,8 +20,11 @@
     "City of Surrey Open Data"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://opendata-surrey.hub.arcgis.com/datasets/surrey::collection-secondary-suites\"}",
+  "dct_rights_sm": [
+    "Dataset terms and usage guidelines are outlined in the Open Data License ."
+  ],
   "dct_title_s": "Collection Secondary Suites",
-  "gbl_mdModified_dt": "2026-02-02T17:00:02Z",
+  "gbl_mdModified_dt": "2026-11-01T17:33:39Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

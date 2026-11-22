@@ -1,20 +1,20 @@
 {
   "dcat_keyword_sm": [
     "Nombre de départs",
-    "Séjour hospitalier",
-    "Séjour total",
     "Chirurgie un jour",
-    "Med-Écho",
-    "Soins post-mortem",
     "Diagnostic principal",
     "Hospitalisation",
+    "Soins physiques courte durée",
+    "CIM-10",
+    "Soins psychiatriques courte durée",
+    "Séjour hospitalier",
+    "Séjour total",
+    "Med-Écho",
+    "Soins post-mortem",
     "Nombre de cas",
     "Soins courte durée",
-    "Soins physiques courte durée",
     "Québec",
-    "CIM-10",
-    "Diagnostic associé",
-    "Soins psychiatriques courte durée"
+    "Diagnostic associé"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -27,12 +27,15 @@
     "https://www.donneesquebec.ca/recherche/fr/dataset/103148dd-6efe-4413-9dc7-bb52d9b279e1"
   ],
   "dct_issued_s": "2016-12-13",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
-    "Ministère de la Santé et des services sociaux"
+    "Ministère de la Santé, de la Prévention et des Aînés"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/103148dd-6efe-4413-9dc7-bb52d9b279e1\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "Québec, Canada"
@@ -41,7 +44,7 @@
     "Santé"
   ],
   "dct_title_s": "MED-ÉCHO - Rapport S01 - Données sur les diagnostics principal et associés selon séjour et sexe",
-  "gbl_mdModified_dt": "2026-04-29T21:41:19Z",
+  "gbl_mdModified_dt": "2026-10-15T13:52:52Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

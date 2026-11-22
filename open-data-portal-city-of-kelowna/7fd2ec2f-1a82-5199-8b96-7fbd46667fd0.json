@@ -1,14 +1,14 @@
 {
   "dcat_bbox": "ENVELOPE(-0.0001, 0.0, 0.0001, 0.0)",
   "dcat_keyword_sm": [
-    "cycle track",
     "transportation",
+    "sidewalk",
+    "path",
+    "cycle track",
     "pedestrian network",
     "bicycle network",
     "bike",
-    "sidewalk",
-    "shared use pathway",
-    "path"
+    "shared use pathway"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -27,7 +27,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://opendata.kelowna.ca/datasets/kelowna::active-transportation-network\"}",
   "dct_rights_sm": [
-    "<a href='http://apps.kelowna.ca/images/opendata/opengovernmentlicence.pdf'>Licence</a>"
+    "Licence"
   ],
   "dct_title_s": "Active Transportation Network",
   "gbl_mdModified_dt": "2025-10-06T15:54:13Z",

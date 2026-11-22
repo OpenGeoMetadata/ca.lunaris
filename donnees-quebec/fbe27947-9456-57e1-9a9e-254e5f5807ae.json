@@ -1,25 +1,29 @@
 {
   "dcat_keyword_sm": [
     "Droits foncier",
-    "Baux de villégiature"
+    "Baux de villégiature",
+    "DGIG"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
     "Direction générale du territoire public."
   ],
   "dct_description_sm": [
-    "Le produit de la couche des droits fonciers (baux) contient le centroïde ou, dans certains cas, le contour des baux de location octroyé par le gouvernement du Québec, ou octroyé par les MRC et villes signataires d’une entente de délégation de la gestion foncière et de la gestion de l’exploitation du sable et du gravier sur les terres du domaine de l’État.\r\n\r\nLes principales composantes sont :\r\n\r\n* Fins personnelles (ex. : résidence principale, chalet, abri sommaire en forêt)\r\n* Fins commerciales (ex. : pourvoirie, site touristique, pisciculture, scierie)\r\n* Fins d’intérêt public (ex. : télécommunications)\r\n* Fins municipales (activités récréatives ou sportives)\r\n* Fins communautaires (abri, refuge, relais, sentier)\r\n\r\nSelon le cas, les sources de données sont :\r\n\r\n* Saisies GPS\r\n* Photographies aériennes\r\n* Relevés d’arpentage"
+    "<div style=\"display:flex; border:1px solid #d8d8d8; margin:15px 0; background:#ffffff;\">\r\n  <div style=\"background:#eadb8b; padding:15px; display:flex; align-items:center;\">\r\n    ⚠️\r\n  </div>\r\n  <div style=\"padding:15px;\">\r\n    <strong>Avis d'interruption temporaire à venir</strong><br>\r\n Les ressources associées à ce jeu de données seront indisponibles du 25 novembre à 18 h 30 au 29 novembre. Elles seront de nouveau accessibles à compter du 30 novembre à 8 h 30.\r\n  </div>\r\n</div></tr>\r\n</table>\r\nLe produit de la couche des droits fonciers (baux) contient le centroïde ou, dans certains cas, le contour des baux de location octroyé par le gouvernement du Québec, ou octroyé par les MRC et villes signataires d’une entente de délégation de la gestion foncière et de la gestion de l’exploitation du sable et du gravier sur les terres du domaine de l’État.\r\n\r\nLes principales composantes sont :\r\n\r\n* Fins personnelles (ex. : résidence principale, chalet, abri sommaire en forêt)\r\n* Fins commerciales (ex. : pourvoirie, site touristique, pisciculture, scierie)\r\n* Fins d’intérêt public (ex. : télécommunications)\r\n* Fins municipales (activités récréatives ou sportives)\r\n* Fins communautaires (abri, refuge, relais, sentier)\r\n\r\nSelon le cas, les sources de données sont :\r\n\r\n* Saisies GPS\r\n* Photographies aériennes\r\n* Relevés d’arpentage"
   ],
   "dct_identifier_sm": [
     "https://www.donneesquebec.ca/recherche/fr/dataset/907bc3d7-1a48-4ed0-8b1d-71f05fa1c81b"
   ],
   "dct_issued_s": "2019-12-17",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ministère des Ressources naturelles et des Forêts"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/907bc3d7-1a48-4ed0-8b1d-71f05fa1c81b\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "Québec, Canada"
@@ -28,7 +32,7 @@
     "Gouvernement et finances"
   ],
   "dct_title_s": "Couche des droits fonciers (baux)",
-  "gbl_mdModified_dt": "2026-08-11T11:57:39Z",
+  "gbl_mdModified_dt": "2026-11-12T20:13:50Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

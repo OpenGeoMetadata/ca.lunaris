@@ -1,15 +1,15 @@
 {
-  "dcat_bbox": "ENVELOPE(-122.90250415370052, -122.67897627520864, 49.21438463040193, 49.003432371276176)",
+  "dcat_bbox": "ENVELOPE(-123.0851352987687, -122.39442239585554, 49.24047113995973, 48.98382688907642)",
   "dcat_keyword_sm": [
     "Infrastructure",
     "Open Data",
     "classification",
-    "water",
     "fish",
     "Drainage",
-    "lake",
     "bodies",
-    "wetland"
+    "wetland",
+    "water",
+    "lake"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -24,13 +24,16 @@
     "City of Surrey Open Data"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://opendata-surrey.hub.arcgis.com/datasets/surrey::drainage-water-bodies\"}",
+  "dct_rights_sm": [
+    "Dataset terms and usage guidelines are outlined in the Open Data License ."
+  ],
   "dct_title_s": "Drainage Water Bodies",
-  "gbl_mdModified_dt": "2026-07-03T23:11:16Z",
+  "gbl_mdModified_dt": "2026-11-01T16:52:02Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "id": "12aee702-9e8a-5d61-b60f-d7dcd69f6377",
-  "locn_geometry": "ENVELOPE(-122.90250415370052, -122.67897627520864, 49.21438463040193, 49.003432371276176)",
+  "locn_geometry": "ENVELOPE(-123.0851352987687, -122.39442239585554, 49.24047113995973, 48.98382688907642)",
   "schema_provider_s": "City of Surrey Open Data"
 }

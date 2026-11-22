@@ -2,17 +2,17 @@
   "dcat_keyword_sm": [
     "Géoréférencement",
     "Adresses géolocalisées",
-    "Référentiel adresses",
-    "Géolocalisation",
-    "Adresses civique Québec",
     "Base de donnees adresses",
     "Localisation des adresses",
     "Fichier adresses",
-    "Adresses civiques",
-    "Points adresse",
     "Adresses municipales",
     "Adresses municipales Québec",
     "Adresses",
+    "Référentiel adresses",
+    "Géolocalisation",
+    "Adresses civique Québec",
+    "Adresses civiques",
+    "Points adresse",
     "DGIG"
   ],
   "dct_accessRights_s": "Public",
@@ -20,18 +20,21 @@
     "Secteur de l'infrastructure foncière et de l'information géospatiale - Direction générale de l’information géospatiale ."
   ],
   "dct_description_sm": [
-    "<span style=\"color:#043D5F\"><strong>Veuillez noter qu’un service Web est présentement en développement et sera lancé à l'été 2026 . Pour être informé dès sa mise en ligne et rester à l’affût des nouveautés géospatiales, abonnez-vous à notre infolettre [ActuGÉO.](https://mrnf.gouv.qc.ca/ministere/cartes-information-geographique/repertoire-services-web-donnees-geographiques/actugeo/)</strong></span>\r\n\r\nLe Référentiel québécois des adresses (RQA) regroupe l’ensemble des adresses municipales du territoire québécois ainsi que plusieurs attributs qui y sont associés, notamment les composantes principales suivantes :\r\n\r\n* Le numéro municipal\r\n* Le suffixe\r\n* L’unité (appartement/bureau/locaux)\r\n* Le nom de la rue (odonyme)\r\n* Le nom et le code de la municipalité\r\n* Le code postal <sup>MO</sup>\r\n* L’usage principal (catégorie)\r\n* La date de création, de modification et de retrait\r\n* La latitude et la longitude\r\n* Etc.\r\n\r\nCe référentiel d’adresses géolocalisées est mis à jour mensuellement, et il est offert dans un format de type fichier unique (*flat file*).\r\n\r\nUn [fichier CSV](https://diffusion.mern.gouv.qc.ca/diffusion/RGQ/Vectoriel/Theme/Local/Odonymes_Renvois/CSV/Odonymes_renvois.csv) contenant l’ensemble des odonymes ainsi que les renvois est également disponible dans la section données ci-dessous. Les renvois permettent d’effectuer le suivi des modifications apportées aux noms de rues. \r\n\r\nLe RQA est issu de l’intégration de données en collaboration avec le milieu municipal et les partenaires de production : Élections Québec, le ministère des Affaires municipales et de l’Habitation, et le ministère des Transports et de la Mobilité durable. \r\n\r\nLe RQA peut être utilisé en complément du [Référentiel québécois du réseau routier (RQRR)](https://www.donneesquebec.ca/recherche/dataset/referentiel-quebecois-du-reseau-routier).\r\n\r\n<small>*« Code postal » est une marque officielle de la Société canadienne des postes*</small>"
+    "<div style=\"display:flex; border:1px solid #d8d8d8; margin:15px 0; background:#ffffff;\">\r\n  <div style=\"background:#eadb8b; padding:15px; display:flex; align-items:center;\">\r\n    ⚠️\r\n  </div>\r\n  <div style=\"padding:15px;\">\r\n    <strong>Avis d'interruption temporaire à venir</strong><br>\r\n Les ressources associées à ce jeu de données seront indisponibles du 25 novembre à 18 h 30 au 29 novembre. Elles seront de nouveau accessibles à compter du 30 novembre à 8 h 30.\r\n  </div>\r\n</div></tr>\r\n</table>\r\n<span style=\"color:#043D5F\"><strong>Les services Web sont maintenant disponibles! Consultez la section Service Web pour plus d'information.</strong></span>\r\n\r\nLe Référentiel québécois des adresses (RQA) regroupe l’ensemble des adresses municipales du territoire québécois ainsi que plusieurs attributs qui y sont associés, notamment les composantes principales suivantes :\r\n\r\n* Le numéro municipal\r\n* Le suffixe\r\n* L’unité (appartement/bureau/locaux)\r\n* Le nom de la rue (odonyme)\r\n* Le nom et le code de la municipalité\r\n* Le code postal <sup>MO</sup>\r\n* L’usage principal (catégorie)\r\n* La date de création, de modification et de retrait\r\n* La latitude et la longitude\r\n* Etc.\r\n\r\nCe référentiel d’adresses géolocalisées est mis à jour mensuellement, et il est offert dans un format de type fichier unique (*flat file*).\r\n\r\nUn [fichier CSV](https://diffusion.mern.gouv.qc.ca/diffusion/RGQ/Vectoriel/Theme/Local/Odonymes_Renvois/CSV/Odonymes_renvois.csv) contenant l’ensemble des odonymes ainsi que les renvois est également disponible dans la section données ci-dessous. Les renvois permettent d’effectuer le suivi des modifications apportées aux noms de rues. \r\n\r\nLe RQA est issu de l’intégration de données en collaboration avec le milieu municipal et les partenaires de production : Élections Québec, le ministère des Affaires municipales et de l’Habitation, et le ministère des Transports et de la Mobilité durable. \r\n\r\nLe RQA peut être utilisé en complément du [Référentiel québécois du réseau routier (RQRR)](https://www.donneesquebec.ca/recherche/dataset/referentiel-quebecois-du-reseau-routier).\r\n\r\n<small>*« Code postal » est une marque officielle de la Société canadienne des postes*</small>"
   ],
   "dct_identifier_sm": [
     "https://www.donneesquebec.ca/recherche/fr/dataset/36e34a64-52dc-4fa1-9fb8-15cde1f2448f"
   ],
   "dct_issued_s": "2025-10-01",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ministère des Ressources naturelles et des Forêts"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/36e34a64-52dc-4fa1-9fb8-15cde1f2448f\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "Québec, Canada"
@@ -40,7 +43,7 @@
     "Infrastructures"
   ],
   "dct_title_s": "Référentiel québécois des adresses",
-  "gbl_mdModified_dt": "2026-09-15T12:59:04Z",
+  "gbl_mdModified_dt": "2026-11-16T14:14:37Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

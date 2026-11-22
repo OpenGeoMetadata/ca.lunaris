@@ -1,29 +1,29 @@
 {
   "dcat_bbox": "ENVELOPE(-95.0, -50.0, 63.0, 34.0)",
   "dcat_keyword_sm": [
-    "Climatologie--Mensurations",
     "Flood events",
     "Inondations--Facteurs climatiques",
+    "North America",
+    "Transition extratropicale",
+    "Hydrometeorology",
+    "Climatology",
+    "Climatologie--Mensurations",
     "Hydrology",
     "Hydrométéorologie--Méthodes statistiques",
     "River floods",
     "Cyclones",
-    "North America",
-    "Transition extratropicale",
-    "Hydrometeorology",
-    "Extratropical Cyclone",
-    "Climatology"
+    "Extratropical Cyclone"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
     "Gagnon, Clarence (Université Laval. Département de génie civil et de génie des eaux, Université Laval). ORCID: https://orcid.org/0009-0001-7112-2422",
     "Nadeau, Daniel F. (Université Laval. Département de génie civil et de génie des eaux, CentrEau - Quebec Water Management Research Centre, Université Laval). ORCID: https://orcid.org/0000-0002-4006-2623",
-    "Di Luca, Alejandro (Université du Québec à Montréal, UQAM | Université du Québec à Montréal, Université du Québec à Montréal. Département des sciences de la terre et de l'atmosphère). ORCID: https://orcid.org/0000-0002-1481-2961",
+    "Di Luca, Alejandro (UQAM | Université du Québec à Montréal, Université du Québec à Montréal. Département des sciences de la terre et de l'atmosphère, Université du Québec à Montréal). ORCID: https://orcid.org/0000-0002-1481-2961",
     "Brault, Benoit (Université Laval. Département de génie civil et de génie des eaux, Université Laval).",
     "Hamon, Romane (Université Laval. Département de génie civil et de génie des eaux). ORCID: https://orcid.org/0000-0003-4438-6833",
     "Roy, Nicolas L. (Université Laval. Département de génie civil et de génie des eaux). ORCID: https://orcid.org/0009-0004-0504-1327",
-    "Bourgault, Marc-André (Université Laval. Département de géographie, Université Laval). ORCID: https://orcid.org/0000-0002-7868-6167",
-    "Anctil, François (Université Laval. Département de génie civil et de génie des eaux, Université Laval, CentrEau - Quebec Water Management Research Centre). ORCID: https://orcid.org/0000-0003-4568-4883"
+    "Bourgault, Marc-André (Université Laval, Université Laval. Département de géographie). ORCID: https://orcid.org/0000-0002-7868-6167",
+    "Anctil, François (Université Laval. Département de génie civil et de génie des eaux, CentrEau - Quebec Water Management Research Centre, Université Laval). ORCID: https://orcid.org/0000-0003-4568-4883"
   ],
   "dct_description_sm": [
     "<br><b>Related publication:</b> (Gagnon et al., 2025) <i>– in review</i>\n<br>\n<br><b>Sources of data and publications used to create the datasets:</b><br>\n<li><i>River sections data</i> (Centre d'Expertise Hydrique du Québec, 2025)</li>\n<li><i>Financial aid claims data</i>\n(Roy et al., 2024)</li>\n<li><i>Watersheds data</i>\n(Lehner and Grill, 2013; 2025)</li>\n<li><i>ERA5 ECMWF Precipitation data</i>\n(Hersbach et al., 2020; 2025)</li>\n<li><i>Extratropical cyclones data</i>\n(Chen et al., 2022a; 2022b)</li>",
@@ -34,10 +34,13 @@
     "https://doi.org/10.5683/SP3/98HDVT"
   ],
   "dct_issued_s": "2025-12-11",
+  "dct_language_sm": [
+    "eng"
+  ],
   "dct_publisher_sm": [
     "Borealis"
   ],
-  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/1014924_77505/contents\"}",
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP3/98HDVT\"}",
   "dct_rights_sm": [
     "CC-BY 4.0"
   ],

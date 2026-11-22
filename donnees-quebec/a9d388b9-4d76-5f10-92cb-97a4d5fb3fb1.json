@@ -1,31 +1,34 @@
 {
   "dcat_keyword_sm": [
     "Inventaire forestier",
-    "DIF",
     "Inventaire",
     "2e inventaire",
-    "Carte",
     "Forêt",
     "Matriciel",
-    "Direction inventaires forestiers"
+    "Direction inventaires forestiers",
+    "DIF",
+    "Carte"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
     "🍃 Secteur des Forêts - Direction des inventaires forestiers (DIF)."
   ],
   "dct_description_sm": [
-    "<span style=\"border: 2px solid #206b82;\r\n            padding: 2px 8px;\r\n            border-radius: 16px;\r\n            white-space: pre-wrap;\r\n            display: block;\">__Le lien : *Accéder au répertoire de données* est disponible à la section *Fiches descriptives du jeu de données ; Informations complémentaires*__.\r\n</span>\r\n\r\n**Les cartes forestières du deuxième** inventaire sont offertes à l’échelle 1/20 000. Elles couvrent la quasi-totalité du territoire au sud du 52e parallèle. Chaque fichier couvre une superficie d’environ 250 km2.\r\nCes cartes numériques correspondent aux cartes papier en noir et blanc d'une dimension de 125 cm X 75 cm qui ont été numérisés. Elles illustrent les peuplements forestiers. Elles ont été préparées à partir de la photo-interprétation de photos aériennes à l'échelle de 1/15 000.\r\n\r\nPrincipales composantes : \r\n\r\n* contour des peuplements forestiers;\r\n* sous-regroupements d'essences dans tous les peuplements;\r\n* type de végétation (essence forestière, densité, hauteur et stade de développement, origine);\r\n* classe d'âge;\r\n* perturbations;\r\n* nature du terrain (tourbières, gravières, etc.);\r\n* subdivisions territoriales;\r\n* hydrographie;\r\n* réseau de transport et ponts;\r\n* topographie (courbes de niveaux);\r\n* classes de pente;\r\n* classe de défoliation."
+    "<div style=\"display:flex; border:1px solid #d8d8d8; margin:15px 0; background:#ffffff;\">\n\n        <div style=\"background:#eadb8b; padding:15px; display:flex; align-items:center;\">\n\n        ⚠️\n\n        </div>\n\n        <div style=\"padding:15px;\">\n\n        <strong>Avis d'interruption temporaire à venir</strong><br>\n\n        Les ressources associées à ce jeu de données seront indisponibles du 25 novembre à 18 h 30 au 29 novembre. Elles seront de nouveau accessibles à compter du 30 novembre à 8 h 30.\n\n        </div>\n\n        </div>\n<span style=\"border: 2px solid #206b82;\r\n            padding: 2px 8px;\r\n            border-radius: 16px;\r\n            white-space: pre-wrap;\r\n            display: block;\">__Le lien : *Accéder au répertoire de données* est disponible à la section *Fiches descriptives du jeu de données ; Informations complémentaires*__.\r\n</span>\r\n\r\n**Les cartes forestières du deuxième** inventaire sont offertes à l’échelle 1/20 000. Elles couvrent la quasi-totalité du territoire au sud du 52e parallèle. Chaque fichier couvre une superficie d’environ 250 km2.\r\nCes cartes numériques correspondent aux cartes papier en noir et blanc d'une dimension de 125 cm X 75 cm qui ont été numérisés. Elles illustrent les peuplements forestiers. Elles ont été préparées à partir de la photo-interprétation de photos aériennes à l'échelle de 1/15 000.\r\n\r\nPrincipales composantes : \r\n\r\n* contour des peuplements forestiers;\r\n* sous-regroupements d'essences dans tous les peuplements;\r\n* type de végétation (essence forestière, densité, hauteur et stade de développement, origine);\r\n* classe d'âge;\r\n* perturbations;\r\n* nature du terrain (tourbières, gravières, etc.);\r\n* subdivisions territoriales;\r\n* hydrographie;\r\n* réseau de transport et ponts;\r\n* topographie (courbes de niveaux);\r\n* classes de pente;\r\n* classe de défoliation."
   ],
   "dct_identifier_sm": [
     "https://www.donneesquebec.ca/recherche/fr/dataset/d488764c-6f81-491e-b3a8-80a13a86eaac"
   ],
   "dct_issued_s": "2018-02-27",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ministère des Ressources naturelles et des Forêts"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/d488764c-6f81-491e-b3a8-80a13a86eaac\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "quebec-meridional"
@@ -34,7 +37,7 @@
     "Environnement, ressources naturelles et énergie"
   ],
   "dct_title_s": "Carte forestière du deuxième inventaire",
-  "gbl_mdModified_dt": "2025-07-29T11:32:56Z",
+  "gbl_mdModified_dt": "2026-11-11T19:54:21Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

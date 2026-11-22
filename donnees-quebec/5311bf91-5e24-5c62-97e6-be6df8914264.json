@@ -1,5 +1,6 @@
 {
   "dcat_keyword_sm": [
+    "Direction inventaires forestiers",
     "Forêt publique",
     "DIF",
     "Territoire public forestier",
@@ -10,26 +11,28 @@
     "STF",
     "Forêt domaine État",
     "rga",
-    "Bénéficiaire volume bois",
-    "Direction inventaires forestiers"
+    "Bénéficiaire volume bois"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
     "Secteur des forêts - Direction de la valorisation des ressources forestières (DVRF)."
   ],
   "dct_description_sm": [
-    "Unité territoriale applicable sur le territoire forestier du domaine de l'État qui peut regrouper une à plusieurs unités d'aménagement (UA), seules les RGA 05 et 14 comprennent une UA. Dans une RGA, le ministère des Ressources naturelles et des Forêts (MRNF) alloue des volumes de bois de type « Garantie d'approvisionnement » (GA) à des bénéficiaires.\r\n\r\nLa Loi sur l’aménagement durable du territoire forestier (LADTF) prévoit que la garantie d’approvisionnement (GA) confère à son bénéficiaire le droit d’acheter annuellement un volume de bois en provenance de territoires publics forestiers d’une ou de plusieurs RGA, et ce, en vue d’approvisionner l’usine de transformation du bois pour laquelle cette garantie est accordée. La garantie indique les volumes annuels de bois, par essence ou groupe d’essences, qui peuvent être achetés annuellement par le bénéficiaire, en provenance de chacune des régions visées par la garantie.\r\n\r\nCes données proviennent du système STF du MRNF qui est la __source officielle__ de cette information géographique.\r\n\r\nPour plus de renseignements sur la liste des bénéficiaires avec leurs attributions de volumes par RGA, veuillez consulter les [tableaux par région.](https://diffusion.mern.gouv.qc.ca/public/DGAB/Registre_public/02_Repertoire_beneficiaires/)"
+    "<div style=\"display:flex; border:1px solid #d8d8d8; margin:15px 0; background:#ffffff;\">\n\n        <div style=\"background:#eadb8b; padding:15px; display:flex; align-items:center;\">\n\n        ⚠️\n\n        </div>\n\n        <div style=\"padding:15px;\">\n\n        <strong>Avis d'interruption temporaire à venir</strong><br>\n\n        Les ressources associées à ce jeu de données seront indisponibles du 25 novembre à 18 h 30 au 29 novembre. Elles seront de nouveau accessibles à compter du 30 novembre à 8 h 30.\n\n        </div>\n\n        </div>\nUnité territoriale applicable sur le territoire forestier du domaine de l'État qui peut regrouper une à plusieurs unités d'aménagement (UA), seules les RGA 05 et 14 comprennent une UA. Dans une RGA, le ministère des Ressources naturelles et des Forêts (MRNF) alloue des volumes de bois de type « Garantie d'approvisionnement » (GA) à des bénéficiaires.\r\n\r\nLa Loi sur l’aménagement durable du territoire forestier (LADTF) prévoit que la garantie d’approvisionnement (GA) confère à son bénéficiaire le droit d’acheter annuellement un volume de bois en provenance de territoires publics forestiers d’une ou de plusieurs RGA, et ce, en vue d’approvisionner l’usine de transformation du bois pour laquelle cette garantie est accordée. La garantie indique les volumes annuels de bois, par essence ou groupe d’essences, qui peuvent être achetés annuellement par le bénéficiaire, en provenance de chacune des régions visées par la garantie.\r\n\r\nCes données proviennent du système STF du MRNF qui est la __source officielle__ de cette information géographique.\r\n\r\nPour plus de renseignements sur la liste des bénéficiaires avec leurs attributions de volumes par RGA, veuillez consulter les [tableaux par région.](https://diffusion.mern.gouv.qc.ca/public/DGAB/Registre_public/02_Repertoire_beneficiaires/)"
   ],
   "dct_identifier_sm": [
     "https://www.donneesquebec.ca/recherche/fr/dataset/46dc6fa1-75e3-4d41-897b-ad3176a47265"
   ],
   "dct_issued_s": "2018-04-20",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ministère des Ressources naturelles et des Forêts"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/46dc6fa1-75e3-4d41-897b-ad3176a47265\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "quebec-meridional"
@@ -40,7 +43,7 @@
     "Environnement, ressources naturelles et énergie"
   ],
   "dct_title_s": "Région de garantie d'approvisionnement (RGA)",
-  "gbl_mdModified_dt": "2026-07-06T15:38:30Z",
+  "gbl_mdModified_dt": "2026-11-11T19:53:54Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

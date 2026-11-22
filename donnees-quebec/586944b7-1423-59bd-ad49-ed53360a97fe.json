@@ -1,30 +1,33 @@
 {
   "dcat_keyword_sm": [
+    "Forêt",
+    "Peuplement",
+    "Direction inventaires forestiers",
     "DIF",
     "Inventaire écoforestier",
     "3e inventaire",
-    "Carte",
-    "Forêt",
-    "Peuplement",
-    "Direction inventaires forestiers"
+    "Carte"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
     "🍃 Secteur des Forêts, Direction des inventaires forestiers."
   ],
   "dct_description_sm": [
-    "<span style=\"border: 2px solid #206b82;\r\n            padding: 2px 8px;\r\n            border-radius: 16px;\r\n            white-space: pre-wrap;\r\n            display: block;\">__Le lien : *Accéder au répertoire de données* est disponible à la section *Fiches descriptives du jeu de données ; Informations complémentaires*__.\r\n</span>\r\n\r\nLa carte écoforestière originale du troisième inventaire est réalisée à partir de photographies aériennes ainsi que de plusieurs autres produits permettant d’informer le ou la photo-interprète (interventions forestières, renseignements concernant les perturbations naturelles, données des inventaires précédents, etc.). Cette cartographie présente les différentes caractéristiques forestières et écologiques du territoire forestier et correspond au profil de la forêt jusqu’à l’année de la prise de photographie aérienne. \r\nPour en savoir davantage sur les paramètres de stratification écoforestière, il suffit de consulter <span style=\"background-color: cyan;\">le chapitre 3</span> du document [*Normes de cartographie écoforestière – Troisième inventaire écoforestier (MRNF, 2009)*](https://mrnf.gouv.qc.ca/documents/forets/inventaire/norme-cartographie-ecoforestiere.pdf). \r\n\r\n__Notez que__ <span style=\"text-decoration: underline;\">la carte écoforestière originale du troisième inventaire est complète depuis 2003</span> et qu’aucune nouvelle information cartographique n’y a été ajoutée depuis. Notez cependant que des améliorations ont été apportées au format du jeu de données en 2025."
+    "<div style=\"display:flex; border:1px solid #d8d8d8; margin:15px 0; background:#ffffff;\">\n\n        <div style=\"background:#eadb8b; padding:15px; display:flex; align-items:center;\">\n\n        ⚠️\n\n        </div>\n\n        <div style=\"padding:15px;\">\n\n        <strong>Avis d'interruption temporaire à venir</strong><br>\n\n        Les ressources associées à ce jeu de données seront indisponibles du 25 novembre à 18 h 30 au 29 novembre. Elles seront de nouveau accessibles à compter du 30 novembre à 8 h 30.\n\n        </div>\n\n        </div>\n<span style=\"border: 2px solid #206b82;\r\n            padding: 2px 8px;\r\n            border-radius: 16px;\r\n            white-space: pre-wrap;\r\n            display: block;\">__Le lien : *Accéder au répertoire de données* est disponible à la section *Fiches descriptives du jeu de données ; Informations complémentaires*__.\r\n</span>\r\n\r\nLa carte écoforestière originale du troisième inventaire est réalisée à partir de photographies aériennes ainsi que de plusieurs autres produits permettant d’informer le ou la photo-interprète (interventions forestières, renseignements concernant les perturbations naturelles, données des inventaires précédents, etc.). Cette cartographie présente les différentes caractéristiques forestières et écologiques du territoire forestier et correspond au profil de la forêt jusqu’à l’année de la prise de photographie aérienne. \r\nPour en savoir davantage sur les paramètres de stratification écoforestière, il suffit de consulter <span style=\"background-color: cyan;\">le chapitre 3</span> du document [*Normes de cartographie écoforestière – Troisième inventaire écoforestier (MRNF, 2009)*](https://mrnf.gouv.qc.ca/documents/forets/inventaire/norme-cartographie-ecoforestiere.pdf). \r\n\r\n__Notez que__ <span style=\"text-decoration: underline;\">la carte écoforestière originale du troisième inventaire est complète depuis 2003</span> et qu’aucune nouvelle information cartographique n’y a été ajoutée depuis. Notez cependant que des améliorations ont été apportées au format du jeu de données en 2025."
   ],
   "dct_identifier_sm": [
     "https://www.donneesquebec.ca/recherche/fr/dataset/278f5d1b-a628-458b-953d-0f25c82a3264"
   ],
   "dct_issued_s": "2018-02-28",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ministère des Ressources naturelles et des Forêts"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/278f5d1b-a628-458b-953d-0f25c82a3264\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "quebec-meridional"
@@ -33,7 +36,7 @@
     "Environnement, ressources naturelles et énergie"
   ],
   "dct_title_s": "Carte écoforestière originale du troisième inventaire",
-  "gbl_mdModified_dt": "2025-07-11T18:39:46Z",
+  "gbl_mdModified_dt": "2026-11-11T19:54:26Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

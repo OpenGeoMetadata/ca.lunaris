@@ -2,18 +2,18 @@
   "dcat_bbox": "ENVELOPE(-115.09, -110.01, 52.832, 49.0)",
   "dcat_keyword_sm": [
     "ALBERTA",
-    "STREAM",
     "INDEFINITE-STREAM",
-    "-CANADA",
-    "REPRESENTATION-LINE",
     "Government information",
-    "PERENNIAL-STREAM",
-    "RIVER-REPRESENTATION-LINE",
-    "INLANDWATERS",
     "INTERMITTENT-STREAM",
     "RECURRING-STREAM",
     "LAKE-REPRESENTATION-LINE",
-    "CANAL-REPRESENTATION-LINE"
+    "CANAL-REPRESENTATION-LINE",
+    "STREAM",
+    "-CANADA",
+    "REPRESENTATION-LINE",
+    "PERENNIAL-STREAM",
+    "RIVER-REPRESENTATION-LINE",
+    "INLANDWATERS"
   ],
   "dct_accessRights_s": "Public",
   "dct_alternative_sm": [
@@ -35,7 +35,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://open.canada.ca/data/en/dataset/4cb36aa3-eef5-417c-b2c3-a5544435d038\"}",
   "dct_rights_sm": [
-    "Open Government Licence - Alberta\nhttps://open.alberta.ca/licence"
+    "Open Government Licence - Alberta https://open.alberta.ca/licence"
   ],
   "dct_subject_sm": [
     "form_descriptors",

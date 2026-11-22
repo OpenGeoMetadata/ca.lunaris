@@ -1,10 +1,10 @@
 {
   "dcat_bbox": "ENVELOPE(-76.5, -70.5, 46.4, 44.8)",
   "dcat_keyword_sm": [
-    "Lacs",
     "Plankton",
     "Plancton",
-    "Lakes"
+    "Lakes",
+    "Lacs"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -13,8 +13,8 @@
     "Beisner, Beatrix (University of Quebec at Montreal (UQAM), Université du Québec à Montréal). ORCID: https://orcid.org/0000-0001-6972-6887"
   ],
   "dct_description_sm": [
-    "Data for lake name, region, date, latitude (°), longitude (°), maximum depth (m), average depth (m), area (km²), water residence time (year-1), fetch (m); \n\nLakes were sampled at the deepest point. Data collected for Secchi depth (m) and profiles of: dissolved oxygen (mg/L), temperature (°C), pH, BBE Phycoprobe (µg/L); \n\nVertical net hauls across water column for crustacean zooplankton: species, size (mm), biomass (µg/L). Vertical tube samples for phytoplankton taxa, size (µm), biovolume (µL/L);  \n\nBottle samples (0.5m depth) were taken from each lake’s deep point for chlorophyll a (µg/L), total nitrogen (mg/L), total phosphorus (µg/L), dissolved organic carbon (mg/L), water color (A440) (m-1) and bacterial 16S metagenomics.",
-    "Data were collected in summer 2019, through 3 regions on Southern Québec (Estrie, Laurentides, Outaouais), Canada. For each sampled lake, data were collected for bacterioplankton, phytoplankton, zooplankton and environmental parameters."
+    "Data were collected in summer 2019, through 3 regions on Southern Québec (Estrie, Laurentides, Outaouais), Canada. For each sampled lake, data were collected for bacterioplankton, phytoplankton, zooplankton and environmental parameters.",
+    "Data for lake name, region, date, latitude (°), longitude (°), maximum depth (m), average depth (m), area (km²), water residence time (year-1), fetch (m); \n\nLakes were sampled at the deepest point. Data collected for Secchi depth (m) and profiles of: dissolved oxygen (mg/L), temperature (°C), pH, BBE Phycoprobe (µg/L); \n\nVertical net hauls across water column for crustacean zooplankton: species, size (mm), biomass (µg/L). Vertical tube samples for phytoplankton taxa, size (µm), biovolume (µL/L);  \n\nBottle samples (0.5m depth) were taken from each lake’s deep point for chlorophyll a (µg/L), total nitrogen (mg/L), total phosphorus (µg/L), dissolved organic carbon (mg/L), water color (A440) (m-1) and bacterial 16S metagenomics."
   ],
   "dct_identifier_sm": [
     "289752_281357_281358",
@@ -24,7 +24,7 @@
   "dct_publisher_sm": [
     "Borealis"
   ],
-  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/289752_281357_281358/contents\"}",
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP3/JL8HI9\"}",
   "dct_rights_sm": [
     "CC0 1.0"
   ],

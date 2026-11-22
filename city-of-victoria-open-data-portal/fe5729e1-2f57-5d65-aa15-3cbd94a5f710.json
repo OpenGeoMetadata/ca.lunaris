@@ -1,10 +1,10 @@
 {
   "dcat_bbox": "ENVELOPE(-123.3945, -123.3222, 48.4506, 48.4027)",
   "dcat_keyword_sm": [
-    "land",
-    "GIS",
     "boundary",
-    "neighbourhood"
+    "neighbourhood",
+    "land",
+    "GIS"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -23,7 +23,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://opendata.victoria.ca/datasets/VicMap::neighbourhood-boundaries\"}",
   "dct_rights_sm": [
-    "<a href='http://opendata.victoria.ca/pages/open-data-licence' target='_blank'>Open Data Licence</a>"
+    "Open Data Licence"
   ],
   "dct_title_s": "Neighbourhood Boundaries",
   "gbl_mdModified_dt": "2024-11-04T17:06:40Z",

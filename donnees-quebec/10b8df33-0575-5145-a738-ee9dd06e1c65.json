@@ -1,37 +1,40 @@
 {
   "dcat_keyword_sm": [
     "Mise en valeur",
+    "Propriétaire de boisée",
+    "Direction inventaires forestiers",
+    "Territoire application",
+    "Aide",
+    "Forêt privée",
     "DIF",
     "Travaux sylvicoles",
     "Développment forestier",
     "Production de bois",
-    "Propriétaire de boisée",
     "Subdivisions territoriales forestières",
     "STF",
     "Conseiller forestier",
-    "Soutien à la forêt privée",
-    "Direction inventaires forestiers",
-    "Territoire application",
-    "Aide",
-    "Forêt privée"
+    "Soutien à la forêt privée"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
     "Secteur des forêts - Direction du mesurage, de la tarification et de la forêt privée (DMTFP)."
   ],
   "dct_description_sm": [
-    "Cette donnée présente le nom des conseillers forestiers indépendants accrédités qui œuvrent sur la totalité du territoire couvert par les différentes agences.\r\n\r\nLes conseillers forestiers indépendants accrédités par les agences régionales de mise en valeur des forêts privées délivrent le Programme d’aide à la mise en valeur des forêts privées (PAMVFP) en offrant des services d’aménagement forestier aux producteurs forestiers sur l’ensemble du territoire de l’agence qui l’accrédite. Pour connaître l’ensemble des conseillers forestiers offrant des services d’aménagement sur votre propriété, contactez l’agence régionale de votre région. \r\n\r\nPour en savoir plus sur le PAMVFP, visitez la page [Aide financière pour aménager votre boisé](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/forets/proprietaires-forets-privees/aide-financiere/programme-mise-en-valeur) du site du Gouvernement du Québec (quebec.ca).\r\n\r\nPour plus d'information sur les partenaires de la forêt privée consultez la page des [Organismes actifs en forêt privée\r\n.](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/forets/proprietaires-forets-privees/organismes-foret-privee)"
+    "<div style=\"display:flex; border:1px solid #d8d8d8; margin:15px 0; background:#ffffff;\">\n\n        <div style=\"background:#eadb8b; padding:15px; display:flex; align-items:center;\">\n\n        ⚠️\n\n        </div>\n\n        <div style=\"padding:15px;\">\n\n        <strong>Avis d'interruption temporaire à venir</strong><br>\n\n        Les ressources associées à ce jeu de données seront indisponibles du 25 novembre à 18 h 30 au 29 novembre. Elles seront de nouveau accessibles à compter du 30 novembre à 8 h 30.\n\n        </div>\n\n        </div>\nCette donnée présente le nom des conseillers forestiers indépendants accrédités qui œuvrent sur la totalité du territoire couvert par les différentes agences.\r\n\r\nLes conseillers forestiers indépendants accrédités par les agences régionales de mise en valeur des forêts privées délivrent le Programme d’aide à la mise en valeur des forêts privées (PAMVFP) en offrant des services d’aménagement forestier aux producteurs forestiers sur l’ensemble du territoire de l’agence qui l’accrédite. Pour connaître l’ensemble des conseillers forestiers offrant des services d’aménagement sur votre propriété, contactez l’agence régionale de votre région. \r\n\r\nPour en savoir plus sur le PAMVFP, visitez la page [Aide financière pour aménager votre boisé](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/forets/proprietaires-forets-privees/aide-financiere/programme-mise-en-valeur) du site du Gouvernement du Québec (quebec.ca).\r\n\r\nPour plus d'information sur les partenaires de la forêt privée consultez la page des [Organismes actifs en forêt privée\r\n.](https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/forets/proprietaires-forets-privees/organismes-foret-privee)"
   ],
   "dct_identifier_sm": [
     "https://www.donneesquebec.ca/recherche/fr/dataset/fcaea517-72ba-49b8-8b8f-d71e9abb30bf"
   ],
   "dct_issued_s": "2024-12-03",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ministère des Ressources naturelles et des Forêts"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/fcaea517-72ba-49b8-8b8f-d71e9abb30bf\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "quebec-meridional"
@@ -40,7 +43,7 @@
     "Environnement, ressources naturelles et énergie"
   ],
   "dct_title_s": "Conseiller forestier indépendant accrédité",
-  "gbl_mdModified_dt": "2026-07-06T15:44:28Z",
+  "gbl_mdModified_dt": "2026-11-11T19:53:50Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

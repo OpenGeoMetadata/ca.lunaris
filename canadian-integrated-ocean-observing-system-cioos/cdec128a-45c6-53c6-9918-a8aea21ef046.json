@@ -1,0 +1,51 @@
+{
+  "dcat_bbox": "ENVELOPE(-128.1933734, -128.05776091, 51.70744235, 51.63078777)",
+  "dcat_keyword_sm": [
+    "multibeam",
+    "other",
+    "nearshore-habitat",
+    "bathymetry",
+    "calvert-island",
+    "echosounder",
+    "downloadable-data",
+    "oceans",
+    "hydrography",
+    "depth",
+    "autre",
+    "geospatial",
+    "ocean"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_alternative_sm": [
+    "Relevé bathymétrique - Nord-Ouest de l'île Calvert"
+  ],
+  "dct_creator_sm": [
+    "Hakai Geospatial (Hakai Institute).",
+    "Viner, Nick (Hakai Institute).",
+    "Hakai Institute (Hakai Institute)."
+  ],
+  "dct_description_sm": [
+    "This dataset is the result of a multibeam survey that was conducted by the Hakai Institute between June 5th, 2018 and August 12th, 2018 on the north-western coastline of Calvert Island, B.C., Canada. Data were collected using a Reson Seabat T50-R Multibeam Echosounder mounted onboard the Hakai Institute’s hydrographic survey vessel, the Hakai Blue.\n\nThis project was performed in an effort to gain a greater understanding of the local seafloor morphology in order to assist in the planning of future research projects as well as provide valuable data to those already underway.\n\nBathymetry and backscatter data were collected and processed using the QPS Software Suite (Qinsy, Qimera, FMGT) and the final substrate map was created using in-house Python scripts which utilized ArcGIS’ Python libraries. \n\nSee links for methodology documentation.",
+    "Cet ensemble de données est le résultat d'une enquête multifaisceaux menée par l'Institut Hakai entre le 5 juin 2018 et le 12 août 2018 sur la côte nord-ouest de l'île Calvert, en Colombie-Britannique, Canada. Les données ont été recueillies à l'aide d'un échosondeur multifaisceau Reson Seabat T50-R monté à bord du navire hydrographique de l'Institut Hakai, le Hakai Blue.\n\nCe projet a été réalisé dans le but de mieux comprendre la morphologie du fond marin local afin de faciliter la planification de futurs projets de recherche et de fournir des données précieuses à ceux qui sont déjà en cours.\n\nLes données de bathymétrie et de rétrodiffusion ont été collectées et traitées à l'aide de la suite logicielle QPS (Qinsy, Qimera, FMGT) et la carte de substrat finale a été créée à l'aide de scripts Python internes qui utilisaient les bibliothèques Python d'ArcGIS. \n\nConsultez les liens pour la documentation méthodologique."
+  ],
+  "dct_identifier_sm": [
+    "https://catalogue.cioos.ca/dataset/e1c64faf-88ac-4d28-8144-fad156971b4e"
+  ],
+  "dct_issued_s": "2020-03-18",
+  "dct_publisher_sm": [
+    "SIOOC-Pacifique"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://catalogue.cioos.ca/dataset/e1c64faf-88ac-4d28-8144-fad156971b4e\"}",
+  "dct_rights_sm": [
+    "Creative Commons Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "dct_title_s": "Bathymetric Survey - Northwest Calvert Island",
+  "gbl_mdModified_dt": "2026-09-22T21:25:16Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "cdec128a-45c6-53c6-9918-a8aea21ef046",
+  "locn_geometry": "ENVELOPE(-128.1933734, -128.05776091, 51.70744235, 51.63078777)",
+  "schema_provider_s": "Canadian Integrated Ocean Observing System (CIOOS)"
+}

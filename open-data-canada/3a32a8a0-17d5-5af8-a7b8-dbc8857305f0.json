@@ -3,43 +3,43 @@
   "dcat_keyword_sm": [
     "projet avancé",
     "système d'information géographique",
-    "Lithologie",
     "stratigraphy",
     "Minerals",
-    "minéral",
     "geology",
     "Lithology",
     "geographic information system",
     "Geochronology",
-    "mineral",
     "deposit",
     "earth sciences",
     "Minéraux",
-    "Géophysique; appliquée",
     "dépôt",
-    "indice",
     "showing",
-    "Geochemistry",
     "Géophysique; lithosphère",
-    "Geophysics; solid-Earth",
     "Géologie économique; catégorie générale--gîtologie",
     "stratigraphie",
     "prospect",
-    "Minerai",
     "sciences de la terre",
-    "Economic geology of metal ore deposits",
     "Pétrologie; sédimentaire",
     "Géologie économique des gisements métallifères",
-    "Economic geology; general--geology of deposits",
-    "Pétrologie; ignée et métamorphique",
     "Géochronologie",
-    "Petrology; igneous and metamorphic",
     "advanced project",
     "géologie",
     "Géochimie",
-    "Petrology; sedimentary",
     "Geophysics; applied",
-    "prospect"
+    "prospect",
+    "Lithologie",
+    "minéral",
+    "mineral",
+    "Géophysique; appliquée",
+    "indice",
+    "Geochemistry",
+    "Geophysics; solid-Earth",
+    "Minerai",
+    "Economic geology of metal ore deposits",
+    "Economic geology; general--geology of deposits",
+    "Pétrologie; ignée et métamorphique",
+    "Petrology; igneous and metamorphic",
+    "Petrology; sedimentary"
   ],
   "dct_accessRights_s": "Public",
   "dct_alternative_sm": [
@@ -49,8 +49,8 @@
     "Natural Resources Canada | Ressources naturelles Canada."
   ],
   "dct_description_sm": [
-    "Prospectivity model highlights areas of Canada with the greatest potential for   \n  \n  Mississippi Valley-type zinc deposits. The preferred prospectivity model is based on public geological, geochemical, and geophysical datasets that were spatially indexed using the H3 discrete global grid system. Each H3 cell is associated with a prospectivity value, or class probability, calculated from the best-performing gradient boosting machines model. Model results are filtered to include the top 20% of prospectivity values for visualization purposes.",
-    "Les modèles de prospective mettent en évidence les régions du Canada présentant le plus grand potentiel de  \n  \n  gisements de zinc de type Mississippi Valley. Le modèle de prospectivité préféré est basé sur des ensembles de données géologiques, géochimiques et géophysiques publiques qui ont été indexés spatialement à l'aide du système de grille globale discrète H3. Chaque cellule H3 est associée à une valeur de prospectivité, ou probabilité de classe, calculée à partir du modèle de machines d'amplification de gradient le plus performant. Les résultats du modèle sont filtrés pour inclure les 20 % supérieurs des valeurs de prospectivité à des fins de visualisation."
+    "Les modèles de prospective mettent en évidence les régions du Canada présentant le plus grand potentiel de  \n  \n  gisements de zinc de type Mississippi Valley. Le modèle de prospectivité préféré est basé sur des ensembles de données géologiques, géochimiques et géophysiques publiques qui ont été indexés spatialement à l'aide du système de grille globale discrète H3. Chaque cellule H3 est associée à une valeur de prospectivité, ou probabilité de classe, calculée à partir du modèle de machines d'amplification de gradient le plus performant. Les résultats du modèle sont filtrés pour inclure les 20 % supérieurs des valeurs de prospectivité à des fins de visualisation.",
+    "Prospectivity model highlights areas of Canada with the greatest potential for   \n  \n  Mississippi Valley-type zinc deposits. The preferred prospectivity model is based on public geological, geochemical, and geophysical datasets that were spatially indexed using the H3 discrete global grid system. Each H3 cell is associated with a prospectivity value, or class probability, calculated from the best-performing gradient boosting machines model. Model results are filtered to include the top 20% of prospectivity values for visualization purposes."
   ],
   "dct_identifier_sm": [
     "https://open.canada.ca/data/en/dataset/2854b1c2-ac15-5e8d-c76d-a0805c56d0b2"
@@ -61,7 +61,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://open.canada.ca/data/en/dataset/2854b1c2-ac15-5e8d-c76d-a0805c56d0b2\"}",
   "dct_rights_sm": [
-    "Open Government Licence - Canada\nhttps://open.canada.ca/en/open-government-licence-canada"
+    "Open Government Licence - Canada https://open.canada.ca/en/open-government-licence-canada"
   ],
   "dct_subject_sm": [
     "form_descriptors",

@@ -1,9 +1,9 @@
 {
   "dcat_bbox": "ENVELOPE(-123.1118, -122.2982, 49.2949, 49.1031)",
   "dcat_keyword_sm": [
-    "TransportationOD",
     "Bus",
-    "Transit"
+    "Transit",
+    "TransportationOD"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -22,7 +22,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://opengov.mapleridge.ca/datasets/mapleridge::transit-route\"}",
   "dct_rights_sm": [
-    "<p><font size='4'>Bus stop location details were provided by the South Coast British Columbia Transportation Authority (TransLink).  This information was provided on an &quot;as is&quot; basis, without any representation, warranty or condition of any kind. </font></p><p><font size='4'>Please see <a href='https://www.translink.ca/Site-Info/Terms-and-conditions.aspx' style='' target='_blank'>Terms and Conditions</a> on Translink's web site, for additional details.</font></p>"
+    "Bus stop location details were provided by the South Coast British Columbia Transportation Authority (TransLink). This information was provided on an \"as is\" basis, without any representation, warranty or condition of any kind. Please see Terms and Conditions on Translink's web site, for additional details."
   ],
   "dct_title_s": "Transit Route",
   "gbl_mdModified_dt": "2024-03-18T20:57:33Z",

@@ -3,24 +3,24 @@
   "dcat_keyword_sm": [
     "Open Data",
     "age and sex",
-    "family income",
-    "dwelling",
     "income",
     "household",
-    "language",
     "Planning and Development",
-    "statscan",
     "Canada",
-    "home",
-    "age",
     "counts",
-    "population",
-    "marital",
     "families",
-    "Census",
     "community",
     "statistics",
     "status",
+    "family income",
+    "dwelling",
+    "language",
+    "statscan",
+    "home",
+    "age",
+    "population",
+    "marital",
+    "Census",
     "Municipal"
   ],
   "dct_accessRights_s": "Public",
@@ -28,7 +28,7 @@
     "City of Surrey Open Data."
   ],
   "dct_description_sm": [
-    "<p style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(51, 51, 51); font-family:&quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin:0px 0px 10px; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This table is the 2021 Census portion. For further information please see <a style='background-color:transparent; box-sizing:border-box; color:rgb(83, 128, 0); text-decoration:none;' target='_blank' href='https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/Page.cfm?Lang=E&amp;Geo1=CSD&amp;Code1=5915004&amp;Geo2=PR&amp;Code2=59&amp;Data=Count&amp;SearchText=British%20Columbia&amp;SearchType=Begins&amp;SearchPR=01&amp;B1=All&amp;GeoLevel=PR&amp;GeoCode=59' rel='nofollow ugc noopener noreferrer'>Statistics Canada</a><a target='_blank' href='https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/Page.cfm?Lang=E&amp;Geo1=CSD&amp;Code1=5915004&amp;Geo2=PR&amp;Code2=59&amp;Data=Count&amp;SearchText=British%20Columbia&amp;SearchType=Begins&amp;SearchPR=01&amp;B1=All&amp;GeoLevel=PR&amp;GeoCode=59' rel='nofollow ugc noopener noreferrer'>.</a></p><p style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(51, 51, 51); font-family:&quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin:0px 0px 10px; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'><strong>CSV/Excel Source</strong>: <i>How to cite: Statistics Canada. 2023. Census Profile. 2021 Census. Statistics Canada Catalogue no. 98-316-X2021001. Ottawa. Released February 8 2023. Reproduced and distributed on an \"as is\" basis with the permission of Statistics Canada.</i></p>"
+    "<p style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(51, 51, 51); font-family:&quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin:0px 0px 10px; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This table is the 2021 Census portion. For further information please see <a style='background-color:transparent; box-sizing:border-box; color:rgb(83, 128, 0); text-decoration:none;' target='_blank' href='https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/Page.cfm?Lang=E&amp;Geo1=CSD&amp;Code1=5915004&amp;Geo2=PR&amp;Code2=59&amp;Data=Count&amp;SearchText=British%20Columbia&amp;SearchType=Begins&amp;SearchPR=01&amp;B1=All&amp;GeoLevel=PR&amp;GeoCode=59' rel='nofollow ugc noopener noreferrer'>Statistics Canada</a><a target='_blank' href='https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/Page.cfm?Lang=E&amp;Geo1=CSD&amp;Code1=5915004&amp;Geo2=PR&amp;Code2=59&amp;Data=Count&amp;SearchText=British%20Columbia&amp;SearchType=Begins&amp;SearchPR=01&amp;B1=All&amp;GeoLevel=PR&amp;GeoCode=59' rel='nofollow ugc noopener noreferrer'>.</a></p><p style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(51, 51, 51); font-family:&quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif; font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin:0px 0px 10px; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>&nbsp;</p>"
   ],
   "dct_identifier_sm": [
     "e9635349d40c4910b8681857c46ce9d0",
@@ -39,8 +39,11 @@
     "City of Surrey Open Data"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://opendata-surrey.hub.arcgis.com/datasets/surrey::surrey-census-profile-2021\"}",
+  "dct_rights_sm": [
+    "Dataset terms and usage guidelines are outlined in the Open Data License . CSV/Excel Source: How to cite: Statistics Canada. 2023. Census Profile. 2021 Census. Statistics Canada Catalogue no. 98-316-X2021001. Ottawa. Released February 8 2023. Reproduced and distributed on an \"as is\" basis with the permission of Statistics Canada."
+  ],
   "dct_title_s": "Surrey Census Profile 2021",
-  "gbl_mdModified_dt": "2026-02-04T22:40:53Z",
+  "gbl_mdModified_dt": "2026-11-01T18:09:41Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

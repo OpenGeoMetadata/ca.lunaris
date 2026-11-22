@@ -1,15 +1,15 @@
 {
   "dcat_bbox": "ENVELOPE(-0.0001, 0.0, 0.0001, 0.0)",
   "dcat_keyword_sm": [
+    "size",
+    "class",
+    "school",
     "children",
     "schools",
-    "size",
     "average",
-    "class",
     "district",
     "students",
-    "public",
-    "school"
+    "public"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -27,8 +27,11 @@
     "City of Surrey Open Data"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://opendata-surrey.hub.arcgis.com/datasets/surrey::current-school-year-surrey-school-class-size\"}",
+  "dct_rights_sm": [
+    "Dataset terms and usage guidelines are outlined in the Open Data License ."
+  ],
   "dct_title_s": "Current School Year Surrey School Class Size",
-  "gbl_mdModified_dt": "2026-04-13T22:17:58Z",
+  "gbl_mdModified_dt": "2026-11-01T18:13:48Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

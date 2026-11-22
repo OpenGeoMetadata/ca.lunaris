@@ -2,10 +2,10 @@
   "dcat_bbox": "ENVELOPE(-0.0001, 0.0, 0.0001, 0.0)",
   "dcat_keyword_sm": [
     "Open Data",
-    "residential",
-    "development",
     "landuse",
-    "planning"
+    "planning",
+    "residential",
+    "development"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -23,8 +23,11 @@
     "City of Surrey Open Data"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://opendata-surrey.hub.arcgis.com/documents/surrey::residential-development-summary\"}",
+  "dct_rights_sm": [
+    "Dataset terms and usage guidelines are outlined in the Open Data License ."
+  ],
   "dct_title_s": "Residential Development Summary",
-  "gbl_mdModified_dt": "2026-06-02T21:52:22Z",
+  "gbl_mdModified_dt": "2026-11-01T18:14:51Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

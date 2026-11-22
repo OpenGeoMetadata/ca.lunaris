@@ -1,18 +1,18 @@
 {
-  "dcat_bbox": "ENVELOPE(-122.92014916313165, -122.67801193867835, 49.21806487877624, 49.00190884367274)",
+  "dcat_bbox": "ENVELOPE(-123.0851352987687, -122.39442239585554, 49.24047113995973, 48.98382688907642)",
   "dcat_keyword_sm": [
-    "rivers",
     "drainage",
     "Infrastructure",
     "Open Data",
-    "streams",
     "classification",
-    "water",
     "channels",
     "fish",
-    "ditches",
     "Drainage",
     "courses",
+    "rivers",
+    "streams",
+    "water",
+    "ditches",
     "creek"
   ],
   "dct_accessRights_s": "Public",
@@ -28,13 +28,16 @@
     "City of Surrey Open Data"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://opendata-surrey.hub.arcgis.com/datasets/surrey::drainage-open-channels\"}",
+  "dct_rights_sm": [
+    "Dataset terms and usage guidelines are outlined in the Open Data License ."
+  ],
   "dct_title_s": "Drainage Open Channels",
-  "gbl_mdModified_dt": "2026-07-03T23:10:25Z",
+  "gbl_mdModified_dt": "2026-11-01T16:52:39Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "id": "a4f598a5-f297-5523-8d7f-577d60d6354e",
-  "locn_geometry": "ENVELOPE(-122.92014916313165, -122.67801193867835, 49.21806487877624, 49.00190884367274)",
+  "locn_geometry": "ENVELOPE(-123.0851352987687, -122.39442239585554, 49.24047113995973, 48.98382688907642)",
   "schema_provider_s": "City of Surrey Open Data"
 }

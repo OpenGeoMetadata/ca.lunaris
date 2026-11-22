@@ -1,16 +1,16 @@
 {
   "dcat_keyword_sm": [
     "Attitude",
-    "Opinions",
     "Performance",
     "Health care",
     "Health",
     "Government Focus",
+    "Opinions",
     "Spending"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
-    "Health Canada (Government of Canada, Canada)."
+    "Health Canada (Canada, Government of Canada)."
   ],
   "dct_description_sm": [
     "Notes: The process of cleaning the original data file mainly invovled correcting typos, reading the data file structure using SPSS and referencing coding available, assigning values to missing data, and adding and editing labels by using SPSS and R-programming. Some typos appeared in the original file, and some of the answers stored in the data file were not recorded exactly as the ones provided in the questionnaire (e.g. capitalization, full label names, etc.). R was used to select certain keywords in a column and assign a new value to all of the cells that includes that particular keywords (recoding in the variable; especially for some inconsistently coded variables, and mixed coded and open-ended variables). Assignment of all of the different responses for each question in the data file corresponded to the data dictionary provided by Health Canada. Additional problems were also corrected for the value lables (respondent answers) using SPSS. Some reformatting of the date from string to numeric was also performed. There were also some missing values in the data file that showed #NULL! or appeared blank, in such cases these were coded as missing and value labels were assigned to represent missing data using SPSS. In the questionnaire, the questions that some respondents refused to answer would also count as missing data. Finally, question text was added to the variables using the Nesstar Publisher tool, based on the questionnaire provided by Health Canada.;",
@@ -24,7 +24,7 @@
   "dct_publisher_sm": [
     "Borealis"
   ],
-  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/659359_655512/contents\"}",
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP3/IJBRRL\"}",
   "dct_spatial_sm": [
     "Canada"
   ],

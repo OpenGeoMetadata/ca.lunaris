@@ -1,16 +1,16 @@
 {
   "dcat_bbox": "ENVELOPE(-129.371584, -99.691072, 60.105552, 48.350446)",
   "dcat_keyword_sm": [
-    "IMAGE-CLASSIFICATION",
-    "BIOTA",
     "OPTICAL-DATA",
     "RADAR",
     "GROUND-COVER",
     "GEOSCIENTIFICINFORMATION",
-    "REMOTE-SENSING",
     "Government information",
     "LIDAR",
-    "ASLC"
+    "ASLC",
+    "IMAGE-CLASSIFICATION",
+    "BIOTA",
+    "REMOTE-SENSING"
   ],
   "dct_accessRights_s": "Public",
   "dct_alternative_sm": [
@@ -32,7 +32,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://open.canada.ca/data/en/dataset/c0511ea4-bee5-40f6-ab4d-59de37bbbe66\"}",
   "dct_rights_sm": [
-    "Open Government Licence - Alberta\nhttps://open.alberta.ca/licence"
+    "Open Government Licence - Alberta https://open.alberta.ca/licence"
   ],
   "dct_subject_sm": [
     "nature_and_environment"

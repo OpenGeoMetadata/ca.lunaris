@@ -1,11 +1,11 @@
 {
   "dcat_keyword_sm": [
-    "Temps attente",
-    "Civière",
-    "Service des urgences",
     "Urgences",
     "Établissement de santé",
     "Délai attente",
+    "Temps attente",
+    "Civière",
+    "Service des urgences",
     "Données horaires"
   ],
   "dct_accessRights_s": "Public",
@@ -13,18 +13,21 @@
     "Ministère de la Santé et des Services sociaux."
   ],
   "dct_description_sm": [
-    "Le fichier horaire des données de la situation à l'urgence présente le nombre de patients sur civière, le nombre de patients sur civière plus de 24 heures et le nombre de patients sur civière plus de 48 heures de la dernière heure. Les résultats sont présentés pour chaque installation de l'ensemble du Québec sous la forme de base de données. Les données sont issues de la Console provinciale des urgences (CPU), et sont mises à jour à chaque heure.\r\n*** Veuillez noter que les données concernant les urgences des régions du CIUSSS de la Mauricie–Centre-du-Québec et du CIUSSS du Nord-de-l’Île-de-Montréal ne sont pas disponibles.  Nous travaillons à corriger la situation et un retour à la normale est estimé à partir de la mi-juin.***"
+    "Le fichier horaire des données de la situation à l'urgence présente le nombre de patients sur civière, le nombre de patients sur civière plus de 24 heures et le nombre de patients sur civière plus de 48 heures de la dernière heure. Les résultats sont présentés pour chaque installation de l'ensemble du Québec sous la forme de base de données. Les données sont issues de la Console provinciale des urgences (CPU), et sont mises à jour à chaque heure.\r\n*** Veuillez noter que les données concernant les urgences des régions du CIUSSS de la Mauricie–Centre-du-Québec et du CIUSSS du Nord-de-l’Île-de-Montréal ne sont pas disponibles.  Nous travaillons à corriger la situation.***"
   ],
   "dct_identifier_sm": [
     "https://www.donneesquebec.ca/recherche/fr/dataset/d4541afe-9391-44bf-a78f-dae3c9cf1217"
   ],
   "dct_issued_s": "2016-02-05",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
-    "Ministère de la Santé et des services sociaux"
+    "Ministère de la Santé, de la Prévention et des Aînés"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/d4541afe-9391-44bf-a78f-dae3c9cf1217\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "Québec, Canada"
@@ -33,7 +36,7 @@
     "Santé"
   ],
   "dct_title_s": "Fichier horaire des données de la situation à l'urgence",
-  "gbl_mdModified_dt": "2026-09-25T07:45:53Z",
+  "gbl_mdModified_dt": "2026-11-21T01:46:53Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

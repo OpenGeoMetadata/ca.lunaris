@@ -1,9 +1,9 @@
 {
   "dcat_keyword_sm": [
     "peak frequency",
-    "passerine",
     "song complexity",
-    "pitch"
+    "pitch",
+    "passerine"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -12,7 +12,7 @@
     "Logan S., James (McGill University).",
     "Maxwell, Farrell (McGill University, University of Toronto).",
     "Frédéric, Boivin (Université du Québec à Montréal).",
-    "T. Jonathan, Davies (McGill University, National Center for Ecological Analysis and Synthesis, University of British Columbia)."
+    "T. Jonathan, Davies (McGill University, University of British Columbia, National Center for Ecological Analysis and Synthesis)."
   ],
   "dct_description_sm": [
     "Studying the macroevolution of the songs of Passeriformes (perching birds) has proved challenging. The complexity of the task stems not just from the macroevolutionary and macroecological challenge of modelling so many species, but also from the difficulty in collecting and quantifying birdsong itself. Using machine learning techniques, we extracted songs from a large citizen science dataset, and then analysed the evolution, and biotic and abiotic predictors of variation in birdsong across 578 passerine species. Contrary to expectations, we found few links between life-history traits (monogamy and sexual dimorphism) and the evolution of song pitch (peak frequency) or song complexity (standard deviation of frequency). However, we found significant support for morphological constraints on birdsong, as reflected in a negative correlation between bird size and song pitch. We also found that broad-scale biogeographical and climate factors such as net primary productivity, temperature, and regional species richness were significantly associated with both the evolution and present-day distribution of bird song features. Our analysis integrates comparative and spatial modelling with newly developed data cleaning and curation tools, and suggests that evolutionary history, morphology, and present-day ecological processes shape the distribution of song diversity in these charismatic and important birds."
@@ -28,7 +28,7 @@
   "dct_publisher_sm": [
     "Dryad"
   ],
-  "dct_references_s": "{\"http://schema.org/url\": \"http://datadryad.org/dataset/doi:10.5061/dryad.9sk4v\"}",
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5061/dryad.9sk4v\"}",
   "dct_spatial_sm": [
     "global"
   ],

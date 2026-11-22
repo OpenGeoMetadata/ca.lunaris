@@ -1,9 +1,9 @@
 {
   "dcat_bbox": "ENVELOPE(-122.93149724300547, -122.65988939783472, 49.22828230104296, 48.99540715251806)",
   "dcat_keyword_sm": [
-    "LiDAR",
     "Open Data",
-    "DEM"
+    "DEM",
+    "LiDAR"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -18,8 +18,11 @@
     "City of Surrey Open Data"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://opendata-surrey.hub.arcgis.com/datasets/surrey::bareearthelevationquadrant\"}",
+  "dct_rights_sm": [
+    "Dataset terms and usage guidelines are outlined in the Open Data License ."
+  ],
   "dct_title_s": "BareEarthElevationQuadrant",
-  "gbl_mdModified_dt": "2025-11-13T17:45:07Z",
+  "gbl_mdModified_dt": "2026-11-01T17:31:57Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

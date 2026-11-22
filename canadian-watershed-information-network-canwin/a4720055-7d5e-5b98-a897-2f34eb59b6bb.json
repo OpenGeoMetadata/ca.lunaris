@@ -1,0 +1,30 @@
+{
+  "dcat_bbox": "ENVELOPE(-139.5, -113.5, 60.0, 48.0)",
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Canadian Watershed Information Network (CanWIN)."
+  ],
+  "dct_description_sm": [
+    "The Agriculture Capability mapping dataset is the digitized equivalent of the legacy [Agriculture Capability Scanned Maps](https://catalogue.data.gov.bc.ca/dataset/agriculture-capability-scanned-maps), which date from the 1960's to the 1990s. Agriculture Capability mapping is also known as 'Soil Capability for Agriculture' and 'Agricultural Capability' mapping. Agricultural Capability is an interpreted mapping product based on soil and climate information. In general, climate determines the range of crops possible in an area and the soils determine the type and relative level of management practices required. This is legacy data and changes in climate are not reflected. For more information about the classification system see: [Land Capability Classification for Agriculture](http://www.env.gov.bc.ca/wld/documents/techpub/moe1/moem1.pdf). Use caution utilizing these legacy maps as the classifications were based on common land management practices and typical crops of the 1960s-1990s era, and subsequent site specific land management practices (e.g. installation of drainage) may have modified the soil conditions since the mapping was completed. **Note the SIFT tool is currently under revision and not available. Use the B.C. Soil Survey Map in the interim. This Agriculture Capability legacy mapping is included in the [Soil Information Finder Tool (SIFT) mapping application](https://www2.gov.bc.ca/gov/content?id=CD4CD7204C2143A1B25695B071AA989A). **The SIFT application provides more detailed climate data (e.g. Growing Degree Days, Frost Free Period (5 C), (1960-1990 climate normals). The SIFT 'Soil query tools' may be useful for identifying areas with specific 'growing conditions' of interest based on soils present (soil name), soil texture, drainage, coarse fragment content, slope, elevation, growing degree days and frost free period. Note: This Agriculture Capability Mapping dataset is based on soil mapping at 1:100,000, 1:50,000 or 1:20,000 scale, and is more detailed than the 1:250,000 scale Canada Land Inventory (CLI) Agricultural Capability mapping (available [here](http://sis.agr.gc.ca/cansis/nsdb/cli/index.html))."
+  ],
+  "dct_identifier_sm": [
+    "https://canwin-datahub.ad.umanitoba.ca/data/dataset/582a6147-4e24-468c-a048-762302139afc"
+  ],
+  "dct_issued_s": "2020-04-24",
+  "dct_publisher_sm": [
+    "Canadian Watershed Information Network (CanWIN)"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://canwin-datahub.ad.umanitoba.ca/data/dataset/582a6147-4e24-468c-a048-762302139afc\"}",
+  "dct_rights_sm": [
+    "Open Government Licence - British Columbia https://www2.gov.bc.ca/gov/content/data/open-data/open-government-licence-bc"
+  ],
+  "dct_title_s": "Agriculture Capability Mapping",
+  "gbl_mdModified_dt": "2026-10-14T18:30:59Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "a4720055-7d5e-5b98-a897-2f34eb59b6bb",
+  "locn_geometry": "ENVELOPE(-139.5, -113.5, 60.0, 48.0)",
+  "schema_provider_s": "Canadian Watershed Information Network (CanWIN)"
+}

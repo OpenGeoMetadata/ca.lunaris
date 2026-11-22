@@ -1,0 +1,48 @@
+{
+  "dcat_bbox": "ENVELOPE(-128.4, -123.6, 48.36, 50.71)",
+  "dcat_keyword_sm": [
+    "watershed",
+    "other",
+    "water-chemistry",
+    "eau-douce",
+    "bassin-versant",
+    "freshwater",
+    "watersheds",
+    "physico-chimie",
+    "oceans",
+    "autre"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_alternative_sm": [
+    "Échantillonnage biogéochimique de 28 cours d'eau de l'île de Vancouver"
+  ],
+  "dct_creator_sm": [
+    "Desmarais, Isabelle (Hakai Institute).",
+    "Giesbrecht, Ian (Hakai Institute).",
+    "Hakai Institute (Hakai Institute)."
+  ],
+  "dct_description_sm": [
+    "This dataset provides water chemistry data for several streams located on the West Coast of Vancouver Island. It is comprised of riverine measurements at 29 near-outlet stream locations in 28 watersheds, between  November 2018 and January 2026. Data collection was done by several partners, following established field and lab protocols available in this data package. Until June 2023, we only collected samples for Dissolved organic carbon (DOC) analysis. Starting in June 2023, Total dissolved nitrogen (TDN), Ammonium (NH4), Silica (SiO2), Phosphate (PO4) and Nitrite+Nitrate (NO2+NO3) samples were added and collected during each sampling event while additional characteristics were also being collected by the Hakai Institute staff at selected sites.\n\nA selection of characteristics have been quality-controlled (QC) while other data is provided in a raw, uncontrolled form. It is the sole responsibility of the user to examine the presence of QC flags for each data point before including it in analyses, models, or visualizations.",
+    "Ce jeu de données fournit des données sur la chimie de l'eau pour plusieurs cours d'eau situés sur la côte ouest de l'île de Vancouver. Il comprend des mesures fluviales à 29 sites situés près de l'exutoire dans 28 bassins versants, entre novembre 2018 et janvier 2026. La collecte des données a été effectuée par plusieurs partenaires, conformément aux protocoles de terrain et de laboratoire établis disponibles dans cet ensemble de données. Jusqu'en juin 2023, nous ne collections des échantillons que pour l'analyse du carbone organique dissous (COD). À partir de juin 2023, des échantillons d'azote dissous total (TDN), d'ammonium (NH4), de silice (SiO2), de phosphate (PO4) et de nitrite+nitrate (NO2+NO3) ont été ajoutés et collectés lors de chaque événement d'échantillonnage, tandis que des caractéristiques supplémentaires étaient également collectées par le personnel de l'Institut Hakai sur des sites sélectionnés.\n\nCertaines caractéristiques ont fait l'objet d'un contrôle de qualité (CQ) tandis que d'autres données sont fournies sous forme brute et non contrôlée. Il est de la seule responsabilité de l'utilisateur d'examiner la présence de drapeaux de contrôle qualité pour chaque point de données avant de l'inclure dans des analyses, des modèles ou des visualisations."
+  ],
+  "dct_identifier_sm": [
+    "https://catalogue.cioos.ca/dataset/0e92249d-74e1-4253-a8a5-876d08a8ff65"
+  ],
+  "dct_issued_s": "2026-03-20",
+  "dct_publisher_sm": [
+    "SIOOC-Pacifique"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://catalogue.cioos.ca/dataset/0e92249d-74e1-4253-a8a5-876d08a8ff65\"}",
+  "dct_rights_sm": [
+    "Creative Commons Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "dct_title_s": "Biogeochemical Sampling of 28 Streams on Vancouver Island",
+  "gbl_mdModified_dt": "2026-09-22T21:17:04Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "cc392c5f-1e73-515f-9c6b-2ba242ce6fb7",
+  "locn_geometry": "ENVELOPE(-128.4, -123.6, 48.36, 50.71)",
+  "schema_provider_s": "Canadian Integrated Ocean Observing System (CIOOS)"
+}

@@ -10,18 +10,21 @@
     "Secteur de l'infrastructure foncière et de l'information géospatiale - Direction générale de l’information géospatiale."
   ],
   "dct_description_sm": [
-    "La grille uniformisée identifie des secteurs pour lesquels des informations sur les zones inondables sont disponibles (cartographies d’ancienne génération, cotes de crue ou autres). **Communiquez avec [la municipalité ou la MRC](https://www.quebec.ca/gouvernement/portrait-quebec/repertoire-municipalites) pour vérifier si des limites de zones inondables ont été établies sur des cartographies d’ancienne génération pour une propriété**.\r\n\r\nLes informations diffusées dans cette grille proviennent des trois sources d’information suivantes (des travaux ont été réalisés sur les données pour uniformiser le tout) :\r\n\r\n*   __[Territoire inondé en 2017 et en 2019](https://www.donneesquebec.ca/recherche/dataset/territoire-inonde-en-2017-et-2019)__\r\n\r\n*   __[Zone d’intervention spéciale de 2017-2019 (dont sont exclus les territoires visés par un arrêté ministériel)](https://www.donneesquebec.ca/recherche/dataset/delimitation-du-perimetre-de-la-zone-d-intervention-speciale-zis-annexe2-modifie)__  \r\n\r\n*   __Cartographie des zones inondables identifiées par les MRC et représentées dans le Portrait provincial en aménagement du territoire (PPAT).__ \r\nPour plus de détails par rapport au PPAT, consulter la page suivante : __[Application Territoires - Portrait provincial en aménagement du territoire (PPAT) ](https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/systeme-information-gestion-amenagement-territoire/territoires#c256667)__\r\n\r\n\r\n**La grille uniformisée est fournie à titre indicatif et n’a aucune valeur légale.**"
+    "<div style=\"display:flex; border:1px solid #d8d8d8; margin:15px 0; background:#ffffff;\">\r\n  <div style=\"background:#eadb8b; padding:15px; display:flex; align-items:center;\">\r\n    ⚠️\r\n  </div>\r\n  <div style=\"padding:15px;\">\r\n    <strong>Avis d'interruption temporaire à venir</strong><br>\r\n Les ressources associées à ce jeu de données seront indisponibles du 25 novembre à 18 h 30 au 29 novembre. Elles seront de nouveau accessibles à compter du 30 novembre à 8 h 30.\r\n  </div>\r\n</div></tr>\r\n</table>\r\n\r\nLa grille uniformisée identifie des secteurs pour lesquels des informations sur les zones inondables sont disponibles (cartographies d’ancienne génération, cotes de crue ou autres). **Communiquez avec [la municipalité ou la MRC](https://www.quebec.ca/gouvernement/portrait-quebec/repertoire-municipalites) pour vérifier si des limites de zones inondables ont été établies sur des cartographies d’ancienne génération pour une propriété**.\r\n\r\nLes informations diffusées dans cette grille proviennent des trois sources d’information suivantes (des travaux ont été réalisés sur les données pour uniformiser le tout) :\r\n\r\n*   __[Territoire inondé en 2017 et en 2019](https://www.donneesquebec.ca/recherche/dataset/territoire-inonde-en-2017-et-2019)__\r\n\r\n*   __[Zone d’intervention spéciale de 2017-2019 (dont sont exclus les territoires visés par un arrêté ministériel)](https://www.donneesquebec.ca/recherche/dataset/delimitation-du-perimetre-de-la-zone-d-intervention-speciale-zis-annexe2-modifie)__  \r\n\r\n*   __Cartographie des zones inondables identifiées par les MRC et représentées dans le Portrait provincial en aménagement du territoire (PPAT).__ \r\nPour plus de détails par rapport au PPAT, consulter la page suivante : __[Application Territoires - Portrait provincial en aménagement du territoire (PPAT) ](https://www.quebec.ca/habitation-territoire/amenagement-developpement-territoires/amenagement-territoire/systeme-information-gestion-amenagement-territoire/territoires#c256667)__\r\n*   Cotes de crue de récurrence de 20 ans, de 100 ans ou les deux, établies par le gouvernement du Québec.\r\n\r\n**La grille uniformisée est fournie à titre indicatif et n’a aucune valeur légale.**"
   ],
   "dct_identifier_sm": [
     "https://www.donneesquebec.ca/recherche/fr/dataset/5690277b-cef2-45bc-a50f-b07efc521fe6"
   ],
   "dct_issued_s": "2023-11-07",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ministère des Ressources naturelles et des Forêts"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/5690277b-cef2-45bc-a50f-b07efc521fe6\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "Québec, Canada"
@@ -30,7 +33,7 @@
     "Environnement, ressources naturelles et énergie"
   ],
   "dct_title_s": "Grille de présence possible de zone inondable (données relatives aux cartographies d’ancienne génération)",
-  "gbl_mdModified_dt": "2026-03-25T17:58:16Z",
+  "gbl_mdModified_dt": "2026-11-12T19:42:06Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

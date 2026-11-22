@@ -2,10 +2,10 @@
   "dcat_keyword_sm": [
     "Population",
     "Territoire",
+    "Réseau de la santé",
     "Estimation",
     "Âge",
     "Territoire de la santé et des services sociaux",
-    "Réseau de la santé",
     "Projection",
     "Démographie"
   ],
@@ -14,18 +14,21 @@
     "Ministère de la Santé et des Services sociaux."
   ],
   "dct_description_sm": [
-    "Les données sont produites par l'Institut de la statistique du Québec (ISQ). Cet organisme est responsable de la gestion des données officielles de population pour l'ensemble du territoire québécois. La concordance avec les données québécoises officielles est ainsi assurée de même que la mise à profit de l'expertise démographique de l'ISQ.\r\n\r\nAlors que l’ISQ diffuse les données de population par région administrative, MRC, municipalité et RMR, c’est le MSSS qui diffuse les données pour les territoires du réseau de la santé et des services sociaux.\r\n\r\nLe fichier des Estimations et projections de population par territoire sociosanitaire présente une série continue de données populationnelles comparables composée de la série des estimations (2001-2023) et de la série des projections (2024-2051) de population. Ces données tiennent compte de l'évolution de la population selon les plus récentes données observées de naissances, décès et mouvements migratoires.\r\n\r\nCette série continue des estimations et projections de population comparables peut être utilisée à la fois pour des analyses rétrospectives et des analyses prospectives."
+    "Les données sont produites par l'Institut de la statistique du Québec (ISQ). Cet organisme est responsable de la gestion des données officielles de population pour l'ensemble du territoire québécois. La concordance avec les données québécoises officielles est ainsi assurée de même que la mise à profit de l'expertise démographique de l'ISQ.\r\n\r\nAlors que l’ISQ diffuse les données de population par région administrative, MRC, municipalité et RMR, c’est le MSSS qui diffuse les données pour les territoires du réseau de la santé et des services sociaux.\r\n\r\nLe fichier des Estimations et projections de population par territoire sociosanitaire présente une série continue de données populationnelles comparables composée de la série des estimations (2001-2025) et de la série des projections (2026-2051) de population. Ces données tiennent compte de l'évolution de la population selon les plus récentes données observées de naissances, décès et mouvements migratoires.\r\n\r\nCette série continue des estimations et projections de population comparables peut être utilisée à la fois pour des analyses rétrospectives et des analyses prospectives."
   ],
   "dct_identifier_sm": [
     "https://www.donneesquebec.ca/recherche/fr/dataset/911a70f1-1053-4f4a-9c3b-529de857bb16"
   ],
   "dct_issued_s": "2016-07-28",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ministère de la Santé et des services sociaux"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/911a70f1-1053-4f4a-9c3b-529de857bb16\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "Québec, Canada"
@@ -34,7 +37,7 @@
     "Santé"
   ],
   "dct_title_s": "Estimations et projections de population comparables",
-  "gbl_mdModified_dt": "2026-04-29T21:48:05Z",
+  "gbl_mdModified_dt": "2026-10-26T16:13:33Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

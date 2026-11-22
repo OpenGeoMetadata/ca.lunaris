@@ -1,20 +1,20 @@
 {
   "dcat_bbox": "ENVELOPE(-123.22464929893613, -123.01229562610388, 49.30598407052457, 49.19700273312628)",
   "dcat_keyword_sm": [
-    "heritage site",
-    "number",
     "legal lot number",
-    "graffiti",
-    "property address",
     "cadastral boundaries",
-    "block number",
     "package",
-    "property boundary",
-    "building lines",
     "property",
     "address label",
     "block outline",
     "tie line",
+    "heritage site",
+    "number",
+    "graffiti",
+    "property address",
+    "block number",
+    "property boundary",
+    "building lines",
     "parcel polygon",
     "district lot"
   ],
@@ -23,13 +23,13 @@
     "City of Vancouver."
   ],
   "dct_description_sm": [
-    "<div class=\"ExternalClass74CC3D173A3C4CE3B8A9EFD078DAE5B4\"><p>The property easements dataset is one dataset among many that provide information about property. Other related datasets can be found by \n      <a href=\"https://opendata.vancouver.ca/explore/?refine.keyword=Property\">\n         filtering on the \n               <em>Property </em>keyword</a>. </p></div> <h3>Data currency</h3><div class=\"ExternalClass7485E1B35E47436CAE54DD6FB3469757\"><p>This data in City systems is updated frequently  in the normal course of business, however priorities and resources determine  how fast a change in reality is reflected in the database.  The extract on this website is updated  weekly.</p></div> <h3>Data accuracy</h3><div class=\"ExternalClassEDD14B164A894166BCF6C03D7AEF74CA\"><p>Much of the City's land base is created using survey  accuracy however some features are not as precise.</p></div>"
+    "<div><p>The property easements dataset is one dataset among many that provide information about property. Other related datasets can be found by \n      <a href=\"https://opendata.vancouver.ca/explore/?search=property&amp;searchIn=title%2cdescription%2cidentifier\" title=\"          filtering on the                 Property keyword\">\n         filtering on the \n               <em>Property </em>keyword</a>. </p></div> <h3>Data currency</h3><div><p>This data in City systems is updated frequently  in the normal course of business, however priorities and resources determine  how fast a change in reality is reflected in the database.  The extract on this website is updated  weekly.</p></div> <h3>Data accuracy</h3><div><p>Much of the City's land base is created using survey  accuracy however some features are not as precise.</p></div> "
   ],
   "dct_identifier_sm": [
     "property-easements",
     "https://opendata.vancouver.ca/explore/dataset/property-easements"
   ],
-  "dct_issued_s": "2026-09-21",
+  "dct_issued_s": "2026-11-09",
   "dct_publisher_sm": [
     "City of Vancouver"
   ],
@@ -41,7 +41,7 @@
     "Property and development"
   ],
   "dct_title_s": "Property easements",
-  "gbl_mdModified_dt": "2026-09-21T13:31:09Z",
+  "gbl_mdModified_dt": "2026-11-09T13:31:05Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

@@ -2,15 +2,15 @@
   "dcat_bbox": "ENVELOPE(-80.13696302901963, -79.54766993173322, 43.989261275614325, 43.48322951870999)",
   "dcat_keyword_sm": [
     "Open Data",
-    "unit",
     "Boundaries",
-    "street number",
-    "geocode",
     "locate",
     "street name",
-    "location",
     "Address",
-    "mapping"
+    "mapping",
+    "unit",
+    "street number",
+    "geocode",
+    "location"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -29,7 +29,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://data.peelregion.ca/datasets/RegionofPeel::address-points\"}",
   "dct_rights_sm": [
-    "<DIV STYLE=\"text-align:Left;\"><DIV><DIV><P><A href=\"https://data.peelregion.ca/pages/license\"><SPAN>Open Data Licence for The Regional Municipality of Peel (Version 1.0)</SPAN></A></P></DIV></DIV></DIV>"
+    "Open Data Licence for The Regional Municipality of Peel (Version 1.0)"
   ],
   "dct_title_s": "Address Points",
   "gbl_mdModified_dt": "2025-06-20T04:11:48Z",

@@ -1,11 +1,11 @@
 {
   "dcat_bbox": "ENVELOPE(-117.420963, -89.893723, 60.223796, 45.44628)",
   "dcat_keyword_sm": [
-    "Weather Models",
     "HRDPS",
+    "Forecast",
+    "Weather Models",
     "SubBasins",
-    "Accumulated Precipitation",
-    "Forecast"
+    "Accumulated Precipitation"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -24,10 +24,10 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://geoportal.gov.mb.ca/datasets/manitoba::forecasted-basin-average-accumulated-precipitation-hrdps-24-48-hrs\"}",
   "dct_rights_sm": [
-    "<p><span>MB open data - </span><a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://www.gov.mb.ca/legal/copyright.html\" aria-label=\"Link Province of Manitoba | Copyright Notification\" id=\"menur2ho\" title=\"https://www.gov.mb.ca/legal/copyright.html\"><span>Province of Manitoba | Copyright Notification</span></a></p>"
+    "MB open data - Province of Manitoba | Copyright Notification"
   ],
   "dct_title_s": "Forecasted Basin-Average Accumulated Precipitation (HRDPS - 24  & 48 hrs)",
-  "gbl_mdModified_dt": "2026-09-25T03:31:29Z",
+  "gbl_mdModified_dt": "2026-11-20T21:30:57Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

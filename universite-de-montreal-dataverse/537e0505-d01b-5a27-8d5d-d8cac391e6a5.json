@@ -1,20 +1,20 @@
 {
   "dcat_bbox": "ENVELOPE(-110.0, -104.0, 69.0, 50.0)",
   "dcat_keyword_sm": [
-    "Lacs",
     "PARAFAC",
-    "Acides gras aquatiques",
     "Écorégions",
     "Ecological regions",
-    "Piégeage du carbone",
-    "Ecoregions",
     "Gaz à effet de serre",
     "Carbon sequestration",
     "Lakes",
-    "Biogeochemistry",
     "Biogéochimie",
-    "Algal counts",
     "Comptage des algues",
+    "Lacs",
+    "Acides gras aquatiques",
+    "Piégeage du carbone",
+    "Ecoregions",
+    "Biogeochemistry",
+    "Algal counts",
     "Aquatic fatty acids",
     "Greenhouse gases"
   ],
@@ -28,8 +28,8 @@
     "Rautio, Milla (Université du Québec à Chicoutimi). ORCID: https://orcid.org/0000-0002-2375-9082"
   ],
   "dct_description_sm": [
-    "23 lakes were sampled during the summers of 2021 (southern Saskatchewan) and 2022 (northern Saskatchewan and Victoria Island, Nunavut) following a south-north ecogeographical gradient from the prairies through boreal forest into tundra, with objective to better understand how terrestrial ecogeography affects lake’s biogeochemistry. The dataset includes characterisation of dissolved and particulate fractions of organic matter from the lakes’ water columns (i.e., DOC, nutrients, dissolved ions, chlorophyll-a, fatty acid composition, spectral characteristics of DOM, as well as dissolved greenhouse gas concentrations), and surface sediments (lignin content and fatty acids) together with sedimentation rates.",
-    "Each file includes the lake name, sampling date, depth, and represented ecoregion. Data are subdivided into categories, depending on their nature or sampling techniques. Separate files present (1) spectral properties of dissolved organic matter and nutrient concentrations, (2) concentrations of dissolved anions and cations, (3) concentrations of dissolved greenhouse gases (including CO2, CH4, and N2O), (4) characterisation of particulate organic matter (chlorophyll-a and fatty acids), (5) characterisation of surface sediment organic matter (lignin and fatty acid content), and (6) sedimentation rates with surface sediment carbon and nitrogen content. Additionally, algal counts are available for the northern boreal forest lakes."
+    "Each file includes the lake name, sampling date, depth, and represented ecoregion. Data are subdivided into categories, depending on their nature or sampling techniques. Separate files present (1) spectral properties of dissolved organic matter and nutrient concentrations, (2) concentrations of dissolved anions and cations, (3) concentrations of dissolved greenhouse gases (including CO2, CH4, and N2O), (4) characterisation of particulate organic matter (chlorophyll-a and fatty acids), (5) characterisation of surface sediment organic matter (lignin and fatty acid content), and (6) sedimentation rates with surface sediment carbon and nitrogen content. Additionally, algal counts are available for the northern boreal forest lakes.",
+    "23 lakes were sampled during the summers of 2021 (southern Saskatchewan) and 2022 (northern Saskatchewan and Victoria Island, Nunavut) following a south-north ecogeographical gradient from the prairies through boreal forest into tundra, with objective to better understand how terrestrial ecogeography affects lake’s biogeochemistry. The dataset includes characterisation of dissolved and particulate fractions of organic matter from the lakes’ water columns (i.e., DOC, nutrients, dissolved ions, chlorophyll-a, fatty acid composition, spectral characteristics of DOM, as well as dissolved greenhouse gas concentrations), and surface sediments (lignin content and fatty acids) together with sedimentation rates."
   ],
   "dct_identifier_sm": [
     "927497_281357_281358",
@@ -39,7 +39,7 @@
   "dct_publisher_sm": [
     "Borealis"
   ],
-  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/927497_281357_281358/contents\"}",
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP3/QTYBGX\"}",
   "dct_rights_sm": [
     "CC0 1.0"
   ],

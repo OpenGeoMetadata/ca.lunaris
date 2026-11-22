@@ -1,14 +1,14 @@
 {
   "dcat_bbox": "ENVELOPE(-123.0851352987687, -122.39442239585554, 49.24047113995973, 48.98382688907642)",
   "dcat_keyword_sm": [
-    "King George Highway Corridor",
     "Open Data",
     "secondary plan",
     "LAP",
-    "development",
     "landuse",
     "planning",
-    "Local Area Plan"
+    "Local Area Plan",
+    "King George Highway Corridor",
+    "development"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -23,8 +23,11 @@
     "City of Surrey Open Data"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://opendata-surrey.hub.arcgis.com/datasets/surrey::king-george-highway-corridor-local-area-plan\"}",
+  "dct_rights_sm": [
+    "Dataset terms and usage guidelines are outlined in the Open Data License ."
+  ],
   "dct_title_s": "King George Highway Corridor Local Area Plan",
-  "gbl_mdModified_dt": "2026-02-20T02:33:56Z",
+  "gbl_mdModified_dt": "2026-11-01T17:07:50Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

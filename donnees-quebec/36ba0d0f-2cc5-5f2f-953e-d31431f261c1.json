@@ -2,22 +2,22 @@
   "dcat_keyword_sm": [
     "Trottoir",
     "Ruelle",
-    "Bretelle",
     "Bordure",
     "Voirie",
+    "SIRR",
+    "Giratoire",
+    "Autoroute",
+    "Intersection",
+    "Bretelle",
     "Mail",
     "PoleARTM",
     "Chemin",
     "Chaussée",
     "Latéral",
-    "SIRR",
     "Accotement",
     "Rue",
-    "Giratoire",
     "Îlot",
-    "Terre-plein",
-    "Autoroute",
-    "Intersection"
+    "Terre-plein"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -30,12 +30,15 @@
     "https://www.donneesquebec.ca/recherche/fr/dataset/0acbc6c8-bbfc-4aae-a0fa-ec74ba0686c6"
   ],
   "dct_issued_s": "2018-08-16",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ville de Montréal"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/0acbc6c8-bbfc-4aae-a0fa-ec74ba0686c6\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "Montréal, Québec, Canada"
@@ -44,7 +47,7 @@
     "Infrastructures"
   ],
   "dct_title_s": "Actifs de voirie (Base de données complète - Chaussée, Îlot, Intersection, Trottoir, Zone)",
-  "gbl_mdModified_dt": "2026-09-07T10:02:11Z",
+  "gbl_mdModified_dt": "2026-11-02T11:00:28Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

@@ -1,20 +1,20 @@
 {
   "dcat_bbox": "ENVELOPE(-123.22441410273314, -123.02333375439048, 49.29805546067655, 49.19961730018258)",
   "dcat_keyword_sm": [
-    "heritage site",
-    "number",
     "legal lot number",
-    "graffiti",
     "cadastral boundaries",
-    "block number",
     "package",
-    "property boundary",
-    "easement",
-    "building lines",
     "property",
     "address label",
     "block outline",
     "tie line",
+    "heritage site",
+    "number",
+    "graffiti",
+    "block number",
+    "property boundary",
+    "easement",
+    "building lines",
     "parcel polygon",
     "district lot"
   ],
@@ -23,13 +23,13 @@
     "City of Vancouver."
   ],
   "dct_description_sm": [
-    "<div><p>The property addresses dataset contains addresses       used for parcel polygon display. <span class=\"boldText\">Please note</span>: these addresses are the primary addresses displayed in VanMap and do not represent a complete set of all addresses.  Some addresses are duplicated because they appear more than once on VanMap.</p><p>For other related property datasets, such as property parcel polygons and property cadastral boundaries, you may wish to <a href=\"https://opendata.vancouver.ca/explore/?refine.keyword=Property\">filter datasets on the <em>property </em>keyword. </a></p></div> <h3>Data currency</h3><div><p>This data in City systems is updated frequently  in the normal course of business, however priorities and resources determine  how fast a change in reality is reflected in the database.  The extract on this website is updated  weekly.</p></div> <h3>Data accuracy</h3><div><p>Much of the City's land base is created using survey  accuracy however some features are not as precise.</p></div> "
+    "<div><p>The property addresses dataset contains addresses       used for parcel polygon display. <span class=\"boldText\">Please note</span>: these addresses are the primary addresses displayed in VanMap and do not represent a complete set of all addresses.  Some addresses are duplicated because they appear more than once on VanMap.</p><p>For other related property datasets, such as property parcel polygons and property cadastral boundaries, you may wish to <a href=\"https://opendata.vancouver.ca/explore/?search=property&amp;searchIn=title%2cdescription%2cidentifier\" title=\"filter datasets on the property keyword. \">filter datasets on the <em>property </em>keyword. </a></p></div> <h3>Data currency</h3><div><p>This data in City systems is updated frequently  in the normal course of business, however priorities and resources determine  how fast a change in reality is reflected in the database.  The extract on this website is updated  weekly.</p></div> <h3>Data accuracy</h3><div><p>Much of the City's land base is created using survey  accuracy however some features are not as precise.</p></div> "
   ],
   "dct_identifier_sm": [
     "property-addresses",
     "https://opendata.vancouver.ca/explore/dataset/property-addresses"
   ],
-  "dct_issued_s": "2026-09-21",
+  "dct_issued_s": "2026-11-16",
   "dct_publisher_sm": [
     "City of Vancouver"
   ],
@@ -41,7 +41,7 @@
     "Property and development"
   ],
   "dct_title_s": "Property addresses",
-  "gbl_mdModified_dt": "2026-09-21T13:35:06Z",
+  "gbl_mdModified_dt": "2026-11-16T13:33:42Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

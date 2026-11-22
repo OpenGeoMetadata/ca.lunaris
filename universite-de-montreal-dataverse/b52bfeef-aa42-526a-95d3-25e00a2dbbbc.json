@@ -3,17 +3,17 @@
     "Lacs poissonneux",
     "Lacs sans poissons",
     "Freshwater",
-    "Fish",
     "Amphibiens",
     "Zooplankton",
     "Propriétés physicochimiques",
-    "Physicochemical properties",
     "Lacs de kettle",
     "Fishless lakes",
+    "Zooplancton d'eau douce",
+    "Fish",
+    "Physicochemical properties",
     "Poissons",
     "Fish-bearing lakes",
     "Kettle lakes",
-    "Zooplancton d'eau douce",
     "Amphibians"
   ],
   "dct_accessRights_s": "Public",
@@ -21,7 +21,7 @@
     "Barrette, Ariane (Université du Québec en Abitibi-Témiscamingue, Groupe de recherche interuniversitaire en limnologie (GRIL)). ORCID: https://orcid.org/0009-0002-0201-4556",
     "Turgeon, Katrine (Université du Québec en Outaouais, Groupe de recherche interuniversitaire en limnologie (GRIL)). ORCID: https://orcid.org/0000-0002-2528-130X",
     "Feldman, Mariano J. (Forest Science and Technology Center of Catalonia, Forest Science and Technology Centre of Catalonia). ORCID: https://orcid.org/0000-0002-2966-5562",
-    "Grosbois, Guillaume (groupe de recherche interuniversitaire en limnologie, Université du Québec en Abitibi-Témiscamingue, Groupe de recherche interuniversitaire en limnologie (GRIL)). ORCID: https://orcid.org/0000-0002-1306-8528"
+    "Grosbois, Guillaume (groupe de recherche interuniversitaire en limnologie, Groupe de recherche interuniversitaire en limnologie (GRIL), Université du Québec en Abitibi-Témiscamingue, Swedish University of Agricultural Sciences). ORCID: https://orcid.org/0000-0002-1306-8528"
   ],
   "dct_description_sm": [
     "Variables and their units are as follows for each files: \n\nanalyse_chlorophylle_a: Site; Replicat; Sampling date; Date of analysis; Hour of analysis; Analyst; Filtred volume (mL); Volume of ethanol used during extraction (mL); Fluorescence value of the sample before fluorescence Fo and after Fa; Fo and Fa values corrected; Slope of the standard curve K; Average ratio Fm of Fo corrected/Fa corrected for the standard curve; Chlorophyl a (µg/L); Phaeophytin (µg/L).\n\nanuran_callingscores: Site; Year; Month; Day; Time24H; RecordingQuality; DisturbanceType; calling scores of aname (Anaxyrus americanus), licl (Lithobates clamitans), lise (Lithobates septentrionalis), lisy (Lithobates sylvaticus) and pscr (Pseudacris crucifer) based on the North American Amphibian Monitoring Program (2005). \n\ndates_sampling: Site; Sampling dates of phyico-chemical parameters, zooplankton, dissolved organic carbon; Dates and times of installation and removal of acoustic recorders; Number of hours of fishing (h).\n\nDIC_DOC_2024: inorganic carbon (mg/L), organic carbon (mg/L), standard deviation, %CV\n\negg_masses_2024: Date; Sampling period (first or second); Julien Day; Observers; Sampling time: Site; Species; Life stage; Total abundance per site; Abundance per egg mass; Egg masses count per lake; Notes.\n\neskerlakes_location_connectivity_fish: Site; Coordinates (WGS 84/ UTM Zone 18N) where x represents easting and y represents northing in meters; Connectivity (0 for Disconnected, 1 for Connected); Fish presence (0 for absence, 1 for presence). \n\nfish_sampling_2024: Date; Julien Day; Site; Members of the team; Fishing gear; Species; Abundance; Total length (cm); Weight (g); Notes.\n\nlarvae_amphibian_2024: Date; Julien Day; Site; Members of the team; Fishing gear; Species; Life stage; Abundance; Total length (cm); Weight (g); Notes.\n\nlight_attenuation: Lake; Date; Depth (m); Incident irradiance (air); Underwater light intensity (water)\n\nlong_temps_transect: Site; Sampling period; Transect length (m); Sample duration (00m00s).\n\nN-2024: Sample ID; Concentration (ppm); Corrected concentration (ppm); Notes.\n\nP-2024: Sample ID; Absorbance at 890nm; Absorbance at 890nm; Concentration (µg/L); Notes. \n\nphysico-chemistry: Site; Dissolved oxygen concentration (µmg/L); Temperature (°C); pH; specific conductivity (µS/cm); Dissolved oxygen saturation (%).\n\nzooplankton_summer2024_eskerlakes: Site; Replicat; Volume of filtered water (L); Sampling date; Division factor; Identification date; Analyst; Abundance of each taxon per replicat per site.\n\nRelated publication will be updated when manuscript accepted.",
@@ -36,7 +36,7 @@
   "dct_publisher_sm": [
     "Borealis"
   ],
-  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/1034224_281357_281358/contents\"}",
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP3/ONLQGX\"}",
   "dct_rights_sm": [
     "CC-BY 4.0"
   ],

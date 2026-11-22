@@ -2,10 +2,10 @@
   "dcat_bbox": "ENVELOPE(-123.0851352987687, -122.39442239585554, 49.24047113995973, 48.98382688907642)",
   "dcat_keyword_sm": [
     "Open Data",
-    "education",
-    "secondary",
     "community",
-    "school"
+    "school",
+    "education",
+    "secondary"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -20,8 +20,11 @@
     "City of Surrey Open Data"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://opendata-surrey.hub.arcgis.com/datasets/surrey::secondary-school-catchments\"}",
+  "dct_rights_sm": [
+    "Dataset terms and usage guidelines are outlined in the Open Data License ."
+  ],
   "dct_title_s": "Secondary School Catchments",
-  "gbl_mdModified_dt": "2026-02-20T01:46:46Z",
+  "gbl_mdModified_dt": "2026-11-01T17:20:55Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

@@ -1,12 +1,12 @@
 {
   "dcat_keyword_sm": [
-    "Municipalité",
     "SDA",
     "Communauté métropolitaine",
-    "Région administrative",
     "Agglomération",
-    "Arrondissement",
     "MRC",
+    "Municipalité",
+    "Région administrative",
+    "Arrondissement",
     "DGIG"
   ],
   "dct_accessRights_s": "Public",
@@ -14,18 +14,21 @@
     "Secteur de l'infrastructure foncière et de l'information géospatiale - Direction générale de l’information géospatiale."
   ],
   "dct_description_sm": [
-    "Les couches de découpages administratifs offertes aux échelles de 1/20 000 et 1/100 000 permettent la localisation des limites pour les composantes suivantes :\r\n\r\n*   Les arrondissements et agglomérations;\r\n*   Les municipalités, territoires non organisés et territoires autochtones;\r\n*   Les régions administratives, communautés métropolitaines, et MRC;\r\n*   La frontière internationale, les frontières interprovinciales ainsi que la frontière Québec–Terre-Neuve-et-Labrador.\r\n\r\nPour la version à l’échelle de 1/100 000, les données sur les découpages compilées initialement à l’échelle de 1/20 000 sont ajustées aux composantes planimétriques correspondantes à l'échelle de 1/100 000.\r\n\r\nUn fichier sur les renvois municipaux est également disponible dans la section données ci-dessous. Il permet d’effectuer le suivi des modifications apportées aux noms des municipalités."
+    "<div style=\"display:flex; border:1px solid #d8d8d8; margin:15px 0; background:#ffffff;\">\r\n  <div style=\"background:#eadb8b; padding:15px; display:flex; align-items:center;\">\r\n    ⚠️\r\n  </div>\r\n  <div style=\"padding:15px;\">\r\n    <strong>Avis d'interruption temporaire à venir</strong><br>\r\n Les ressources associées à ce jeu de données seront indisponibles du 25 novembre à 18 h 30 au 29 novembre. Elles seront de nouveau accessibles à compter du 30 novembre à 8 h 30.\r\n  </div>\r\n</div></tr>\r\n</table>\r\nLes couches de découpages administratifs offertes aux échelles de 1/20 000 et 1/100 000 permettent la localisation des limites pour les composantes suivantes :\r\n\r\n*   Les arrondissements et agglomérations;\r\n*   Les municipalités, territoires non organisés et territoires autochtones;\r\n*   Les régions administratives, communautés métropolitaines, et MRC;\r\n*   La frontière internationale, les frontières interprovinciales ainsi que la frontière Québec–Terre-Neuve-et-Labrador.\r\n\r\nPour la version à l’échelle de 1/100 000, les données sur les découpages compilées initialement à l’échelle de 1/20 000 sont ajustées aux composantes planimétriques correspondantes à l'échelle de 1/100 000.\r\n\r\nUn fichier sur les renvois municipaux est également disponible dans la section données ci-dessous. Il permet d’effectuer le suivi des modifications apportées aux noms des municipalités."
   ],
   "dct_identifier_sm": [
     "https://www.donneesquebec.ca/recherche/fr/dataset/eec20550-7916-4ff9-b9bf-9e07288b4a17"
   ],
   "dct_issued_s": "2018-05-24",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ministère des Ressources naturelles et des Forêts"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/eec20550-7916-4ff9-b9bf-9e07288b4a17\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "Québec, Canada"
@@ -34,7 +37,7 @@
     "Gouvernement et finances"
   ],
   "dct_title_s": "Découpages administratifs",
-  "gbl_mdModified_dt": "2026-09-24T17:47:35Z",
+  "gbl_mdModified_dt": "2026-11-12T19:49:32Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

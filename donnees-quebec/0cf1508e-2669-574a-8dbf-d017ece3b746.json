@@ -1,38 +1,41 @@
 {
   "dcat_keyword_sm": [
+    "Domaine état",
+    "Aire protégée",
+    "Conservation",
+    "Direction inventaires forestiers",
     "HackQC18",
     "DIF",
     "Forêt refuge",
     "HackQC19",
-    "Domaine état",
     "EFE",
     "Forêt rare",
     "Territoire forestier",
     "Subdivisions territoriales forestières",
     "STF",
     "Biodiversité",
-    "Aire protégée",
-    "Conservation",
-    "Forêt ancienne",
-    "Direction inventaires forestiers"
+    "Forêt ancienne"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
     "Secteur des forêts - Direction de la protection des forêts (DPF)."
   ],
   "dct_description_sm": [
-    "Écosystèmes forestiers situés sur le domaine de l'État et présentant un intérêt particulier pour la conservation de la diversité biologique, en raison de leur caractère rare ou ancien, ou parce qu'ils abritent une ou plusieurs espèces végétales menacées ou vulnérables. Leur gestion est sous la responsabilité du ministère des Ressources naturelles et des Forêts (MRNF) et ils peuvent faire l’objet d’un classement en vertu de la Loi sur l'aménagement durable du territoire forestier (LADTF, chapitre A-18.1). Les activités d'aménagement forestier sont interdites sur le territoire d'un écosystème forestier exceptionnel, à moins d’exception.\r\n\r\nPrésentement, il existe 256 EFE classés. \r\nCes données proviennent du système STF du MRNF qui est la __source officielle__ de cette information géographique."
+    "<div style=\"display:flex; border:1px solid #d8d8d8; margin:15px 0; background:#ffffff;\">\n\n        <div style=\"background:#eadb8b; padding:15px; display:flex; align-items:center;\">\n\n        ⚠️\n\n        </div>\n\n        <div style=\"padding:15px;\">\n\n        <strong>Avis d'interruption temporaire à venir</strong><br>\n\n        Les ressources associées à ce jeu de données seront indisponibles du 25 novembre à 18 h 30 au 29 novembre. Elles seront de nouveau accessibles à compter du 30 novembre à 8 h 30.\n\n        </div>\n\n        </div>\nÉcosystèmes forestiers situés sur le domaine de l'État et présentant un intérêt particulier pour la conservation de la diversité biologique, en raison de leur caractère rare ou ancien, ou parce qu'ils abritent une ou plusieurs espèces végétales menacées ou vulnérables. Leur gestion est sous la responsabilité du ministère des Ressources naturelles et des Forêts (MRNF) et ils peuvent faire l’objet d’un classement en vertu de la Loi sur l'aménagement durable du territoire forestier (LADTF, chapitre A-18.1). Les activités d'aménagement forestier sont interdites sur le territoire d'un écosystème forestier exceptionnel, à moins d’exception.\r\n\r\nPrésentement, il existe 256 EFE classés. \r\nCes données proviennent du système STF du MRNF qui est la __source officielle__ de cette information géographique."
   ],
   "dct_identifier_sm": [
     "https://www.donneesquebec.ca/recherche/fr/dataset/576850dd-c72b-4a2a-b01c-28eb2a1f3816"
   ],
   "dct_issued_s": "2018-04-17",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ministère des Ressources naturelles et des Forêts"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/576850dd-c72b-4a2a-b01c-28eb2a1f3816\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "quebec-meridional"
@@ -42,7 +45,7 @@
     "Environnement, ressources naturelles et énergie"
   ],
   "dct_title_s": "Écosystème forestier exceptionnel (EFE)",
-  "gbl_mdModified_dt": "2026-06-12T19:56:56Z",
+  "gbl_mdModified_dt": "2026-11-11T19:54:08Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

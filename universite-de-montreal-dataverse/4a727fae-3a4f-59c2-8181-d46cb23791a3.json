@@ -2,10 +2,10 @@
   "dcat_bbox": "ENVELOPE(-78.86104, -57.72997, 58.79232, 46.36898)",
   "dcat_keyword_sm": [
     "dissolved organic carbon",
-    "boreal rivers",
-    "Gaz carbonique",
     "Cycle du carbone (Biogéochimie)",
     "Gaz à effet de serre",
+    "boreal rivers",
+    "Gaz carbonique",
     "Watershed hydrology",
     "Carbone organique dissous",
     "Carbon cycle (Biogeochemistry)",
@@ -18,8 +18,8 @@
     "Ladeira De Melo, Michaela (Université du Québec à Montréal). ORCID: https://orcid.org/0000-0002-8545-4153"
   ],
   "dct_description_sm": [
-    "This includes biogeochemical data of 23 major rivers draining the northern Québec. Each river has been sampled once in summer 2010, and sampling sites were distributed (whenever possible) along the river channel with one station on an upper reach, one in the middle and another at or close to the river mouth or for some rivers, only in the mouth. For each site, data were recorded on date, geographic location, water physical and chemical conditions, watershed and terrain properties recovered using GIS system (e.g. land use cover, rock type and soil type), gas fluxes measurements for carbon dioxide and methane, and concentrations of several constituents of the total carbon (total, particulate, dissolved, organic and inorganic, isotopic composition), nutrients (total phosphorus and total nitrogen) and suspended particles.",
-    "The file contains the following variables and units of measurement: \nAnnual streamflow from precipitation -evapotranspiration (m3/s),\tMean Slope (degree),\tMean Altitude (m)\tDepth (m),\tWater Temperature (ºC),\tDissolved oxygen - saturation   (%),\tDissolved oxygen (mg/L),\tpH,\tAverage wind speed (m/s), Catchment area (km2),\t Total Aquatic cover (%),\tRiver cover (%), \tVegetation cover (%),\tWetland cover (%),\tBrunisolic (%),\tPodzolic (%),\tOrganic soil (%),\tRegosolic (%),\tIntrusive rocks (%),\tMetamorphic rocks (%),\tVolcanic rocks (%),\tSedimentary rocks (%),\ttotal organic carbon - TOC (mg/L),\tdissolved organic carbon - DOC (mg/L),\ttotal inorganic carbon - TIC (mg/L),\tdissolved inorganic carbon - DIC (mg/L), particulate organic carbon - POC (mg/L), particulate inorganic carbon- PIC (TIC-DIC, mg/L), total phosphorus - TP (ug/L), total nitrogen - TN (mg/L), \tTotal Suspended Particles (mg/L),\tΔ14C-DOC (‰),\tδ13C-DOC (‰),\tpCO2 (ppm),\t pCH4 (ppm),\tCO2 Flux chamber (mgC/m2/d),\tCH4 Flux chamber (mgC/m2/d),\tCO2 TBL (Thin Boundary Layer method) method (mgC/m2/d1),\tCH4 TBL method (mgC/m2/d1)."
+    "The file contains the following variables and units of measurement: \nAnnual streamflow from precipitation -evapotranspiration (m3/s),\tMean Slope (degree),\tMean Altitude (m)\tDepth (m),\tWater Temperature (ºC),\tDissolved oxygen - saturation   (%),\tDissolved oxygen (mg/L),\tpH,\tAverage wind speed (m/s), Catchment area (km2),\t Total Aquatic cover (%),\tRiver cover (%), \tVegetation cover (%),\tWetland cover (%),\tBrunisolic (%),\tPodzolic (%),\tOrganic soil (%),\tRegosolic (%),\tIntrusive rocks (%),\tMetamorphic rocks (%),\tVolcanic rocks (%),\tSedimentary rocks (%),\ttotal organic carbon - TOC (mg/L),\tdissolved organic carbon - DOC (mg/L),\ttotal inorganic carbon - TIC (mg/L),\tdissolved inorganic carbon - DIC (mg/L), particulate organic carbon - POC (mg/L), particulate inorganic carbon- PIC (TIC-DIC, mg/L), total phosphorus - TP (ug/L), total nitrogen - TN (mg/L), \tTotal Suspended Particles (mg/L),\tΔ14C-DOC (‰),\tδ13C-DOC (‰),\tpCO2 (ppm),\t pCH4 (ppm),\tCO2 Flux chamber (mgC/m2/d),\tCH4 Flux chamber (mgC/m2/d),\tCO2 TBL (Thin Boundary Layer method) method (mgC/m2/d1),\tCH4 TBL method (mgC/m2/d1).",
+    "This includes biogeochemical data of 23 major rivers draining the northern Québec. Each river has been sampled once in summer 2010, and sampling sites were distributed (whenever possible) along the river channel with one station on an upper reach, one in the middle and another at or close to the river mouth or for some rivers, only in the mouth. For each site, data were recorded on date, geographic location, water physical and chemical conditions, watershed and terrain properties recovered using GIS system (e.g. land use cover, rock type and soil type), gas fluxes measurements for carbon dioxide and methane, and concentrations of several constituents of the total carbon (total, particulate, dissolved, organic and inorganic, isotopic composition), nutrients (total phosphorus and total nitrogen) and suspended particles."
   ],
   "dct_identifier_sm": [
     "434871_281357_281358",
@@ -29,7 +29,7 @@
   "dct_publisher_sm": [
     "Borealis"
   ],
-  "dct_references_s": "{\"http://schema.org/url\": \"https://borealisdata.ca/api/dataverses/434871_281357_281358/contents\"}",
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP3/4FOMJF\"}",
   "dct_rights_sm": [
     "CC0 1.0"
   ],

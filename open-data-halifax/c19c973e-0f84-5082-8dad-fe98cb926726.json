@@ -1,15 +1,15 @@
 {
   "dcat_bbox": "ENVELOPE(-63.636, -63.508, 44.709, 44.581)",
   "dcat_keyword_sm": [
-    "LiDAR",
-    "DSM",
     "Topology",
-    "Halifax Open Data",
     "Halifax Regional Municipality",
-    "Land",
     "Derived Dataset",
     "Elevation",
-    "Boundaries Topo"
+    "Boundaries Topo",
+    "LiDAR",
+    "DSM",
+    "Halifax Open Data",
+    "Land"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
@@ -28,7 +28,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://data-hrm.hub.arcgis.com/documents/HRM::lidar-dsm-1m-2007\"}",
   "dct_rights_sm": [
-    "<p><a href='https://data-hrm.hub.arcgis.com/pages/open-data-licence' target='_blank' rel='nofollow ugc noopener noreferrer'>Open Data Licence</a><br /></p>"
+    "Open Data Licence"
   ],
   "dct_title_s": "LiDAR DSM 1m 2007",
   "gbl_mdModified_dt": "2025-12-19T17:21:12Z",

@@ -1,28 +1,31 @@
 {
   "dcat_keyword_sm": [
-    "DIF",
     "Imagerie satellitaire",
     "Couvert forestier",
     "Forêt",
-    "Direction inventaires forestiers"
+    "Direction inventaires forestiers",
+    "DIF"
   ],
   "dct_accessRights_s": "Public",
   "dct_creator_sm": [
     "🍃 Secteur des Forêts, Direction des inventaires forestiers."
   ],
   "dct_description_sm": [
-    "<span style=\"border: 2px solid #206b82;\r\n            padding: 2px 8px;\r\n            border-radius: 16px;\r\n            white-space: pre-wrap;\r\n            display: block;\">__Le lien : *Accéder au répertoire de données* est disponible à la section *Fiches descriptives du jeu de données ; Informations complémentaires*__.\r\n</span>\r\n\r\n**Changement du couvert forestier détecté par imagerie satellitaire** est une base de données vectorielle polygonale provinciale produite à partir d’une analyse automatisée de l’imagerie satellitaire Sentinel‑2. Cette analyse vise à détecter les modifications du couvert forestier sur l’ensemble du Québec méridional. \r\n\r\nLa base de données regroupe les perturbations d’origine anthropique ou naturelle, identifiées à partir d’images acquises durant la période estivale et analysées à une résolution de 10 m × 10 m. Elle contient uniquement les perturbations détectables pour lesquelles **aucune information officielle** n’était disponible au moment de l’analyse. Pour déterminer si une perturbation est déjà connue, l’analyse compare les changement détecté aux bases de données officielles suivantes :\r\n\r\n+ Récolte et autres interventions sylvicoles\r\n+ Feux de forêt\r\n+ Épidémie, chablis et verglas\r\n+ Infrastructures en milieu forestier \r\n\r\nLes polygones demeurent dans le produit tant qu’aucune source officielle ne confirme la nature ou l’origine de la perturbation. Dès qu’une information officielle devient disponible, l’élément est retiré de la couche lors de la diffusion suivante du produit. \r\n\r\nL’analyse du changement détecté est effectuée une fois par année, durant les mois d’octobre et de novembre, à partir d’imagerie satellitaire Sentinel-2 captée entre les mois de juin et de septembre."
+    "<div style=\"display:flex; border:1px solid #d8d8d8; margin:15px 0; background:#ffffff;\">\n\n        <div style=\"background:#eadb8b; padding:15px; display:flex; align-items:center;\">\n\n        ⚠️\n\n        </div>\n\n        <div style=\"padding:15px;\">\n\n        <strong>Avis d'interruption temporaire à venir</strong><br>\n\n        Les ressources associées à ce jeu de données seront indisponibles du 25 novembre à 18 h 30 au 29 novembre. Elles seront de nouveau accessibles à compter du 30 novembre à 8 h 30.\n\n        </div>\n\n        </div>\n<span style=\"border: 2px solid #206b82;\r\n            padding: 2px 8px;\r\n            border-radius: 16px;\r\n            white-space: pre-wrap;\r\n            display: block;\">__Le lien : *Accéder au répertoire de données* est disponible à la section *Fiches descriptives du jeu de données ; Informations complémentaires*__.\r\n</span>\r\n\r\n**Changement du couvert forestier détecté par imagerie satellitaire** est une base de données vectorielle polygonale provinciale produite à partir d’une analyse automatisée de l’imagerie satellitaire Sentinel‑2. Cette analyse vise à détecter les modifications du couvert forestier sur l’ensemble du Québec méridional. \r\n\r\nLa base de données regroupe les perturbations d’origine anthropique ou naturelle, identifiées à partir d’images acquises durant la période estivale et analysées à une résolution de 10 m × 10 m. Elle contient uniquement les perturbations détectables pour lesquelles **aucune information officielle** n’était disponible au moment de l’analyse. Pour déterminer si une perturbation est déjà connue, l’analyse compare les changement détecté aux bases de données officielles suivantes :\r\n\r\n+ Récolte et autres interventions sylvicoles\r\n+ Feux de forêt\r\n+ Épidémie, chablis et verglas\r\n+ Infrastructures en milieu forestier \r\n\r\nLes polygones demeurent dans le produit tant qu’aucune source officielle ne confirme la nature ou l’origine de la perturbation. Dès qu’une information officielle devient disponible, l’élément est retiré de la couche lors de la diffusion suivante du produit. \r\n\r\nL’analyse du changement détecté est effectuée une fois par année, durant les mois d’octobre et de novembre, à partir d’imagerie satellitaire Sentinel-2 captée entre les mois de juin et de septembre."
   ],
   "dct_identifier_sm": [
     "https://www.donneesquebec.ca/recherche/fr/dataset/56b92582-1317-4648-ba82-2cd564768998"
   ],
   "dct_issued_s": "2026-03-10",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ministère des Ressources naturelles et des Forêts"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/56b92582-1317-4648-ba82-2cd564768998\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "quebec-meridional"
@@ -31,7 +34,7 @@
     "Environnement, ressources naturelles et énergie"
   ],
   "dct_title_s": "Changement du couvert forestier détecté par imagerie satellitaire",
-  "gbl_mdModified_dt": "2026-06-19T18:49:40Z",
+  "gbl_mdModified_dt": "2026-11-11T19:53:59Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

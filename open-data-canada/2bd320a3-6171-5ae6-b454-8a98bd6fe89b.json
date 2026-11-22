@@ -1,13 +1,13 @@
 {
   "dcat_bbox": "ENVELOPE(-141.001333, -123.846908, 68.938663, 60.000015)",
   "dcat_keyword_sm": [
-    "highways",
     "road network",
     "autoroutes",
     "streets",
     "rues",
-    "street network",
-    "réseau routier"
+    "réseau routier",
+    "highways",
+    "street network"
   ],
   "dct_accessRights_s": "Public",
   "dct_alternative_sm": [
@@ -17,8 +17,8 @@
     "Statistics Canada | Statistique Canada."
   ],
   "dct_description_sm": [
-    "Le Fichier du réseau routier est une représentation numérique du réseau routier du Canada et contient des renseignements comme le nom des rues, le genre des rues, la direction des rues et les tranches d'adresses.",
-    "The Road Network File is a digital representation of Canada's road network, containing information such as street names, types, directions and address ranges."
+    "The Road Network File is a digital representation of Canada's road network, containing information such as street names, types, directions and address ranges.",
+    "Le Fichier du réseau routier est une représentation numérique du réseau routier du Canada et contient des renseignements comme le nom des rues, le genre des rues, la direction des rues et les tranches d'adresses."
   ],
   "dct_identifier_sm": [
     "https://open.canada.ca/data/en/dataset/4e9fba0a-30f5-4dbf-9a54-ced15aaef740"
@@ -29,7 +29,7 @@
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://open.canada.ca/data/en/dataset/4e9fba0a-30f5-4dbf-9a54-ced15aaef740\"}",
   "dct_rights_sm": [
-    "Open Government Licence - Canada\nhttps://open.canada.ca/en/open-government-licence-canada"
+    "Open Government Licence - Canada https://open.canada.ca/en/open-government-licence-canada"
   ],
   "dct_subject_sm": [
     "transport"

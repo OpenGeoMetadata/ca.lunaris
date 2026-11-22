@@ -4,8 +4,8 @@
     "Index",
     "Feuillet",
     "SQRC",
-    "Cartographie",
     "Quadrillage",
+    "Cartographie",
     "DGIG"
   ],
   "dct_accessRights_s": "Public",
@@ -13,18 +13,21 @@
     "Secteur de l'infrastructure foncière et de l'information géospatiale - Direction générale de l’information géospatiale."
   ],
   "dct_description_sm": [
-    "Les index cartographiques sont des grilles qui découpent le territoire en plusieurs feuillets pour l’ensemble du Québec. L'utilisation de ces index permet l’identification d’un numéro de feuillet cartographique pour un territoire bien précis à l’échelle de 1/2 000, de 1/20 000 et de 1/100 000.\r\n\r\nLes index cartographiques sont issus du système québécois de référence cartographique (S.Q.R.C) qui découpe le territoire en unités hiérarchisées et à différentes échelles (1/100 000, 1/20 000, 1/10 000, 1/5 000, 1/2 000 et 1/1 000). Ce système est compatible avec le [**Système national de référence cartographique (S.N.R.C)**](https://ressources-naturelles.canada.ca/sciences-terre/geographie/information-topographique/cartes/9766)."
+    "<div style=\"display:flex; border:1px solid #d8d8d8; margin:15px 0; background:#ffffff;\">\r\n  <div style=\"background:#eadb8b; padding:15px; display:flex; align-items:center;\">\r\n    ⚠️\r\n  </div>\r\n  <div style=\"padding:15px;\">\r\n    <strong>Avis d'interruption temporaire à venir</strong><br>\r\n Les ressources associées à ce jeu de données seront indisponibles du 25 novembre à 18 h 30 au 29 novembre. Elles seront de nouveau accessibles à compter du 30 novembre à 8 h 30.\r\n  </div>\r\n</div></tr>\r\n</table>\r\nLes index cartographiques sont des grilles qui découpent le territoire en plusieurs feuillets pour l’ensemble du Québec. L'utilisation de ces index permet l’identification d’un numéro de feuillet cartographique pour un territoire bien précis à l’échelle de 1/2 000, de 1/20 000 et de 1/100 000.\r\n\r\nLes index cartographiques sont issus du système québécois de référence cartographique (S.Q.R.C) qui découpe le territoire en unités hiérarchisées et à différentes échelles (1/100 000, 1/20 000, 1/10 000, 1/5 000, 1/2 000 et 1/1 000). Ce système est compatible avec le [**Système national de référence cartographique (S.N.R.C)**](https://ressources-naturelles.canada.ca/sciences-terre/geographie/information-topographique/cartes/9766)."
   ],
   "dct_identifier_sm": [
     "https://www.donneesquebec.ca/recherche/fr/dataset/54f08a32-bc7d-45bf-991e-1f1b8ea5ba1f"
   ],
   "dct_issued_s": "2024-03-26",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ministère des Ressources naturelles et des Forêts"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/54f08a32-bc7d-45bf-991e-1f1b8ea5ba1f\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "Québec, Canada"
@@ -33,7 +36,7 @@
     "Environnement, ressources naturelles et énergie"
   ],
   "dct_title_s": "Index cartographiques à l'échelle de 1/2 000, de 1/20 000 et de 1/100 000",
-  "gbl_mdModified_dt": "2026-03-25T18:00:34Z",
+  "gbl_mdModified_dt": "2026-11-12T20:01:56Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"

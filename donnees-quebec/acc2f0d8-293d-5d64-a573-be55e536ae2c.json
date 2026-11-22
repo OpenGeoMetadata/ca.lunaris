@@ -1,21 +1,21 @@
 {
   "dcat_keyword_sm": [
+    "Permis érablière",
+    "Droits consentis terres publiques",
+    "Bail bleuetière",
+    "Aire protégée",
+    "LADTF",
+    "Direction inventaires forestiers",
     "UG",
     "Gestion foret publique",
     "RADF",
     "DIF",
-    "Permis érablière",
-    "Droits consentis terres publiques",
     "Agence",
-    "Bail bleuetière",
     "Territoire public forestier",
     "Subdivisions territoriales forestières",
     "STF",
-    "Aire protégée",
     "Zone de tarification",
     "Parc national",
-    "LADTF",
-    "Direction inventaires forestiers",
     "Limite administrative forestière"
   ],
   "dct_accessRights_s": "Public",
@@ -23,18 +23,21 @@
     "Secteur des forêt - Direction des inventaires forestiers (DIF)."
   ],
   "dct_description_sm": [
-    "Ce produit intègre l'ensemble des délimitations du territoire forestier public : selon la Loi sur l'aménagement durable du territoire forestier (LADTF), le territoire forestier public est constitué par des unités d'aménagement (UA), des forêts de proximité (FP), des territoires forestiers résiduels (TFR), des forêts d'enseignement et de recherche (FER), de la station forestière Duchesnay, des forêts d'expérimentations (FE), des écosystèmes forestiers exceptionnels (EFE), des refuges biologiques. Selon le type de territoire, des droits peuvent être consentis avec des conditions particulières et/ou être exclus de toutes activités d’aménagement forestier. La cartographie de ces territoires forestiers publics est nécessaire pour plusieurs mandats du MRNF dont la détermination de la possibilité forestière, l'attribution de volume de bois et finalement la planification et les suivis des travaux d'aménagement forestier.\r\n\r\nEn complément à ces territoires et droits consentis, on trouve des limites administratives forestières qui sont en vigueur au MRNF, telles que les agences de mise en valeur des forêts privées, les zones de tarification, les unités de gestion (UG), les territoires d'analyse du Forestier en chef (FEC), etc.\r\n\r\nCe produit est maintenu dans le système STF du MRNF et plusieurs entités officielles du ministère prennent leur origine dans celui-ci. Pour plus de renseignements sur les façons de faire, veuillez consulter le lexique accompagnant les jeux de données."
+    "<div style=\"display:flex; border:1px solid #d8d8d8; margin:15px 0; background:#ffffff;\">\n\n        <div style=\"background:#eadb8b; padding:15px; display:flex; align-items:center;\">\n\n        ⚠️\n\n        </div>\n\n        <div style=\"padding:15px;\">\n\n        <strong>Avis d'interruption temporaire à venir</strong><br>\n\n        Les ressources associées à ce jeu de données seront indisponibles du 25 novembre à 18 h 30 au 29 novembre. Elles seront de nouveau accessibles à compter du 30 novembre à 8 h 30.\n\n        </div>\n\n        </div>\nCe produit intègre l'ensemble des délimitations du territoire forestier public : selon la Loi sur l'aménagement durable du territoire forestier (LADTF), le territoire forestier public est constitué par des unités d'aménagement (UA), des forêts de proximité (FP), des territoires forestiers résiduels (TFR), des forêts d'enseignement et de recherche (FER), de la station forestière Duchesnay, des forêts d'expérimentations (FE), des écosystèmes forestiers exceptionnels (EFE), des refuges biologiques. Selon le type de territoire, des droits peuvent être consentis avec des conditions particulières et/ou être exclus de toutes activités d’aménagement forestier. La cartographie de ces territoires forestiers publics est nécessaire pour plusieurs mandats du MRNF dont la détermination de la possibilité forestière, l'attribution de volume de bois et finalement la planification et les suivis des travaux d'aménagement forestier.\r\n\r\nEn complément à ces territoires et droits consentis, on trouve des limites administratives forestières qui sont en vigueur au MRNF, telles que les agences de mise en valeur des forêts privées, les zones de tarification, les unités de gestion (UG), les territoires d'analyse du Forestier en chef (FEC), etc.\r\n\r\nCe produit est maintenu dans le système STF du MRNF et plusieurs entités officielles du ministère prennent leur origine dans celui-ci. Pour plus de renseignements sur les façons de faire, veuillez consulter le lexique accompagnant les jeux de données."
   ],
   "dct_identifier_sm": [
     "https://www.donneesquebec.ca/recherche/fr/dataset/b8236797-ec88-4cb7-ae81-d4b829ddf98d"
   ],
   "dct_issued_s": "2018-04-20",
+  "dct_language_sm": [
+    "fre"
+  ],
   "dct_publisher_sm": [
     "Ministère des Ressources naturelles et des Forêts"
   ],
   "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/b8236797-ec88-4cb7-ae81-d4b829ddf98d\"}",
   "dct_rights_sm": [
-    "Attribution (CC-BY 4.0)\nhttps://www.donneesquebec.ca/licence/#cc-by"
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
   ],
   "dct_spatial_sm": [
     "Québec, Canada"
@@ -45,7 +48,7 @@
     "Environnement, ressources naturelles et énergie"
   ],
   "dct_title_s": "Subdivisions territoriales forestières (STF)",
-  "gbl_mdModified_dt": "2026-06-12T19:52:48Z",
+  "gbl_mdModified_dt": "2026-11-11T19:53:23Z",
   "gbl_mdVersion_s": "Aardvark",
   "gbl_resourceClass_sm": [
     "Datasets"
