@@ -1,0 +1,44 @@
+{
+  "dcat_bbox": "ENVELOPE(-125.63, -125.06, 50.2, 49.82)",
+  "dcat_keyword_sm": [
+    "Citizen Science, iNaturalist, GIS Visualization, Land Parcel, Biodiversity  Conservation, Land Management"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Zhang, Zechen (University of British Columbia)."
+  ],
+  "dct_description_sm": [
+    "In the face of rapidly declining biodiversity and the increasing fragmentation of habitats, \nidentifying and prioritizing conservation areas have become crucial challenges for environmental \nsustainability. This study seeks to address these challenges by leveraging the power of citizen \nscience data from iNaturalist and integrating it with GIS technology to assess conservation \npriorities in Campbell River, British Columbia. By integrating species occurrence data, \nconservation status, and cultural value, we have used GIS tools to assess conservation priority \nland parcels visually. Species occurrence data from iNaturalist Meticulous collection and \nvalidation of data emphasizes research-grade observations to reduce identification errors and \nensure reliability. We integrated species conservation status from CDC-iMap and cultural value \nfrom IMPRESS and applied a tiered scoring system to quantify Species Importance Scores (IV). \nThrough GIS analysis, the spatial visualization of species distribution can be realized and the \ncorresponding land parcel Importance Score (LPIS) calculation can be obtained by summing up \neach land parcel based on IV. The results demonstrate significant differences in species importance \nacross land cover types, identify several higher-value conservation land parcels in the Campbell \nRiver region, and highlight key conservation values that emphasize certain types of land cover \nhabitat. The results showed that the riparian area along the Elk Falls Provincial Park and nearby \nurban and coastal areas of Campbell River tend to contain the highest conservation value. We also \ndiscussed potential limitations, mainly caused by the species occurrence data selectivity bias, and \nspecies identification accuracy. This approach would guide species and biodiversity conservation \nand land management planning in the Campbell River region."
+  ],
+  "dct_identifier_sm": [
+    "720041_1226260_73894_115983",
+    "https://doi.org/10.5683/SP3/UTZMMC"
+  ],
+  "dct_issued_s": "2024-04-17",
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP3/UTZMMC\"}",
+  "dct_rights_sm": [
+    "CC-BY 4.0"
+  ],
+  "dct_spatial_sm": [
+    "Campbell River, British Columbia, Canada"
+  ],
+  "dct_subject_sm": [
+    "Other",
+    "Earth and Environmental Sciences"
+  ],
+  "dct_title_s": "Mapping Species at Risk and of Cultural Value in Campbell River Regional District, British Columbia",
+  "gbl_mdModified_dt": "2024-04-17T16:29:15Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "3a0a3e58-e821-5e57-84c6-48d1966e14d2",
+  "locn_geometry": "ENVELOPE(-125.63, -125.06, 50.2, 49.82)",
+  "pcdm_memberOf_sm": [
+    "UBC Research Data Collection // UBC Faculty of Forestry // Master of Geomatics for Environmental Management"
+  ],
+  "schema_provider_s": "UBC Dataverse"
+}

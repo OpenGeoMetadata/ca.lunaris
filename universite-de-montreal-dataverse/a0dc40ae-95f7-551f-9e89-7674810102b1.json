@@ -1,0 +1,66 @@
+{
+  "dcat_bbox": "ENVELOPE(63.2, 76.2, 59.1, 48.9)",
+  "dcat_keyword_sm": [
+    "Protein content",
+    "biodegradation",
+    "Teneur en protéines",
+    "Dissolved organic carbon",
+    "Photodegradation",
+    "Humic substances",
+    "Forêts boréales",
+    "Acides humiques",
+    "Bassins hydrographiques",
+    "Photodégradation",
+    "Photochemical reactions",
+    "Réactivité (Chimie)",
+    "Watersheds",
+    "Biodégradation",
+    "Water--Organic compound content",
+    "Reactivity",
+    "Carbone organique dissous",
+    "Boreal forests"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Simonet, Adrien (Université de Montréal). ORCID: https://orcid.org/0009-0007-2739-060X",
+    "Lapierre, Jean-François (Université de Montréal, Groupe de recherche interuniversitaire en limnologie). ORCID: https://orcid.org/0000-0001-5862-7955",
+    "Guillemette, François (Université du Québec à Trois-Rivières). ORCID: https://orcid.org/0000-0003-2333-8410"
+  ],
+  "dct_description_sm": [
+    "The dataset has been divided into two sheets.\nThe first sheet contains DOC and PARAFAC components losses after respectively, photo- and biodegradation experiments, expressed both as absolute concentration (DOC in mg/L and C1 to C4 in RU) and as relative (%).\nWe also provided DOC concentrations (mg/L) and when available d-excess values (‰) of the initial samples with specification of region, typology (aquatic or terrestrial) and compartment (Upland, Riparian, Stream, Lake). \nThe second sheet contains DOC losses (mg/L) and PARAFAC components losses in absolute concentration (C1 to C4 in RU) and in proportion from riparian to stream compartments for each catchment.\nAll variables were described in their respective metadata sheet, also provided in the same file.",
+    "[English] This dataset contains: \n1) Losses of dissolved organic carbon (DOC) concentrations and dissolved organic matter (DOM), PARAFAC-derived, after photo- and biodegradation under laboratory conditions from terrestrial soil water (upland, riparian) and aquatic (stream, lake) compartments.\n2) Field losses of DOC concentrations and DOM from riparian to stream compartments.\nData come from 26 headwater catchments in four regions spanning the boreal and boreal-arctic transition of Quebec, Canada (48.9-59.1°N; 63.2-76.2°W). Sampling campaigns took place between July and August around La Romaine River (2021), Eastamain River (2022), Peribonka River (2023) and George River (2024). Additionally, only for Peribonka River and George River region, d-excess data were presented.\nInitial DOC and DOM data, along with associated geographic and climatic variables, are available in the Borealis repository: https://doi.org/10.5683/SP3/QBTQ4M.\n\n\n[Français] Cet ensemble de données comprend :\n1) Les pertes de carbone organique dissous (COD) et de composition de la matière organique dissoute (MOD), dérivée de l’analyse PARAFAC, après expérimentation de photo- et biodégradation en condition de laboratoire pour les eaux des sols (zones d’altitude amont, zones riveraines) et des milieux aquatiques (cours d’eau, lacs).\n2) Les pertes de COD et MOD au passage depuis la zone riparienne vers le cours d’eau adjacent. \nLes données proviennent de 26 bassins versants de tête répartis dans quatre régions couvrant la zone boréale et la transition boréale-arctique du Québec, au Canada (48,9-59,1°N; 63,2-76,2°O). Les campagnes d’échantillonnage ont eu lieu entre juillet et août aux abords des rivières La Romaine (2021), Eastmain (2022), Peribonka (2023) et George (2024). Également, les données relatives à l'excès de deutérium sont présentées pour les régions de Peribonka River et George River.\nLes données initiales relatives au DOC et au DOM, ainsi que les variables géographiques et climatiques sont disponibles dans le référentiel Borealis : https://doi.org/10.5683/SP3/QBTQ4M."
+  ],
+  "dct_identifier_sm": [
+    "1280984_281357_281358",
+    "https://doi.org/10.5683/SP4/IN0XOL"
+  ],
+  "dct_issued_s": "2026-11-19",
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP4/IN0XOL\"}",
+  "dct_rights_sm": [
+    "CC0 1.0"
+  ],
+  "dct_spatial_sm": [
+    "Québec, Canada"
+  ],
+  "dct_subject_sm": [
+    "Earth and Environmental Sciences"
+  ],
+  "dct_title_s": "Data on dissolved organic matter reactivity and losses along the land–water continuum in boreal and subarctic Quebec [Québec, Canada, 2021-2024]",
+  "gbl_mdModified_dt": "2026-11-19T17:21:09Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "a0dc40ae-95f7-551f-9e89-7674810102b1",
+  "locn_geometry": "ENVELOPE(63.2, 76.2, 59.1, 48.9)",
+  "pcdm_memberOf_sm": [
+    "Jean-Francois Lapierre – Dataverse // GRIL (Groupe de recherche interuniversitaire en limnologie)"
+  ],
+  "schema_provider_s": "Université de Montréal Dataverse"
+}

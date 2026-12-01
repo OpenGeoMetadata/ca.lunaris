@@ -1,0 +1,36 @@
+{
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Arias-Patino, Miguel (University of Northern British Columbia). ORCID: https://orcid.org/0009-0000-3084-0068"
+  ],
+  "dct_description_sm": [
+    "The following pressure layers have been rescaled by a factor of 10,000 for storage efficiency: Dams & Reservoirs, Pipelines, Railways, Recreation, Roads, Seismic Lines, Transmission Lines, and Waterways. To return these to their original 1–10 scale with 3-decimal precision, please divide raster values into 10000",
+    "The Human Disturbance Index (HDI) is a cumulative spatial map that integrates comprehensive, high resolution data to represent human pressures across British Columbia. It includes 16 components: 1) Urban Areas, 2) Buildings, 3) Population Density, 4) Roads, 5) Railways, 6) Navigable Waterways, 7) Transmission Lines, 8) Seismic Lines, 9) Pipelines, 10) Mining, 11) Dams and Reservoirs, 12) Oil and Gas Infrastructure, 13) Agriculture, 14) Pastures, 15) Forest Harvesting, and 16) Recreation Features. These layers were compiled from multiple sources, including provincial and federal agencies and open data platforms.\nWe processed each of the 16 pressure layers at a 30 m resolution following established methodologies. Each feature was assigned an intensity score from 0 (no pressure) to 10 (highest pressure), based on expert knowledge and previously published cumulative pressure maps. The scores were then combined using an additive function to generate the final HDI layer."
+  ],
+  "dct_identifier_sm": [
+    "1164485",
+    "https://doi.org/10.5683/SP3/APQZ3V"
+  ],
+  "dct_issued_s": "2026-11-09",
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP3/APQZ3V\"}",
+  "dct_rights_sm": [
+    "CC0 1.0"
+  ],
+  "dct_spatial_sm": [
+    "British Columbia, Canada"
+  ],
+  "dct_subject_sm": [
+    "Earth and Environmental Sciences"
+  ],
+  "dct_title_s": "Human Disturbance Index, British Columbia, Canada",
+  "gbl_mdModified_dt": "2026-11-09T22:39:02Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "33fd7929-0536-5513-b57a-9cdda72f38b9",
+  "schema_provider_s": "University of Northern British Columbia Dataverse"
+}

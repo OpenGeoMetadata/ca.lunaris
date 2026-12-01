@@ -1,0 +1,52 @@
+{
+  "dcat_keyword_sm": [
+    "Cancer Prognosis",
+    "2007-2016",
+    "Survival Path",
+    "treatment planning",
+    "Hepatocellular carcinoma",
+    "time-series data"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Lujun, Shen (Third Affiliated Hospital of Sun Yat-sen University).",
+    "Qi, Zeng (Third Affiliated Hospital of Sun Yat-sen University).",
+    "Pi, Guo (Second Affiliated Hospital of Shantou University Medical College).",
+    "Jingjun, Huang (Second Affiliated Hospital of Guangzhou Medical University).",
+    "Chaofeng, Li (State Key Laboratory of Oncology in South China, Collaborative Innovation Center for Cancer Medicine, Guangzhou, China).",
+    "Tao, Pan.",
+    "Boyang, Chang (Third Affiliated Hospital of Sun Yat-sen University).",
+    "Nan, Wu (China Three Gorges University, Wuhan University, Memorial University of Newfoundland).",
+    "Lewei, Yang (Third Affiliated Hospital of Sun Yat-sen University).",
+    "Qifeng, Chen (Third Affiliated Hospital of Sun Yat-sen University).",
+    "Tao, Huang (James Cook University, Sun Yat-sen University Cancer Center).",
+    "Wang, Li (Third Affiliated Hospital of Sun Yat-sen University, University of Windsor).",
+    "Peihong, Wu (Third Affiliated Hospital of Sun Yat-sen University)."
+  ],
+  "dct_description_sm": [
+    "Patients with hepatocellular carcinoma (HCC) always require routine surveillance and repeated treatment, which leads to accumulation of huge amount of clinical data. A predictive model utilizes the time-series data to facilitate dynamic prognosis prediction and treatment planning is warranted. Here we introduced an analytical approach, which converts the time-series data into a cascading survival map, in which each survival path bifurcates at fixed time interval depending on selected prognostic features by the Cox-based feature selection. We apply this approach in an intermediate-scale database of patients with BCLC stage B HCC and get a survival map consisting of 13 different survival paths, which is demonstrated to have superior or equal value than conventional staging systems in dynamic prognosis prediction from 3 to 12 months after initial diagnosis in derivation, internal testing, and multicentric testing cohorts. This methodology/model could facilitate dynamic prognosis prediction and treatment planning for patients with HCC in the future."
+  ],
+  "dct_identifier_sm": [
+    "doi:10.5061/dryad.pd44k8r",
+    "https://doi.org/10.5061/dryad.pd44k8r"
+  ],
+  "dct_issued_s": "2019-05-08",
+  "dct_license_sm": [
+    "https://spdx.org/licenses/CC0-1.0.html"
+  ],
+  "dct_publisher_sm": [
+    "Dryad"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5061/dryad.pd44k8r\"}",
+  "dct_spatial_sm": [
+    "Southern China"
+  ],
+  "dct_title_s": "Data from: Dynamically prognosticating patients with hepatocellular carcinoma through survival paths mapping based on time-series data",
+  "gbl_mdModified_dt": "2020-06-24T00:00:00Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "df6527a9-5694-588e-8400-e155728c0bb8",
+  "schema_provider_s": "Dryad"
+}

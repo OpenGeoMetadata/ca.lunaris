@@ -1,0 +1,56 @@
+{
+  "dcat_bbox": "ENVELOPE(-79.505, -57.1525, 62.4179, 44.9921)",
+  "dcat_keyword_sm": [
+    "Transport",
+    "Circulation",
+    "DJME",
+    "DJMA",
+    "Débit journalier moyen estival",
+    "Camion",
+    "Débit moyen hivernal",
+    "Débit journalier moyen annuel",
+    "Information gouvernementale",
+    "Débit",
+    "Transports Québec",
+    "Infrastructure",
+    "Comptage",
+    "Traffic",
+    "MTMD",
+    "Véhicule lourd",
+    "DJMH",
+    "MTQ"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Ministère des Transports et de la Mobilité durable."
+  ],
+  "dct_description_sm": [
+    "Linear network representing the estimated traffic flows for roads and highways managed by the Ministry of Transport and Sustainable Mobility (MTMD). These flows are obtained using a statistical estimation method applied to data from more than 4,500 collection sites spread over the main roads of Quebec. \n\nIt includes DJMA (annual average daily flow), DJME (summer average daily flow), DJME (summer average daily flow (June, July, August, September) and DJMH (average daily winter flow (December, January, February, March) as well as other traffic data. It is important to note that these values are calculated for total traffic directions.\n\nInteractive map: \n\nSome files are accessible by querying an à la carte traffic section with a click (the file links are displayed in the descriptive table that is displayed upon click):\n\n• Historical aggregate data (PDF)\n\n• Annual reports for permanent sites (PDF and Excel)\n\n• Hourly data (hourly average per weekday per month) (Excel)\n\n**This third party metadata element was translated using an automated translation tool (Amazon Translate).**",
+    "Réseau linéaire représentant les débits de circulations estimés pour les routes et autoroutes dont la gestion incombe au ministère des Transports et de la Mobilité durable (MTMD). Ces débits sont obtenus selon une méthode statistique d’estimation appliquée sur des données provenant de plus de 4500 sites de collecte répartis sur les principales routes du Québec. \n\nOn y retrouve les DJMA (débit journalier moyen annuel), DJME (débit journalier moyen estival (juin, juillet, août, septembre) et DJMH (débit journalier moyen hivernal (décembre, janvier, février, mars) ainsi que d'autres données de trafic. Il est important de noter que ces valeurs sont calculées pour le total des directions de circulation.\n\nCarte interactive : \n\nCertains fichiers sont accessibles en interrogeant une section de trafic à la carte par un clic (les liens des fichiers s’affichent dans le tableau descriptif qui se déploie au clic) :\n\n•\tDonnées agrégées historique (PDF)\n\n•\tRapports annuels pour les sites permanents (PDF et Excel)\n\n•\tDonnées horaires (moyenne horaire par jour de semaine par mois) (Excel)"
+  ],
+  "dct_identifier_sm": [
+    "https://open.canada.ca/data/en/dataset/c77c495a-2a4c-447e-9184-25722289007f"
+  ],
+  "dct_issued_s": "2017-01-31",
+  "dct_publisher_sm": [
+    "Government and Municipalities of Québec | Gouvernement et municipalités du Québec"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://open.canada.ca/data/en/dataset/c77c495a-2a4c-447e-9184-25722289007f\"}",
+  "dct_rights_sm": [
+    "Creative Commons 4.0 Attribution (CC-BY) licence – Quebec https://www.donneesquebec.ca/fr/licence/"
+  ],
+  "dct_subject_sm": [
+    "form_descriptors",
+    "nature_and_environment",
+    "science_and_technology"
+  ],
+  "dct_title_s": "Débit de circulation",
+  "gbl_mdModified_dt": "2026-11-25T19:03:49Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "7c67df0e-d85f-535a-a64d-6e0d7a0c23b1",
+  "locn_geometry": "ENVELOPE(-79.505, -57.1525, 62.4179, 44.9921)",
+  "schema_provider_s": "Open Data Canada"
+}

@@ -1,0 +1,44 @@
+{
+  "dcat_bbox": "ENVELOPE(-143.0, -52.0, 84.0, 41.0)",
+  "dcat_keyword_sm": [
+    "Geographic data",
+    "Données géographiques",
+    "Boundaries",
+    "Limites",
+    "Frontière"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_alternative_sm": [
+    "Recensement de 2026 - Fichiers des limites"
+  ],
+  "dct_creator_sm": [
+    "Statistics Canada | Statistique Canada."
+  ],
+  "dct_description_sm": [
+    "The 2026 Census Boundary Files depict the boundaries of all geographic areas established for the purpose of disseminating census data.\n\nThey contain information such as unique identifier (UID), name and type where applicable, as well as land area and province or territory unique identifier (PRUID). Each boundary file can be linked to all higher-level geographic areas using its Dissemination Geography Unique Identifier (DGUID) and the 2026 Dissemination Geographies Relationship File. \n\nDigital and cartographic (detailed and generalized) boundary files are available for downloading or viewing in Lambert conformal conic projection (North American Datum of 1983 [NAD83]).\n\nThe purpose of the 2026 Census Boundary Files is to provide a framework for mapping and spatial analysis, and to support Geographic Information System (GIS) applications used for land use and demographic studies, or social, economic and market research. DGUIDs permit linkage of statistical data to geographic areas depicted in the boundary files. Boundary files can also be used to create new geographic areas by aggregating existing geographic areas. \n\nThe boundary files are positionally consistent with the 2026 Road Network File, which provides additional geographic context for mapping applications. \n\nEach boundary file contains the UID, DGUID, name and type where applicable, and land area of the geographic level the file represents. It also contains the PRUID. Boundary files are available for each of the following geographic areas:\n\n•\tProvince and territory (PR)\n\n•\tCensus division (CD)\n\n•\tFederal electoral district (2023 Representation Order) (FED)\n\n•\tCensus subdivision (CSD)\n\n•\tEconomic region (ER)\n\n•\tCensus agricultural region (CAR)\n\n•\tCensus consolidated subdivision (CCS)\n\n•\tDissemination area (DA)\n\n•\tDissemination block (DB)\n\n•\tAggregate dissemination area (ADA)",
+    "Les Fichiers des limites du Recensement de 2026 illustrent les limites des régions géographiques établies aux fins de la diffusion des données du recensement.\n\nIls contiennent des renseignements tels que l'identificateur unique (IDU), le nom et le genre le cas échéant, ainsi que la superficie et l'identificateur unique de la province ou du territoire (PRIDU). Chaque fichier des limites peut être relié à toutes les régions géographiques de niveau supérieur à l'aide de son Identificateur unique des géographies de diffusion(IDUGD) et du Fichier de relations des géographies de diffusion 2026.\n\nLes fichiers numériques des limites et les fichiers des limites cartographiques (détaillées et généralisées)sont disponibles pour télécharchement ou visionement  en projection conique conforme de Lambert (Système géodésique nord-américain de 1983 [NAD83]).\n\nL’objectif des Fichiers des limites du Recensement de 2026 est d’offrir un cadre servant à la cartographie et à l’analyse spatiale, et d'appuyer les applications de Système d'information géographique (SIG) utilisées pour effectuer des études de l'utilisation du sol, des études démographiques, des recherches sociales et économiques ou encore des études de marché. Les IDUGD établissent un lien entre les données statistiques et les régions géographiques illustrées dans les fichiers des limites. Les fichiers des limites permettent également de créer de nouvelles régions géographiques en regroupant des régions géographiques existantes. \n\nSur le plan de la précision de la localisation, les fichiers des limites sont compatibles avec le Fichier du réseau routier 2026, lequel peut offrir des renseignements géographiques supplémentaires pour les applications de cartographie.\n\nChaque fichier des limites comprend l'IDU, l’IDUGD, le nom et le genre le cas échéant, ainsi que la superficie du niveau géographique que le fichier représente. Il contient aussi le PRIDU. Ils sont disponibles pour les régions géographiques suivantes:\n\n•\tProvince et territoire (PR)\n\n•\tDivision de recensement (DR)\n\n•\tCirconscription électorale fédérale (décret de représentation de 2023) (CEF)\n\n•\tSubdivision de recensement (SDR)\n\n•\tRégion économique (RE)\n\n•\tRégion agricole de recensement (RAR)\n\n•\tSubdivision de recensement unifiée (SRU)\n\n•\tAire de diffusion (AD)\n\n•\tIlot de diffusion (ID)\n\n•\tAire de diffusion agrégée (ADA)"
+  ],
+  "dct_identifier_sm": [
+    "https://open.canada.ca/data/en/dataset/edf21f3a-33c2-4602-9694-d6e1361692a9"
+  ],
+  "dct_issued_s": "2026-11-01",
+  "dct_publisher_sm": [
+    "Statistics Canada | Statistique Canada"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://open.canada.ca/data/en/dataset/edf21f3a-33c2-4602-9694-d6e1361692a9\"}",
+  "dct_rights_sm": [
+    "Open Government Licence - Canada https://open.canada.ca/en/open-government-licence-canada"
+  ],
+  "dct_subject_sm": [
+    "government_and_politics"
+  ],
+  "dct_title_s": "2026 Census - Boundary files",
+  "gbl_mdModified_dt": "2026-11-18T21:00:59Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "88622226-bf5b-59fc-b6d3-e92ac47c3ff1",
+  "locn_geometry": "ENVELOPE(-143.0, -52.0, 84.0, 41.0)",
+  "schema_provider_s": "Open Data Canada"
+}

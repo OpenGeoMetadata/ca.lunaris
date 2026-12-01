@@ -1,0 +1,50 @@
+{
+  "dcat_bbox": "ENVELOPE(-20.22901000011373, -20.22900000011373, 74.24499999889056, 74.24498999889056)",
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Rysgaard, Søren (Arctic Research Centre, Aarhus University, Aarhus University). ORCID: https://orcid.org/0000-0003-1726-2958",
+    "Boone, Wieter (Flanders Marine Institute).",
+    "Kirillov, Sergey A (Centre for Earth Observation Science, University of Manitoba, Winnipeg, Manitoba, Canada).",
+    "Dmitrenko, Igor (Centre for Earth Observation Science, University of Manitoba, Winnipeg, Manitoba, Canada). ORCID: https://orcid.org/0000-0001-8388-7839"
+  ],
+  "dct_description_sm": [
+    "Time series of currents were obtained in the period May- June 2014 by use of an ice-tethered mooring in Young Sound, Greenland. At YS06 (74.245o N, 20.229o W) the mooring consisted of a 600 kHz downward-looking Nortek Aquadopp ADCP. Velocities were corrected for magnetic deviation (18.5o). The water column sampling spanned between 1.5 and 30 m depth every 30 min. The ADCP was set to sample 80 bins (bin size of 0.5 m) and each bin consisted of a 1 min ensamble average of 60 pings. The first and last bins were centred at 1m and 41 m depth. Only bins between 2.5 and 30 m were adequately measured. For further details see Boone et al., 2017 (Circulation and fjord-shelf exchange during the ice-covered period in Young Sound-Tyrolerfjord, Northwest Greenland (74o N). Estuar. Coast. Shelf Sci., 15, 194-205. https://doi.org/10.1016/j.ecss.2017.06.021).",
+    "We gratefully acknowledge the contributions of the Canada Excellence Research Chair (CERC) and Canada Research Chair (CRC) programs. Support was also provided by the Natural Sciences and Engineering Research (NSERC) Council, the Canada Foundation for Innovation and the Aage V Jensen Foundations. This work is a contribution to the Arctic Science Partnership (ASP) asp-net.org."
+  ],
+  "dct_identifier_sm": [
+    "10.1594/pangaea.964808",
+    "https://doi.org/10.1594/pangaea.964808"
+  ],
+  "dct_issued_s": "2024-11-28",
+  "dct_publisher_sm": [
+    "PANGAEA"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.1594/pangaea.964808\"}",
+  "dct_spatial_sm": [
+    "Young Sound, Greenland"
+  ],
+  "dct_subject_sm": [
+    "Young Sound-Greenland",
+    "Current velocity, north-south",
+    "Nortek Acoustic Wave and Current Profiler (AWAC)",
+    "ice-covered conditions",
+    "Pressure, water",
+    "Hydrographic time series",
+    "DATE/TIME",
+    "Acoustic Doppler Current Profiling (ADCP), Nortek Aquadopp 600 khz",
+    "Current velocity, east-west",
+    "DEPTH, water",
+    "LATITUDE",
+    "LONGITUDE",
+    "Event label"
+  ],
+  "dct_title_s": "Mooring-based (YS06) data collected in the period May-June 2014 in Young Sound, Greenland",
+  "gbl_mdModified_dt": "2024-11-28T00:00:00Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "6cae0004-f491-532d-9de4-cc3394b4208a",
+  "locn_geometry": "ENVELOPE(-20.22901000011373, -20.22900000011373, 74.24499999889056, 74.24498999889056)",
+  "schema_provider_s": "PANGAEA"
+}

@@ -1,0 +1,47 @@
+{
+  "dcat_keyword_sm": [
+    "Infrasctructure",
+    "Aqueduc",
+    "Voirie",
+    "SE",
+    "Conduite",
+    "Actif",
+    "Égout",
+    "Eau"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Service de l'eau."
+  ],
+  "dct_description_sm": [
+    "Cet ensemble de données représente les interventions déterminées par le Plan d'intervention de la Ville de Montréal pour la période 2016-2021. Cette planification inclut aussi bien le déficit d’infrastructures que les besoins de maintien durant la période visée.  Le Plan d'intervention résulte d’une analyse macroscopique des données physiques et des données d’état. \r\nPar ailleurs, la capacité de réalisation de la Ville et de ses arrondissements n’est pas illimitée, elle est souvent déterminée par une combinaison de facteurs, dont la disponibilité des budgets, les besoins de coordination, la capacité de planification de même que la capacité du marché à réaliser ces travaux. Il faut également considérer les répercussions sociales économiques des travaux d’infrastructure. Ce sont autant de facteurs qui peuvent justifier le report de plusieurs interventions à des années ultérieures.\r\n\r\nLes données sont disponibles dans les documents suivants :\r\n\r\n- Le tableau de synthèse présente les classes d’interventions intégrées de A, B, C ou D pour les tronçons unifiés. Pour chaque tronçon, une recommandation sur les travaux est indiquée si nécessaire. Ces tableaux aident les gestionnaires à identifier les segments et les tronçons prioritaires.   Si les dates de travaux des actifs dans un même tronçon de rue sont différentes, le tronçon est répété autant de fois que de dates différentes pour le tronçon.                                          \r\n- Le fichier numérique présente les résultats du Plan d’intervention par tronçon unifié. Cette unité est l’élément géométrique linéaire qui supporte les données de gestion de l’ensemble des segments d’infrastructures du plan d’intervention. Le découpage du tronçon unifié se fait habituellement aux intersections de chaussée et aux limites de servitude.  Si les dates de travaux des actifs dans un même tronçon de rue sont différentes, le tronçon est répété autant de fois que de dates différentes pour le tronçon.\r\n- La carte des interventions intégrées présente les opportunités de coordination des interventions entre les trois réseaux d'eau potable, d'égouts et de voirie. \r\n\r\nPour plus d'informations sur la gestion de l'eau de Montréal, consultez [le site web de la Ville de Montréal](https://montreal.ca/unites/service-de-leau).\r\n\r\nLes résultats 2023-2027 sont disponibles sur la page [Résultats du Plan d'intervention des actifs des réseaux d'eau potable, d'égouts et de voirie (2023-2027)](https://donnees.montreal.ca/dataset/resultats-plan-intervention-actifs-eau-voirie-2023)."
+  ],
+  "dct_identifier_sm": [
+    "https://www.donneesquebec.ca/recherche/fr/dataset/0d5fab8e-f673-48fd-96dd-745f50ca1ec0"
+  ],
+  "dct_issued_s": "2018-02-14",
+  "dct_language_sm": [
+    "fre"
+  ],
+  "dct_publisher_sm": [
+    "Ville de Montréal"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/0d5fab8e-f673-48fd-96dd-745f50ca1ec0\"}",
+  "dct_rights_sm": [
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
+  ],
+  "dct_spatial_sm": [
+    "Montréal, Québec, Canada"
+  ],
+  "dct_subject_sm": [
+    "Infrastructures"
+  ],
+  "dct_title_s": "Résultats du Plan d'intervention des actifs des réseaux d'eau potable, d'égouts et de voirie (2016-2021) (archives)",
+  "gbl_mdModified_dt": "2025-02-26T21:40:59Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "9c5f1f84-84c0-51fa-af30-870b68fa48ed",
+  "schema_provider_s": "Données Québec"
+}

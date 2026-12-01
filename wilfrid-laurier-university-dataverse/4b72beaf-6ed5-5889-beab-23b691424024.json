@@ -1,0 +1,45 @@
+{
+  "dcat_bbox": "ENVELOPE(-122.792496, -114.405593, 65.509961, 62.560487)",
+  "dcat_keyword_sm": [
+    "Snow depth, Lake snow, Lakes, Ground Penetrating Radar, Remotely Piloted Aircraft Systems"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Pouw, Alicia F. (Wilfrid Laurier University). ORCID: https://orcid.org/0000-0002-9777-0305",
+    "MacLean, Alex (Wilfrid Laurier University).",
+    "Kheyrollah Pour, Homa (Wilfrid Laurier University, Remote Sensing of Environmental Change (ReSEC) Research Group, Department of Geography and Environmental Studies, Wilfrid Laurier University, Waterloo, ON). ORCID: https://orcid.org/0000-0002-2631-0416"
+  ],
+  "dct_description_sm": [
+    "This dataset contains snow depth data for Great Bear Lake (GBL) and Landing Lake (LL), Northwest Territories. Data was collected on March 27th 2022 for LL and April 6th 2022 for GBL. The data is in .CSV file format for each lake. Data includes snow depths derived from a multi-sensor approach that utilized Ground Penetrating Radar (GPR) and Remotely Piloted Aircraft Systems (RPAS) and is on a 1m by 1m grid.<p><p>\n\nThe RPAS imagery was used to perform structure-from-motion (SfM) photogrammetry to capture the snow surface elevation (SSE). The 1000 MHz GPR acquisitions were used to ultimately derive the ice surface elevation (ISE). The ISE was derived using a 1) GPS differencing from GPR GPS Z and GPR derived snow depth, 2) Freeboard correction using GPR derived snow depth and ice thickness, and 3) average ISE.<p><p>\n\nThe snow depth was derived by subtracting the ISE from the SSE using all 3 different ISE, resulting in: 1) hs_gps, 2) hs_fb, 3) hs_avg. The abbreviation following the hs refers to the method of ISE that was used for that snow depth derivation. The SSE was consistent. Additional details pertaining to the derivation of the snow depths can be found in Pouw et al. (2026)."
+  ],
+  "dct_identifier_sm": [
+    "1223808_137_373940",
+    "https://doi.org/10.5683/SP4/EKAJ31"
+  ],
+  "dct_issued_s": "2026-10-28",
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP4/EKAJ31\"}",
+  "dct_rights_sm": [
+    "CC BY-NC-SA 4.0"
+  ],
+  "dct_spatial_sm": [
+    "Northwest Territories, Canada"
+  ],
+  "dct_subject_sm": [
+    "Earth and Environmental Sciences"
+  ],
+  "dct_title_s": "Lake snow depth observations on Great Bear Lake and Landing Lake, Northwest Territories, Late Winter 2022",
+  "gbl_mdModified_dt": "2026-10-28T18:25:57Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "4b72beaf-6ed5-5889-beab-23b691424024",
+  "locn_geometry": "ENVELOPE(-122.792496, -114.405593, 65.509961, 62.560487)",
+  "pcdm_memberOf_sm": [
+    "Wilfrid Laurier University Library Research Data Repository Dataverse // ReSEC Dataverse"
+  ],
+  "schema_provider_s": "Wilfrid Laurier University Dataverse"
+}

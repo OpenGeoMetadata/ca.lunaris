@@ -1,0 +1,54 @@
+{
+  "dcat_bbox": "ENVELOPE(-81.002715, -77.658129, 44.908044, 43.296525)",
+  "dcat_keyword_sm": [
+    "watershed",
+    "benthic",
+    "taxon counts",
+    "Mimico Creek",
+    "Etobicoke Creek",
+    "Frenchman’s Bay",
+    "Don River",
+    "Carruthers Creek",
+    "Petticoat Creek",
+    "Rouge River",
+    "macroinvertebrates",
+    "Duffins Creek",
+    "OBBN",
+    "benthos",
+    "RWMP",
+    "stream monitoring",
+    "Humber River",
+    "biodiversity",
+    "biomonitoring",
+    "Highland Creek",
+    "aquatic insects",
+    "biological monitoring",
+    "TRCA",
+    "taxonomy"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Conservation Ontario Open Data Hub."
+  ],
+  "dct_description_sm": [
+    "<p>This dataset contains benthic macroinvertebrate data collected through TRCA's Regional Watershed Monitoring Program (RWMP) from 2013 to 2024. Sampling during this period followed Ontario Benthos Biomonitoring Network (OBBN)-based methods. At routine stream monitoring stations, benthic macroinvertebrates were collected from representative stream habitats, generally including two riffle samples and one pool sample. Samples were collected using a 500-µm D-net and processed using a standardized fixed-count approach, with organisms identified to the lowest practical taxonomic level.Each row represents a taxon recorded from one monitoring station, collection date, and sampled habitat. Fields include station coordinates, watershed, collection date, taxonomic hierarchy, taxon name, taxonomic rank, taxon count, and habitat sampled. Annual source files were consolidated into long format and reviewed. Taxonomy for 2021–2023 was intentionally rolled up to family level because of identification inconsistencies. Collection date is in UTC.</p>"
+  ],
+  "dct_identifier_sm": [
+    "6aed734a68884922851cce142db53e87",
+    "https://www.arcgis.com/home/item.html?id=6aed734a68884922851cce142db53e87"
+  ],
+  "dct_issued_s": "2026-11-02",
+  "dct_publisher_sm": [
+    "Conservation Ontario Open Data Hub"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://co-opendata-camaps.hub.arcgis.com/datasets/6aed734a68884922851cce142db53e87_0\"}",
+  "dct_title_s": "TRCA Benthos",
+  "gbl_mdModified_dt": "2026-11-18T14:58:03Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "f1e5c8ed-3581-5bb3-b6ad-bb8bcdcccb35",
+  "locn_geometry": "ENVELOPE(-81.002715, -77.658129, 44.908044, 43.296525)",
+  "schema_provider_s": "Conservation Ontario Open Data Hub"
+}

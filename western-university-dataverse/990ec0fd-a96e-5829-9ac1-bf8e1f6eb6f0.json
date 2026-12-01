@@ -1,0 +1,51 @@
+{
+  "dcat_bbox": "ENVELOPE(-141.012881, -52.620152, 83.135502, 41.710962)",
+  "dcat_keyword_sm": [
+    "Boundaries",
+    "1981",
+    "GeoPackage",
+    "Census Subdivision (CSD)",
+    "Census",
+    "WGS84 / EPSG:4326"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "UNI-CEN Project (Western University)."
+  ],
+  "dct_description_sm": [
+    "The UNI-CEN Digital Boundary Files map the UNI-CEN Standardized Census Data Tables. Boundaries are harmonized to a common external shoreline, topologically corrected, and reconciled one-to-one with the geographic units in the data tables. Each file is an OGC GeoPackage with one layer, \"data\", provided in NAD83 (EPSG:4269) and WGS84 (EPSG:4326). Attributes include geosid, geoname, and flags for units outside Canada, units without data, and placeholder units.<br><br>This dataset contains Census Subdivision (CSD) boundaries for the 1981 census in WGS84 / EPSG:4326.<br><br>Documentation: <a href=\"https://borealisdata.ca/dataverse/unicen_docs\">https://borealisdata.ca/dataverse/unicen_docs</a>. Project: <a href=\"https://observatory.uwo.ca/unicen\">https://observatory.uwo.ca/unicen</a>."
+  ],
+  "dct_identifier_sm": [
+    "1281554_201809_290067_392452",
+    "https://doi.org/10.5683/SP4/5OJM21"
+  ],
+  "dct_issued_s": "2026-11-19",
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP4/5OJM21\"}",
+  "dct_rights_sm": [
+    "CC-BY 4.0"
+  ],
+  "dct_spatial_sm": [
+    "Canada"
+  ],
+  "dct_subject_sm": [
+    "Social Sciences"
+  ],
+  "dct_title_s": "UNI-CEN Boundaries - Census Subdivision (CSD) - 1981 - GeoPackage format (WGS84 / EPSG:4326)",
+  "gbl_mdModified_dt": "2026-11-19T19:27:34Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "990ec0fd-a96e-5829-9ac1-bf8e1f6eb6f0",
+  "locn_geometry": "ENVELOPE(-141.012881, -52.620152, 83.135502, 41.710962)",
+  "pcdm_memberOf_sm": [
+    "Network for Economic and Social Trends (NEST) Dataverse // UNI-CEN: Unified Infrastructure for Canadian Census Research // UNI-CEN Digital Boundary Files"
+  ],
+  "schema_provider_s": "Western University Dataverse"
+}

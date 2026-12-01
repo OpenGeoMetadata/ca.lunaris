@@ -1,0 +1,42 @@
+{
+  "dcat_keyword_sm": [
+    "SWIR",
+    "Wildfire",
+    "Multispectral remote sensing",
+    "OPTRAM",
+    "Boreal peatlands"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Barber, Quinn (Carleton University). ORCID: https://orcid.org/0000-0003-0318-9446",
+    "Wilkinson, Sophie L. (Simon Fraser University). ORCID: https://orcid.org/0000-0002-4043-6277",
+    "Thompson, Daniel T. (Canadian Forest Service). ORCID: https://orcid.org/0000-0003-4937-8875",
+    "Millard, Koreen (Carleton University)."
+  ],
+  "dct_description_sm": [
+    "This repository contains code, input files and supplementary materials for mapping soil moisture and drought in a boreal peatland, Cynthia Bog, with Sentinel-2 imagery. A three-step workflow exports surface reflectance from Google Earth Engine at 20 m, calculates soil moisture with the optical trapezoid model (OPTRAM) using shortwave infrared transformed reflectance, and classifies drought for each pixel and date. \n\nThe main files of this repository are the three scripts:\nOPTRAM_tutorial_upload/\n├── 1_GEE_Sentinel2.ipynb\n├── 2_OPTRAM_moisture.R\n├── 3_drought_classification.R\n\nExample input files include the study area polygon, and (optionally) a MODIS green-up raster. Example outputs are also included, including OPTRAM soil moisture estimate rasters and drought classification rasters, based on a percentile approach. This data accompanies the manuscript “Spatiotemporal monitoring of boreal peatland moisture using optical remote sensing” (IEEE Geoscience and Remote Sensing Magazine, in review)."
+  ],
+  "dct_identifier_sm": [
+    "1229521",
+    "https://doi.org/10.5683/SP4/6WQRS0"
+  ],
+  "dct_issued_s": "2026-11-03",
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP4/6WQRS0\"}",
+  "dct_rights_sm": [
+    "CC0 1.0"
+  ],
+  "dct_subject_sm": [
+    "Earth and Environmental Sciences"
+  ],
+  "dct_title_s": "OPTRAM tutorial inputs - Barber et al., Spatiotemporal monitoring of boreal peatland moisture using visible and near-infrared remote sensing",
+  "gbl_mdModified_dt": "2026-11-04T17:20:15Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "b838cf58-163a-501b-ab09-d80eae18ed7c",
+  "schema_provider_s": "Carleton University Dataverse"
+}

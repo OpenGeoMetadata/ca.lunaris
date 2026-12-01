@@ -1,0 +1,45 @@
+{
+  "dcat_bbox": "ENVELOPE(-73.19, -72.53, 46.92, 46.38)",
+  "dcat_keyword_sm": [
+    "Ville de shawinigan",
+    "Reseau routier",
+    "Information gouvernementale",
+    "Autoroute",
+    "Donnee ouverte",
+    "Chaussee",
+    "Rue"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Division de la Géomatique - TI - Ville de Shawinigan."
+  ],
+  "dct_description_sm": [
+    "Polyline layer of the road network drawn at the center of each lane on the territory of the city of Shawinigan.\n\n! [Shawinigan logo] (https://jmap.shawinigan.ca/doc/photos/LogoShawinigan.jpg)\n\n\n**Collection context**\n\n + Change maintenance plans:\n\n- Spreading/sandblasting\n\n- Snow removal\n\n- Pickup\n\n- Overnight parking\n\n- Sweeping\n\n+ Edit items (if required)\n\n- Sidewalks\n\n- Ground floor\n\n- Bicycle network\n\n- Intersections\n\n**Collection method**\n\n From Autocad digital files\n\n**Attributes**\n\n* _objectid_ (_OID_): \n\n* _id_troncon_ (_Integer_): Trunk ID\n\n* _st_length (shape) _ (_Double_): Length\n\n* _rue_toponymie_ (_String_): Street name\n\n* _partial_street_ (_String_): Partial street name\n\n* _rue_essentiel_ (_String_): Essential street name\n\n* _rue_minimum_ (_String_): Minimum street name\n\n* _rue_balance_ (_String_): Balance\n\n* _sector_ (_String_): Sector\n\n* _requete_for_jmap_ (_String_): Request for JMap\n\n* _a_ (_String_): To\n\n* _de_ (_String_): DE\n\n* _nocivicpairde_ (_String_): Civic number even Of\n\n* _nocivicpaira_ (_String_): Civic number equal to\n\n* _nocivicodde_ (_String_): Odd civic number Of\n\n* _nocivicoda_ (_String_): Civic number odd to\n\n* _nbre_voies_ (_smallInteger_): Number of channels\n\n* _unique_ (_String_): One-way\n\n* _owner_ (_String_): Owner\n\n* _functional classification_ (_String_): Functional classification\n\n* _typesurface_ (_String_): Surface type\n\n* _typestructure_ (_String_): Structure type\n\n* _bus_ (_String_): Bus\n\n* _trucking_ (_String_): Trucking\n\n* _area_m2_ (_Integrate_): Area\n\n* _width_m_ (_smallInteger_): Width\n\n* _drainage_ (_String_): Drainage\n\n* _coderives_ (_String_): Shore code\n\n* _rive1dlength_m_ (_smallInteger_): \n\n* _rive1slength_m_ (_smallInteger_): \n\n* _rive2dlength_m_ (_smallInteger_): \n\n* _rive2slength_m_ (_smallInteger_): \n\n* _rive1dmaterial_ (_String_): \n\n* _rive1smaterial_ (_String_): \n\n* _rive2dmaterial_ (_String_): \n\n* _rive2smaterial_ (_String_): \n\n* _rive1dtype_ (_String_): \n\n* _rive1stype_ (_String_): \n\n* _rive2dtype_ (_String_): \n\n* _rive2stype_ (_String_): \n\n* _vocation_ (_String_): Calling\n\n* _statusvaluation_ (_String_): Evaluation status\n\n* _annee_origine_ (_String_): Year of origin\n\n* _annee_reconstruction_ (_String_): Reconstruction year\n\n* _annee_resurfacage_ (_String_): Resurfacing year\n\n* _annee_pulveripavage_ (_String_): Year pulveripavage_\n\n* _annee_origine_estimee_ (_String_): Estimated year of origin\n\n* _annee_planagepavage_ (_smallInteger_): Planing/paving year\n\n* _responsible_pavage_ (_String_): Paving manager\n\n* _annee_1e_pavage_ (_String_): Year 1st paving\n\n* _notes_ (_String_): Notes\n\n* _speed_ (_smallInteger_): Speed\n\n* _hierarchical_level_ (_String_): Hierarchical level\n\n\nFor more information, consult the metadata on the Isogeo catalog (OpenCatalog link).**This third party metadata element was translated using an automated translation tool (Amazon Translate).**",
+    "Couche polyligne du réseau routier dessiné au centre de chaque voie sur le territoire de la ville de Shawinigan.\n\n![Logo de Shawinigan](https://jmap.shawinigan.ca/doc/photos/LogoShawinigan.jpg)\n\n\n**Contexte de collecte**\n\n + Modifier les plans d'entretien :\n\n- Épandage/sablage\n\n- Déneigement\n\n- Ramassage\n\n- Stationnement de nuit\n\n- Balayage\n\n+ Modifier les éléments (si nécessaire)\n\n- Trottoirs\n\n- Terre-plein\n\n- Réseau cyclable\n\n- Intersections\n\n**Méthode de collecte**\n\n À partir de fichiers numériques Autocad\n\n**Attributs**\n\n* _objectid_ (_OID_) : \n\n* _id_troncon_ (_Integer_) : ID Tronçon\n\n* _st_length(shape)_ (_Double_) : Longueur\n\n* _rue_toponymie_ (_String_) : Nom de rue\n\n* _rue_partiel_ (_String_) : Nom de rue partiel\n\n* _rue_essentiel_ (_String_) : Nom de rue essentiel\n\n* _rue_minimum_ (_String_) : Nom de rue minimum\n\n* _rue_balance_ (_String_) : Balance\n\n* _secteur_ (_String_) : Secteur\n\n* _requete_pour_jmap_ (_String_) : Requête pour JMap\n\n* _a_ (_String_) : À\n\n* _de_ (_String_) : DE\n\n* _nocivicpairde_ (_String_) : N° civique pair De\n\n* _nocivicpaira_ (_String_) : N° civique pair À\n\n* _nocivicimpairde_ (_String_) : N° civique Impair De\n\n* _nocivicimpaira_ (_String_) : N° civique Impair À\n\n* _nbre_voies_ (_SmallInteger_) : Nombre de voies\n\n* _sens_unique_ (_String_) : Sens unique\n\n* _propriétaire_ (_String_) : Propriétaire\n\n* _classificationfonctionnelle_ (_String_) : Classification fonctionnelle\n\n* _typesurface_ (_String_) : Type de surface\n\n* _typestructure_ (_String_) : Type de structure\n\n* _autobus_ (_String_) : Autobus\n\n* _camionnage_ (_String_) : Camionnage\n\n* _superficie_m2_ (_Integer_) : Superficie\n\n* _largeur_m_ (_SmallInteger_) : Largeur\n\n* _drainage_ (_String_) : Drainage\n\n* _coderives_ (_String_) : Code de rives\n\n* _rive1dlongueur_m_ (_SmallInteger_) : \n\n* _rive1slongueur_m_ (_SmallInteger_) : \n\n* _rive2dlongueur_m_ (_SmallInteger_) : \n\n* _rive2slongueur_m_ (_SmallInteger_) : \n\n* _rive1dmateriau_ (_String_) : \n\n* _rive1smateriau_ (_String_) : \n\n* _rive2dmateriau_ (_String_) : \n\n* _rive2smateriau_ (_String_) : \n\n* _rive1dtype_ (_String_) : \n\n* _rive1stype_ (_String_) : \n\n* _rive2dtype_ (_String_) : \n\n* _rive2stype_ (_String_) : \n\n* _vocation_ (_String_) : Vocation\n\n* _statutevaluation_ (_String_) : Statut de l'évaluation\n\n* _annee_origine_ (_String_) : Année d'origine\n\n* _annee_reconstruction_ (_String_) : Année de reconstruction\n\n* _annee_resurfacage_ (_String_) : Année de resurfaçage\n\n* _annee_pulveripavage_ (_String_) : Année pulvéripavage\n\n* _annee_origine_estimee_ (_String_) : Année d'origine estimée\n\n* _annee_planagepavage_ (_SmallInteger_) : Année planage/pavage\n\n* _responsable_pavage_ (_String_) : Responsable du pavage\n\n* _annee_1e_pavage_ (_String_) : Année 1e pavage\n\n* _remarques_ (_String_) : Remarques\n\n* _vitesse_ (_SmallInteger_) : Vitesse\n\n* _niveau_hierarchique_ (_String_) : Niveau hiérarchique\n\n\nPour plus d’informations, consultez la métadonnée sur le catalogue Isogeo (lien OpenCatalog)."
+  ],
+  "dct_identifier_sm": [
+    "https://open.canada.ca/data/en/dataset/f22e6c7a-783e-4607-824d-70c07dd64395"
+  ],
+  "dct_issued_s": "2025-10-06",
+  "dct_publisher_sm": [
+    "Government and Municipalities of Québec | Gouvernement et municipalités du Québec"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://open.canada.ca/data/en/dataset/f22e6c7a-783e-4607-824d-70c07dd64395\"}",
+  "dct_rights_sm": [
+    "Creative Commons 4.0 Attribution (CC-BY) licence – Quebec https://www.donneesquebec.ca/fr/licence/"
+  ],
+  "dct_subject_sm": [
+    "form_descriptors",
+    "nature_and_environment",
+    "science_and_technology"
+  ],
+  "dct_title_s": "Réseau routier (centre-ligne) - Ville de Shawinigan",
+  "gbl_mdModified_dt": "2026-11-04T18:34:20Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "e476c53d-1789-5f71-b0e6-a8057472cc6d",
+  "locn_geometry": "ENVELOPE(-73.19, -72.53, 46.92, 46.38)",
+  "schema_provider_s": "Open Data Canada"
+}

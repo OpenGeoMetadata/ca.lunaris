@@ -1,0 +1,51 @@
+{
+  "dcat_bbox": "ENVELOPE(-124.50066, -52.619409, 54.03959, 42.08522)",
+  "dcat_keyword_sm": [
+    "Boundaries",
+    "Census Tract (CT)",
+    "GeoPackage",
+    "1986",
+    "Census",
+    "WGS84 / EPSG:4326"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "UNI-CEN Project (Western University)."
+  ],
+  "dct_description_sm": [
+    "The UNI-CEN Digital Boundary Files map the UNI-CEN Standardized Census Data Tables. Boundaries are harmonized to a common external shoreline, topologically corrected, and reconciled one-to-one with the geographic units in the data tables. Each file is an OGC GeoPackage with one layer, \"data\", provided in NAD83 (EPSG:4269) and WGS84 (EPSG:4326). Attributes include geosid, geoname, and flags for units outside Canada, units without data, and placeholder units.<br><br>This dataset contains Census Tract (CT) boundaries for the 1986 census in WGS84 / EPSG:4326.<br><br>Documentation: <a href=\"https://borealisdata.ca/dataverse/unicen_docs\">https://borealisdata.ca/dataverse/unicen_docs</a>. Project: <a href=\"https://observatory.uwo.ca/unicen\">https://observatory.uwo.ca/unicen</a>."
+  ],
+  "dct_identifier_sm": [
+    "1281682_201809_290067_392452",
+    "https://doi.org/10.5683/SP4/N4II4X"
+  ],
+  "dct_issued_s": "2026-11-19",
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP4/N4II4X\"}",
+  "dct_rights_sm": [
+    "CC-BY 4.0"
+  ],
+  "dct_spatial_sm": [
+    "Canada"
+  ],
+  "dct_subject_sm": [
+    "Social Sciences"
+  ],
+  "dct_title_s": "UNI-CEN Boundaries - Census Tract (CT) - 1986 - GeoPackage format (WGS84 / EPSG:4326)",
+  "gbl_mdModified_dt": "2026-11-19T19:31:59Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "fba10470-072d-5ca2-91c3-f5c01dbf2b61",
+  "locn_geometry": "ENVELOPE(-124.50066, -52.619409, 54.03959, 42.08522)",
+  "pcdm_memberOf_sm": [
+    "Network for Economic and Social Trends (NEST) Dataverse // UNI-CEN: Unified Infrastructure for Canadian Census Research // UNI-CEN Digital Boundary Files"
+  ],
+  "schema_provider_s": "Western University Dataverse"
+}

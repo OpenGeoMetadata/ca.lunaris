@@ -1,0 +1,76 @@
+{
+  "dcat_bbox": "ENVELOPE(-128.21777349337933, -127.82775884494184, 51.74403752566786, 51.412912129355306)",
+  "dcat_keyword_sm": [
+    "metric",
+    "calvert",
+    "kurtosis",
+    "diagnostic-bands",
+    "other",
+    "remote-sensing",
+    "percentiles-of-laser-canopy-height",
+    "oceans",
+    "ecology",
+    "terrain",
+    "stem-height",
+    "maximum-stem-height",
+    "forest",
+    "canopy-height-metrics",
+    "ratio-of-laser-points",
+    "percentile",
+    "lidar",
+    "canopy-density-at-fractional-canopy-heights",
+    "gap-fraction",
+    "canopy-density",
+    "watersheds",
+    "minimum-stem-height",
+    "vegetation",
+    "downloadable-data",
+    "number-of-stems-in-grid-cell",
+    "terra",
+    "percentage-of-laser-points",
+    "autre",
+    "sensor",
+    "hecate",
+    "maximum-laser-canopy-height",
+    "airborne-coastal-observatory",
+    "unbc",
+    "laser",
+    "skewness",
+    "arithmetic-mean-height",
+    "density",
+    "tree-top-bands"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_alternative_sm": [
+    "Mesures forestières dérivées du LIDAR - Île Calvert - Colombie-Britannique - Canada"
+  ],
+  "dct_creator_sm": [
+    "Frazer, G.W. (Hakai Institute).",
+    "Hakai Geospatial (Hakai Institute).",
+    "Hakai Institute (Hakai Institute)."
+  ],
+  "dct_description_sm": [
+    "72 LIDAR Derived Forest Metrics - Calvert Island - 20 Meter Spatial Resolution\n\nLIDAR forest metrics have been developed for the Calvert Island region. The data are in 20 meter resolution and detail a number of variables about the vegetation layer above the bare earth model. Forest metrics have been grouped to show major statistical themes such as gap fraction, stem height, and density. The information is valuable for classifying forest structure and better understanding ecosystem dynamics.\n\nLIDAR Forest Metrics Produced by GWF LiDAR Analytics\nA full list of derived forest metrics produced by G.W. Frazer is listed at the end of this abstract. \n\nLIDAR flights conducted in 2012 and 2014 covered all of Calvert and Hecate Island. Flights were completed in August of 2012 (Terra Remote Sensing) and August of 2014 (Brian Menounos UNBC).\n\nArea-based canopy height and density metrics are derived directly from a height-normalized LAS point cloud using proprietary software developed by G.W. Frazer (note: Fusion and LASTools are respectively open-source and commercial software that can be used to extract various area-based canopy metrics). These gridded products (approximately 55 bands) have a user-defined 20 m spatial resolution and include (i) height-based statistics (e.g., min., max., mean, moments, percentiles), (ii) density-based statistics (i.e., gap fraction, canopy cover at fractional and absolute heights above the ground surface), and (iii) diagnostic information (e.g., number of laser points in each cell, number of laser points classified as ground, number of points above a specific height threshold, etc.). Area-based canopy metrics are used to characterize the three-dimensional (3-D) structure of the vegetation canopies.\n\nList of LiDAR-Derived Canopy Height, Canopy Density, and Stem Metric Categories:\n(Based on G.W. Frazer LiDAR Metrics for Calvert / Hecate Island Acquisition 2012 / 2014 metadata document.)\nCanopy Height Metrics\t\t\t\nCanopy Density Metrics \t\t\t\t\t\nPercentiles of Laser Canopy Height (LHQ) Bands\t\t\t\t\t\nCanopy Density at Fractional Canopy Heights (CCF) Bands \t\t\t\t\t\t\nDiagnostic Bands\t\t\t\nTree-Top Bands\n\nFor a full metadata report on LiDAR acquisition please contact data@hakai.org",
+    "72 Mesures forestières dérivées du LIDAR - Île Calvert - Résolution spatiale de 20 mètres\n\nDes mesures forestières LIDAR ont été développées pour la région de l'île Calvert. Les données sont d'une résolution de 20 mètres et détaillent un certain nombre de variables concernant la couche de végétation au-dessus du modèle de terre nue. Les mesures forestières ont été regroupées pour montrer les principaux thèmes statistiques tels que la fraction d'écart, la hauteur des tiges et la densité. Les informations sont précieuses pour classer la structure des forêts et mieux comprendre la dynamique des écosystèmes.\n\nMesures de forêt LIDAR produites par GWF LiDAR Analytics\nUne liste complète des mesures forestières dérivées produites par G.W. Frazer est répertoriée à la fin de ce résumé. \n\nLes vols LIDAR effectués en 2012 et 2014 ont couvert l'ensemble de Calvert et de l'île d'Hécate. Les vols ont été effectués en août 2012 (Terra Remote Sensing) et en août 2014 (Brian Menounos UNBC).\n\nLes mesures de hauteur et de densité de la canopée basées sur la surface sont dérivées directement d'un nuage de points LAS normalisé en hauteur à l'aide d'un logiciel propriétaire développé par G.W. Frazer (remarque : Fusion et LasTools sont respectivement des logiciels open source et commerciaux qui peuvent être utilisés pour extraire diverses mesures de la canopée basées sur la surface). Ces produits maillés (environ 55 bandes) ont une résolution spatiale de 20 m définie par l'utilisateur et comprennent (i) des statistiques basées sur la hauteur (par exemple, min., max., moyenne, moments, centiles), (ii) des statistiques basées sur la densité (c.-à-d. fraction d'écart, couverture du couvert à des hauteurs fractionnelles et absolues au-dessus de la surface du sol), et (iii) ) des informations de diagnostic (par exemple, nombre de points laser dans chaque cellule, nombre de points laser classés comme sol, nombre de points au-dessus d'un seuil de hauteur spécifique, etc.). Les mesures du couvert en fonction de la surface sont utilisées pour caractériser la structure tridimensionnelle (3D) des canopées végétales.\n\nListe des catégories métriques de hauteur de canopée, de densité de canopée et de tige dérivées du lidar :\n(D'après les mesures LiDAR de G.W. Frazer pour le document de métadonnées Acquisition de Calvert/Hecate Island Acquisition 2012/2014.)\nMétriques de hauteur \nMesures de densité du couvert \nPercentiles des bandes de hauteur de la canopée laser (LHQ) \nBandes de densité du couvert aux hauteurs fractionnelles de la canopée (CCF) \nBandes de diagnostic \nBandes à cime d'arbre\n\nPour obtenir un rapport de métadonnées complet sur l'acquisition de LiDAR, veuillez contacter data@hakai.org"
+  ],
+  "dct_identifier_sm": [
+    "https://catalogue.cioos.ca/dataset/b36a7c12-cb56-46b7-8241-9b52ac30c766"
+  ],
+  "dct_issued_s": "2016-02-21",
+  "dct_publisher_sm": [
+    "SIOOC-Pacifique"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://catalogue.cioos.ca/dataset/b36a7c12-cb56-46b7-8241-9b52ac30c766\"}",
+  "dct_rights_sm": [
+    "Creative Commons Attribution 4.0 https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "dct_title_s": "LIDAR Derived Forest Metrics - Calvert Island - British Columbia - Canada",
+  "gbl_mdModified_dt": "2026-09-22T19:24:44Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "370d8e73-6a52-586c-9256-c2e522f59401",
+  "locn_geometry": "ENVELOPE(-128.21777349337933, -127.82775884494184, 51.74403752566786, 51.412912129355306)",
+  "schema_provider_s": "Canadian Integrated Ocean Observing System (CIOOS)"
+}

@@ -1,0 +1,51 @@
+{
+  "dcat_keyword_sm": [
+    "Environnement--Études d'impact",
+    "Life Cycle Assessment",
+    "Arctique",
+    "Acidification--Aspect de l'environnement",
+    "Eau--Pollution",
+    "Characterization Factors",
+    "Life Cycle Impact Assessment",
+    "Analyse du cycle de vie",
+    "Exposure Factors",
+    "Eutrophisation marine"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Sergues, Edgar (Université de Sherbrooke, LIRIDE). ORCID: https://orcid.org/0009-0009-9599-2228"
+  ],
+  "dct_description_sm": [
+    "This repository contains:\n\n- Monthly Regionalized Characterization Factors for Nunavik for 8 impact categories of Impact World + 2.0, in excel format (impact_world_plus_midpoint_nunavik_monthly_static.xlsx).\n- Global Monthly Regionalized Characterization Factors (CF) and Response Factors (RF) at 2° x 2.5° resolution for Freshwater Acidification (FWAC), Marine Eutrophication (MAREUT) and Terrestrial Acidification (TERRAC) in csv format.\n- Global Source Receptor Matrices (SRM) at 2° x 2.5° resolution in csv format\n- Global Geos-chem diagnostics (geos_diags_converted) and meteorological fields (meteo) used to model SRMs, at 2° x 2.5° resolution in netcdf format\n\nNaming convention:\n\nThe files are named \"xxx_mm_pp\" or \"xxx_mm\", with \"xxx\" corresponding to the type of data (SRM, CF, RF, geos_diags_converted, meteo), mm is the month in two digits, pp is the pollutant considered when applicable (nhx, nox, sox)."
+  ],
+  "dct_identifier_sm": [
+    "1276099_435780",
+    "https://doi.org/10.5683/SP4/94YAL2"
+  ],
+  "dct_issued_s": "2026-11-16",
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP4/94YAL2\"}",
+  "dct_rights_sm": [
+    "CC0 1.0"
+  ],
+  "dct_spatial_sm": [
+    "Québec, Canada"
+  ],
+  "dct_subject_sm": [
+    "Earth and Environmental Sciences",
+    "Engineering"
+  ],
+  "dct_title_s": "Monthly CFs for Nunavik and global resolutions + Monthly Source-Receptor Matrices for the year 2019",
+  "gbl_mdModified_dt": "2026-11-16T18:47:40Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "d6dc6e93-461e-5619-99a4-6ce6993360ef",
+  "pcdm_memberOf_sm": [
+    "Université de Sherbrooke - Dataverse étudiant"
+  ],
+  "schema_provider_s": "Dataverse de l'Université de Sherbrooke"
+}

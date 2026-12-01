@@ -1,0 +1,61 @@
+{
+  "dcat_bbox": "ENVELOPE(69.351037777778, 69.351037777778, 48.043544444444, 48.043544444444)",
+  "dcat_keyword_sm": [
+    "Ecosystem functioning",
+    "Eutrophication",
+    "Bioturbation",
+    "Seagrass",
+    "Nutrient",
+    "Fertilizers",
+    "Benthic-pelagic coupling",
+    "Oxygen",
+    "Biogeochemistry",
+    "Macrofauna"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Pascal, Ludovic (Université du Québec à Rimouski). ORCID: https://orcid.org/0000-0002-9669-3336",
+    "Chaillou, Gwénaëlle (Université du Québec à Rimouski, Institut des sciences de la mer). ORCID: https://orcid.org/0000-0002-4170-8852",
+    "Nozais, Christian (Université du Québec à Rimouski).",
+    "Cool, Joannie (Université du Québec à Rimouski).",
+    "Bernatchez, Pascal (Université du Québec à Rimouski). ORCID: https://orcid.org/0000-0002-0117-1632",
+    "Letourneux, Kevin (Université du Québec à Rimouski).",
+    "Archambault, Philippe (Université Laval). ORCID: https://orcid.org/0000-0001-5986-6149"
+  ],
+  "dct_description_sm": [
+    "<h1>General description</h1>\n<p>This dataset include the data collected during two experiments carried out in May and August 2019 to investigate the mechanisms involved in the benthic response to nutrient enrichment in coastal ecosystems.</p> <p>Sample were collected in an intertidal mudflat in Isle-Verte Bay (48° 2’ 36.76” N; 69° 21’ 3.736” W, St. Lawrence estuary, QC, Canada) in vegetated areas (Veg) and ice made-tidal pools (UnV). They were then exposed, in a well-controlled laboratory experiment, to three intensities of nutrient enrichment (N0, N1 and N2) during 30 days.</p>\n<hr>\n<h1>Description of the dataset</h1>\n<p><em>Data are organized in five tabular data files (.txt files; separator = tab, decimal = ., missing data = NA)</em>. Please refer to related publication for experimental design and analytical methods</p>\n<h3>Sediment_characteristics.txt</h3>\n<p>This file includes median sediment grain size (D<sub>50</sub>; µm), sediment porosity (volume ratio), Sediment organic matter (SOM; %Loss on ignition), Chlorophyll <em>a</em> content (Chl <em>a</em>; µg g<sup>-1</sup>), phaeopigments (µg g<sup>-1</sup>), Seagrass leaf biomasse (g) and Seagrass leaf elongation (cm day<sup>-1</sup>)</p>\n<h3>Macrofauna_density.txt</h3>\n<p>This file includes densities (individuals m<sup>-2</sup>) of sampled macrofaunal species</p>\n<h3>Bioturbation.txt</h3>\n<p>This files includes bioturbation metrics such as maximum penetration depth of luminophores (MPD; cm), Biodiffusion coefficient (D<sub>b</sub>; cm<sup>2</sup> y<sup>-1</sup>) and porewater exchange rate (Q; mL m<sup>-2</sup> h<sup>-1</sup>)</p>\n<h3>Oxygen_dynamics.txt</h3>\n<p>This file includes diffusive oxygen uptake (J; mmol m<sup>-2</sup> d<sup>-1</sup>) and oxygen penetration depth (Z; µm)</p>\n<h3>Nutrient_profiles.txt</h3>\n<p>This file includes porewater nutrient (NH<sub>4</sub><sup>+</sup>, NO<sub>3</sub><sup>-</sup> and PO<sub>4</sub><sup>3-</sup>; µM) profiles within the sediment column (depth; cm)</p>\n<h3>Benthic_fluxes.txt</h3>\n<p>This file includes oxygen (TOU) and nutrients ((NH<sub>4</sub><sup>+</sup>, NO<sub>3</sub><sup>-</sup>) benthic fluxes (mmol m<sup>-2</sup> h<sup>-1</sup>)</p>"
+  ],
+  "dct_identifier_sm": [
+    "280097_74103",
+    "https://doi.org/10.5683/SP3/AOFPUZ"
+  ],
+  "dct_issued_s": "2022-02-15",
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP3/AOFPUZ\"}",
+  "dct_rights_sm": [
+    "CC0 1.0"
+  ],
+  "dct_spatial_sm": [
+    "L'isle verte, Québec, Canada"
+  ],
+  "dct_subject_sm": [
+    "Earth and Environmental Sciences"
+  ],
+  "dct_title_s": "Data from: Benthos response to nutrient enrichment and functional consequences in coastal ecosystems",
+  "gbl_mdModified_dt": "2022-02-15T19:18:13Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "03af8139-29e2-59b4-8418-8c586ee23366",
+  "locn_geometry": "ENVELOPE(69.351037777778, 69.351037777778, 48.043544444444, 48.043544444444)",
+  "pcdm_memberOf_sm": [
+    "CHONe II"
+  ],
+  "schema_provider_s": "University of Victoria Dataverse"
+}

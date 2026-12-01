@@ -1,0 +1,45 @@
+{
+  "dcat_keyword_sm": [
+    "Vtt",
+    "Ville de shawinigan",
+    "4 roues",
+    "Quad",
+    "Donnee ouverte",
+    "Vehicule hors route"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Division de la Géomatique - TI - Ville de Shawinigan."
+  ],
+  "dct_description_sm": [
+    "Couche polyligne des sentiers de VTT (véhicules hors route) sur le territoire de la ville de Shawinigan.\n\n![Logo de Shawinigan](https://jmap.shawinigan.ca/doc/photos/LogoShawinigan.jpg)\n\n**Méthode de collecte**\n  Numérisation à partir de l'orthophotographie\n\n**Attributs**\n\n* `objectid` (`OID`) : \n* `saison` (`String`) : Saison\n* `nom_club` (`String`) : Nom\n* `classe` (`String`) : Classe\n* `no_sentier` (`String`) : Numéro\n* `st_length(shape)` (`Double`) : Longueur\n\n\nPour plus d’informations, consultez <a href=\"https://open.isogeo.com/s/b6da64af30234cbda2afed3972a5fc3e/Urd8YxfJdWSzGaUmhHFMY60vx14s0/r/ce7bdd18c9ef493fab65ff4665f63f69\" target=\"_blank\">la métadonnée sur le catalogue Isogeo</a> (lien OpenCatalog)."
+  ],
+  "dct_identifier_sm": [
+    "https://www.donneesquebec.ca/recherche/fr/dataset/c6138a86-5777-4b3a-9b98-067889d90c3b"
+  ],
+  "dct_issued_s": "2024-02-28",
+  "dct_language_sm": [
+    "fre"
+  ],
+  "dct_publisher_sm": [
+    "Ville de Shawinigan"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://www.donneesquebec.ca/recherche/fr/dataset/c6138a86-5777-4b3a-9b98-067889d90c3b\"}",
+  "dct_rights_sm": [
+    "Attribution (CC-BY 4.0) https://www.donneesquebec.ca/licence/#cc-by"
+  ],
+  "dct_spatial_sm": [
+    "Shawinigan, Québec, Canada"
+  ],
+  "dct_subject_sm": [
+    "Tourisme, sports et loisirs"
+  ],
+  "dct_title_s": "Sentiers de VTT - Ville de Shawinigan",
+  "gbl_mdModified_dt": "2026-04-01T14:02:24Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "f84c5317-60ec-5bb7-82ca-2d697e1f6faa",
+  "schema_provider_s": "Données Québec"
+}

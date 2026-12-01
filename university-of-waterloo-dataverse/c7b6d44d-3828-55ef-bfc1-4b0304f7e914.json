@@ -1,0 +1,54 @@
+{
+  "dcat_keyword_sm": [
+    "Atmospheric methane--Measurement",
+    "Gaussian plume model",
+    "mobile measurements",
+    "methane emissions",
+    "Pollution",
+    "Bayesian inference",
+    "model error",
+    "Atmospheric diffusion--Mathematical models",
+    "uncertainty quantification",
+    "Brooks (Alta.)"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Dodd, Evan James (University of Waterloo). ORCID: https://orcid.org/0009-0007-7365-7352",
+    "Degenhardt, Luke (Boreal Laser Inc.).",
+    "Daun, Kyle (University of Waterloo). ORCID: https://orcid.org/0000-0001-9611-7462"
+  ],
+  "dct_description_sm": [
+    "The paper for this work is not yet published.",
+    "This dataset contains the field measurements, code and model outputs for the article \"Vehicle-based quantification of CH4 emissions using a hierarchical Bayesian approach.\" Methane was released at Carbon Management Canada's controlled release facility near Brooks, AB, Canada, and a vehicle carrying a tunable diode laser absorption spectrometer (TDLAS) repeatedly drove downwind of the source collecting plume cross section measurements referred to as plume transects or transects. The data comes from two controlled release campaigns: 151 tests in April 2022 (137 plume transects) and 31 releases in November 2024 (202 transects). A hierarchical Bayesian model built on the Gaussian plume model is trained on the 2022 transects. The trained model then estimates the emission rate of each 2024 transect by the developed methodology herein referred to as conditional inference.\n\nThe deposit includes: the raw instrument logs and wind data, and the detected transects, the Python code for every processing stage, from the raw logs to the final emission-rate estimates, the posterior draws of all 21 candidate models, and the model-selection results (WAIC and PSIS-LOO), the conditional-inference results for the 2024 campaign, and the data behind the Supplemental Information tables.\n\nREADME.txt explains how the deposit is organized, and GUIDE.md explains how to run the code, and IMPLEMENTATION.md explains the implementation details of the codebase."
+  ],
+  "dct_identifier_sm": [
+    "1256763",
+    "https://doi.org/10.5683/SP4/PBGCBO"
+  ],
+  "dct_issued_s": "2026-11-10",
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP4/PBGCBO\"}",
+  "dct_rights_sm": [
+    "Licenses: This dataset contains software and data under two different licenses. The software (the src/ and scripts/ folders, the model_job_array*.sh scripts, environment.yml and requirements.txt) is licensed under the BSD 3-Clause License below. All other files (data/, runs/, results/, figures/, tables/ and the documentation) are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). See ---README---.txt, section 3.1, for details. BSD 3-Clause License Copyright (c) 2026, Evan James Dodd All rights reserved. Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met: Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission. THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE."
+  ],
+  "dct_spatial_sm": [
+    "Brooks, Alberta, Canada"
+  ],
+  "dct_subject_sm": [
+    "Earth and Environmental Sciences",
+    "Engineering"
+  ],
+  "dct_title_s": "Vehicle-Based Quantification of CH4 Emissions using a Hierarchical Bayesian Approach",
+  "gbl_mdModified_dt": "2026-11-10T19:53:19Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "c7b6d44d-3828-55ef-bfc1-4b0304f7e914",
+  "schema_provider_s": "University of Waterloo Dataverse"
+}

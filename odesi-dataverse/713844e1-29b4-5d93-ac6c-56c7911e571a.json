@@ -1,0 +1,58 @@
+{
+  "dcat_keyword_sm": [
+    "Gestation period",
+    "ICD code",
+    "Diagnoses",
+    "Health",
+    "Newborn",
+    "Length of stay",
+    "Health care facility",
+    "Transfers",
+    "Admissions",
+    "Hospitals",
+    "Intervention information",
+    "Special care unit",
+    "Inpatient discharges",
+    "Acute care institutions"
+  ],
+  "dct_accessRights_s": "Restricted",
+  "dct_creator_sm": [
+    "Canadian Institute for Health Information."
+  ],
+  "dct_description_sm": [
+    "Notes: Value labels and missing values were added to the original CIHI file by the <a href=\"http://www.lib.uwo.ca/madgic\" target=\"new\">Map and Data Centre, Western Libraries</a>.;",
+    "<p>The Discharge Abstract Database captures administrative, clinical, and demographic information on hospital discharges. Two files are available: <strong>Clinical Detail</strong> and <strong>Geographic Detail</strong>. These files contain a 10% sampling of persons from the database. Reference dates were randomly assigned to selected individuals between March 1-31, 2011 and all discharges within the 2 year period were included.</p>  <p>The <strong>Clinical Detail File</strong> includes inpatient data from all acute care institutions in Canada (excluding stillbirths and cadaveric donor cases). Data includes diagnosis, interventions, special care, length of stay, newborn weights, and gestation weeks at delivery.</p>  <p>The <strong>Enhanced Clinical Detail File</strong> has variables that were created at the <a href=\"http://www.lib.uwo.ca/madgic\" target=\"new\">Western Libraries Map and Data Centre</a> to act as flags for ICD-10 and CCI groupings, to make using the file easier. Additional variables were created which record the number of ICD-10 and CCI codes assigned to each record in the file.</p>  <p>The <strong>Geographic Detail File</strong> includes inpatient data from all acute care institutions in Canada (excluding stillbirths and cadaveric donor cases). Data includes Health Region, case mix variables, and length of stay.</p>  <p>Common data elements in the Clinical Detail and Geographic Detail Files are person identifier, facility province (territories are combined), discharge day, admission day, gender, and age group.</p>  <p>The purpose of the DAD sample files is for the researchers to become familiar with the structure and content of DAD data, as well as to explore relationships among data elements. The sample files give researchers the chance to work with the data and clarify data requirements before making a formal data request to CIHI. They are not meant for completing an actual research project.</p>  <p><strong>You must read and accept the terms of the <a href=\"https://odesi.scholarsportal.info/restricted/dad/dad-license-en.html\" target=\"_blank\">license agreement</a> before you can obtain the data and documentation.</strong></p>"
+  ],
+  "dct_identifier_sm": [
+    "560862_653960",
+    "https://doi.org/10.5683/SP3/LIB8TQ"
+  ],
+  "dct_issued_s": "2023-10-03",
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP3/LIB8TQ\"}",
+  "dct_rights_sm": [
+    "License Agreement for the Discharge Abstract Database (DAD) Research Analytic Files from the Canadian Institute for Health Information (CIHI) The following are terms governing your use of the CIHI Files. Your use of the CIHI Files indicates your understanding and agreement to be bound by these terms. If you do not agree to these terms, you may not use the CIHI Files. Your use of the CIHI files will be governed by the terms of the agreement in force as of the date and time you accessed the CIHI files. DESCRIPTION OF PRODUCT The Discharge Abstract Database (DAD) Research Analytic Files referred to in this Agreement relate to research analytic files ('clinical' and 'geographic') that are de-identified samples from CIHI's Discharge Abstract Database contained in the DLI Collection (the \"CIHI Files\").\" CONTACT AND CUSTODIAN The Licensee hereby nominates the DLI contact as the contact person to whom all further communication shall be addressed by Statistics Canada or CIHI on any matter concerning this Agreement. The Licensee hereby nominates the DLI contact as the designated custodian of the CIHI Files with responsibility for ensuring their proper use and custody pursuant to the terms of this Agreement. DELIVERY OF PRODUCT Upon signature of this Agreement, Statistics Canada shall provide to the Licensee access to the CIHI Files and one copy of the related documentation. OWNERSHIP The CIHI Files and related documentation shall at all times be and remain the sole and exclusive property of CIHI, it being mutually agreed that this Agreement involves a limited licence for the use of the CIHI Files and related documentation and that nothing contained herein shall be deemed to convey any title or ownership interest in the CIHI Files or the related documentation to the Licensee. USE OF CIHI FILES Statistics Canada hereby grants to the Licensee a non-exclusive, non-assignable and non-transferable limited licence to use the CIHI Files and related documentation for statistical and research purposes. The CIHI Files and related documentation shall not be used for any other purposes without the prior written consent of CIHI. Use of the CIHI Files and related documentation is limited to the Licensee. The CIHI Files and related documentation cannot be reproduced or transmitted to any person or organization outside of the Licensee's organization. The Licensee shall not merge or link the records on the CIHI Files with any other databases for the purpose of attempting to identify an individual person, business or organization. The Licensee shall not present information from the CIHI Files in such a manner that gives the appearance that the Licensee may have received, or had access to, information held by CIHI about any identifiable person, business or organization. The Licensee shall not disassemble, decompile or in any way attempt to reverse engineer any software provided as part of the CIHI Files. NO WARRANTY AND NO LIABILITY The CIHI Files are licenced 'as-is,' and CIHI makes no representation or warranties whatsoever with respect to the CIHI Files, whether express or implied, in relation to the CIHI Files and expressly disclaims any implied warranty or merchantability or fitness for a particular purpose of the CIHI Files. The Canadian Institute for Health Information or any of its officials employees, agents, successors and Assigns shall not be liable for any errors or omissions in the CIHI Files and shall not, under any circumstances, be liable for any direct, indirect, special, incidental, consequential, or other loss injury, damage, however caused, that you may suffer at any time by reason of your possession, access to or use of the CIHI Files arising out of the exercise of your rights or the fulfilment of your obligations under this agreement. PUBLICATION BY THE LICENSEE In any publication of any information based on the CIHI Files, the Licensee shall use the following form of accreditation: \"Parts of this material are based on the Canadian Institute for Health Information Discharge Abstract Database Research Analytic Files (sampled from fiscal years 2009- 2010 and 2010-2011). However the analysis, conclusions, opinions and statements expressed herein are those of the author(s) and not those of the Canadian Institute for Health Information.\" CONDITION OF USE Statistics Canada may modify this agreement at any time with respect to the Licensee's right to use the CIHI Files and related documentation and such modifications shall be effective immediately upon posting of the modified agreement on the Statistics Canada Website. TERM This Agreement comes into force when signed by both Parties and shall continue in force until terminated in accordance herewith. TERMINATION Statistics Canada may, by providing ten days written notice to the Licensee, terminate this Agreement if the Licensee fails to comply with any of the terms of this Agreement and to remedy such breach within the notice period. In the event of termination, the Licensee must immediately return the CIHI Files and related documentation to Statistics Canada, or destroy them and certify this destruction in writing to Statistics Canada. Any notice to be given to Statistics Canada or the Licensee shall be in writing and sent by registered mail, electronic mail or facsimile. Sections 4, 6 and 8 hereof survive the termination of this Agreement pursuant to Section 11. AMENDMENT No amendment to this Agreement shall be valid unless it is reduced to writing and signed by the Parties hereto. ENTIRE AGREEMENT This Agreement constitutes the entire agreement between Statistics Canada and the Licensee with respect to the Licensee's right to use the CIHI Files and related documentation. APPROPRIATE LAW This Agreement shall be governed and construed in accordance with the laws of the province of Ontario and the laws of Canada applicable therein. ACCEPTANCE OF TERMS It is your responsibility to ensure that your use of the CIHI files complies with these terms. Any infringement of Statistics Canada's rights may result in legal action. Any use whatsoever of the CIHI files shall constitute your acceptance of the terms of this agreement. This agreement is effective as of the date and time you access the CIHI files and shall terminate automatically if you breach any of the terms of this agreement."
+  ],
+  "dct_spatial_sm": [
+    "Canada"
+  ],
+  "dct_subject_sm": [
+    "Social Sciences"
+  ],
+  "dct_title_s": "Discharge Abstract Database, 2011-2012 to 2012-2013 [Canada]: Clinical Detail File",
+  "gbl_mdModified_dt": "2023-10-03T19:00:07Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "713844e1-29b4-5d93-ac6c-56c7911e571a",
+  "pcdm_memberOf_sm": [
+    "Statistics Canada Data Liberation Initiative (DLI) Licensed Data"
+  ],
+  "schema_provider_s": "ODESI Dataverse"
+}

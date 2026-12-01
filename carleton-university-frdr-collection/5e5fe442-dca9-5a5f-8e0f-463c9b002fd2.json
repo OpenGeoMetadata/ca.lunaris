@@ -1,0 +1,52 @@
+{
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Crain, Alexander (Carleton University). ORCID: https://orcid.org/0000-0003-4961-8437",
+    "Ulrich, Steve (Carleton University, Carleton University). ORCID: https://orcid.org/0000-0001-7465-8786"
+  ],
+  "dct_description_sm": [
+    "The EVent-based Observation of Spacecraft (EVOS) dataset is designed to support research in event-based vision for autonomous on-orbit inspection and space debris removal. The dataset was collected at Carleton University using the Spacecraft Proximity Operations Testbed (SPOT). The data was captured using an IniVation DVXplorer Micro event camera mounted on a stationary chaser spacecraft platform which observes a moving target spacecraft. The observed target is covered in multi-layer insulation and is equipped with a solar panel and a docking cone. The dataset contains 15 unique experiments, each approximately 300 seconds long, featuring distinct trajectories under different lighting conditions. Time-synchronized ground-truth position and velocity data are provided via a PhaseSpace motion capture system with sub-millimeter accuracy."
+  ],
+  "dct_identifier_sm": [
+    "https://doi.org/10.20383/103.01538"
+  ],
+  "dct_issued_s": "2025-01-01",
+  "dct_publisher_sm": [
+    "Federated Research Data Repository / dépôt fédéré de données de recherche"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.20383/103.01538\"}",
+  "dct_rights_sm": [
+    "Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+  ],
+  "dct_spatial_sm": [
+    "Ottawa, Ontario, Canada"
+  ],
+  "dct_subject_sm": [
+    "spacecraft proximity operations testbed",
+    "Génie aérospatial",
+    "Aerospace engineering",
+    "3DOF motion",
+    "Mechanical engineering",
+    "EVOS dataset",
+    "ground truth data",
+    "Satellites, space vehicles and missiles design and testing",
+    "spacecraft proximity operations",
+    "spacecraft navigation",
+    "space robotics",
+    "neuromorphic vision",
+    "Génie mécanique",
+    "autonomous on-orbit servicing",
+    "event camera",
+    "space debris inspection",
+    "computer vision",
+    "Conception et mise à l'essai de satellites, d'astronefs et de missiles"
+  ],
+  "dct_title_s": "EVent-based Observation of Spacecraft (EVOS): A Neuromorphic Dataset for Spacecraft Proximity Operations",
+  "gbl_mdModified_dt": "2026-11-06T14:24:56Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "5e5fe442-dca9-5a5f-8e0f-463c9b002fd2",
+  "schema_provider_s": "Carleton University FRDR Collection"
+}

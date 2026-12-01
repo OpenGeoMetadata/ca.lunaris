@@ -1,0 +1,30 @@
+{
+  "dcat_bbox": "ENVELOPE(-73.19, -72.53, 46.92, 46.38)",
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Canadian Watershed Information Network (CanWIN)."
+  ],
+  "dct_description_sm": [
+    "Polyline layer of the road network drawn at the center of each lane on the territory of the city of Shawinigan.\n\n! [Shawinigan logo] (https://jmap.shawinigan.ca/doc/photos/LogoShawinigan.jpg)\n\n\n**Collection context**\n\n + Change maintenance plans:\n\n- Spreading/sandblasting\n\n- Snow removal\n\n- Pickup\n\n- Overnight parking\n\n- Sweeping\n\n+ Edit items (if required)\n\n- Sidewalks\n\n- Ground floor\n\n- Bicycle network\n\n- Intersections\n\n**Collection method**\n\n From Autocad digital files\n\n**Attributes**\n\n* _objectid_ (_OID_): \n\n* _id_troncon_ (_Integer_): Trunk ID\n\n* _st_length (shape) _ (_Double_): Length\n\n* _rue_toponymie_ (_String_): Street name\n\n* _partial_street_ (_String_): Partial street name\n\n* _rue_essentiel_ (_String_): Essential street name\n\n* _rue_minimum_ (_String_): Minimum street name\n\n* _rue_balance_ (_String_): Balance\n\n* _sector_ (_String_): Sector\n\n* _requete_for_jmap_ (_String_): Request for JMap\n\n* _a_ (_String_): To\n\n* _de_ (_String_): DE\n\n* _nocivicpairde_ (_String_): Civic number even Of\n\n* _nocivicpaira_ (_String_): Civic number equal to\n\n* _nocivicodde_ (_String_): Odd civic number Of\n\n* _nocivicoda_ (_String_): Civic number odd to\n\n* _nbre_voies_ (_smallInteger_): Number of channels\n\n* _unique_ (_String_): One-way\n\n* _owner_ (_String_): Owner\n\n* _functional classification_ (_String_): Functional classification\n\n* _typesurface_ (_String_): Surface type\n\n* _typestructure_ (_String_): Structure type\n\n* _bus_ (_String_): Bus\n\n* _trucking_ (_String_): Trucking\n\n* _area_m2_ (_Integrate_): Area\n\n* _width_m_ (_smallInteger_): Width\n\n* _drainage_ (_String_): Drainage\n\n* _coderives_ (_String_): Shore code\n\n* _rive1dlength_m_ (_smallInteger_): \n\n* _rive1slength_m_ (_smallInteger_): \n\n* _rive2dlength_m_ (_smallInteger_): \n\n* _rive2slength_m_ (_smallInteger_): \n\n* _rive1dmaterial_ (_String_): \n\n* _rive1smaterial_ (_String_): \n\n* _rive2dmaterial_ (_String_): \n\n* _rive2smaterial_ (_String_): \n\n* _rive1dtype_ (_String_): \n\n* _rive1stype_ (_String_): \n\n* _rive2dtype_ (_String_): \n\n* _rive2stype_ (_String_): \n\n* _vocation_ (_String_): Calling\n\n* _statusvaluation_ (_String_): Evaluation status\n\n* _annee_origine_ (_String_): Year of origin\n\n* _annee_reconstruction_ (_String_): Reconstruction year\n\n* _annee_resurfacage_ (_String_): Resurfacing year\n\n* _annee_pulveripavage_ (_String_): Year pulveripavage_\n\n* _annee_origine_estimee_ (_String_): Estimated year of origin\n\n* _annee_planagepavage_ (_smallInteger_): Planing/paving year\n\n* _responsible_pavage_ (_String_): Paving manager\n\n* _annee_1e_pavage_ (_String_): Year 1st paving\n\n* _notes_ (_String_): Notes\n\n* _speed_ (_smallInteger_): Speed\n\n* _hierarchical_level_ (_String_): Hierarchical level\n\n\nFor more information, consult the metadata on the Isogeo catalog (OpenCatalog link).**This third party metadata element was translated using an automated translation tool (Amazon Translate).**"
+  ],
+  "dct_identifier_sm": [
+    "https://canwin-datahub.ad.umanitoba.ca/data/dataset/f22e6c7a-783e-4607-824d-70c07dd64395"
+  ],
+  "dct_issued_s": "2025-10-23",
+  "dct_publisher_sm": [
+    "Canadian Watershed Information Network (CanWIN)"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://canwin-datahub.ad.umanitoba.ca/data/dataset/f22e6c7a-783e-4607-824d-70c07dd64395\"}",
+  "dct_rights_sm": [
+    "Creative Commons 4.0 Attribution (CC-BY) licence – Quebec https://www.donneesquebec.ca/fr/licence/"
+  ],
+  "dct_title_s": "Road network (center-line) - Ville de Shawinigan",
+  "gbl_mdModified_dt": "2026-11-04T18:34:20Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "f80a69c8-56b7-51ba-b934-d83d3c45fe96",
+  "locn_geometry": "ENVELOPE(-73.19, -72.53, 46.92, 46.38)",
+  "schema_provider_s": "Canadian Watershed Information Network (CanWIN)"
+}

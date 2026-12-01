@@ -1,0 +1,44 @@
+{
+  "dcat_keyword_sm": [
+    "Community Land Model"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Dutch, Victoria (Northumbria University). ORCID: https://orcid.org/0000-0002-4482-2853"
+  ],
+  "dct_description_sm": [
+    "This record is for the dataset \"V-Dutch/TVCSnowCLM: Paper Accepted! (Version v1)” at <a href= \"https://doi.org/10.5281/zenodo.7137729\">https://doi.org/10.5281/zenodo.7137729</a>\n<p><p> \n\nSnowpack microstructure controls the transfer of heat to, and the temperature of, the underlying soils. In situ measurements of snow and soil properties from four field campaigns during two different winters (March and November 2018, January and March 2019) were compared to an ensemble of CLM5.0 (Community Land Model) simulations, at Trail Valley Creek, Northwest Territories, Canada. Snow Micro Penetrometer profiles allowed snowpack density and thermal conductivity to be derived at higher vertical resolution (1.25 mm) and a larger sample size (n = 1050) compared to traditional snowpit observations (3 cm vertical resolution; n = 115). Comparing measurements with simulations shows CLM overestimated snow thermal conductivity by a factor of 3, leading to a cold bias in wintertime soil temperatures (RMSE = 5.8 ℃). Bias-correction of the simulated thermal conductivity (relative to field measurements) improved simulated soil temperatures (RMSE = 2.1 ℃). Multiple linear regression shows the required correction factor is strongly related to snow depth (R2 = 0.77, RMSE = 0.066) particularly early in the winter. The use of an alternative parameterization of snow thermal conductivity also improved simulations of wintertime soil temperatures (RMSE = 2.5 ℃). Furthermore, CLM simulations did not adequately represent the observed high proportions of depth hoar. Addressing uncertainty in simulated snow properties and the corresponding heat flux is important, as wintertime soil temperatures act as a control on subnivean soil respiration, and hence impact Arctic winter carbon fluxes and budgets.<p>\nThis dataset can be downloaded at <a href= \"https://doi.org/10.5281/zenodo.7137729\">https://doi.org/10.5281/zenodo.7137729</a>"
+  ],
+  "dct_identifier_sm": [
+    "717456_137_716466",
+    "https://doi.org/10.5683/SP3/4ZOZXW"
+  ],
+  "dct_issued_s": "2024-12-11",
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP3/4ZOZXW\"}",
+  "dct_rights_sm": [
+    "CC0 1.0"
+  ],
+  "dct_spatial_sm": [
+    "Northwest Territory, Canada"
+  ],
+  "dct_subject_sm": [
+    "Earth and Environmental Sciences"
+  ],
+  "dct_title_s": "Trail Valley Creek Snow Community Land Model 5.0 (TVCSnowCLM)",
+  "gbl_mdModified_dt": "2024-12-11T19:09:43Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "2aa88f4e-97d2-5682-bd3f-0711455f6a75",
+  "pcdm_memberOf_sm": [
+    "Wilfrid Laurier University Library Research Data Repository Dataverse // LaurierGWFO"
+  ],
+  "schema_provider_s": "Wilfrid Laurier University Dataverse"
+}

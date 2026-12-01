@@ -1,0 +1,45 @@
+{
+  "dcat_bbox": "ENVELOPE(-74.0, -73.46, 45.72, 45.36)",
+  "dcat_keyword_sm": [
+    "Géobase",
+    "SIRR",
+    "Information gouvernementale",
+    "Réseau routier",
+    "PoleARTM",
+    "Tronçon",
+    "Historique"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "Service des infrastructures du réseau routier - Division de la géomatique."
+  ],
+  "dct_description_sm": [
+    "The geobase is the spatial representation of the road network in the form of a filamentary network composed of lines called sections. \n\nThe update operations are recorded in a log with the identifiers of the sections, the dates and types of the operations, and the version numbers. \n\nThe geometry of the edges affected by the update operations is not recorded in the log and as a result **_this data set does not contain geospatial information_**.\n\nOnly operations performed after **_25 October 2017_**, starting with version **_618_**, are included in the __Géobase - section management__ data set.\n\nRelated data sets:\n\n- [Geobase - road network] (http://donnees.montreal.ca/dataset/geobase)\n\n- [Geobase double - street sides of the road network] (http://donnees.montreal.ca/dataset/geobase-double)\n\n- [Geobase - poles] (http://donnees.montreal.ca/dataset/geobase-pole)\n\n- [Geobase - destroyed sections] (http://donnees.montreal.ca/dataset/geobase-troncon-detruit)\n\n- [Geobase - nodes] (http://donnees.montreal.ca/dataset/geobase-noeud)\n\n __Warnings__\n\n- The data disseminated (Géobase - section management) must be used in accordance with the City of Montreal's open data policy and license.\n\n- The data disseminated (Géobase - section management) are those that are in our possession and are not necessarily up to date throughout the country.\n\n- The data disseminated (Géobase - section management) is provided for information purposes only and should not be used for the purposes of designing or carrying out the work, nor for the purpose of locating assets.\n\n- The City of Montreal and the Geomatics Division cannot be held responsible for the inaccuracies or inaccuracies of the data disseminated (Géobase - section management).**This third party metadata element was translated using an automated translation tool (Amazon Translate).**",
+    "La géobase est la représentation spatiale du réseau routier sous la forme d'un réseau filamentaire composé de lignes nommées tronçons. \n\nLes opérations de mise à jour sont enregistrées dans un journal avec les identifiants des tronçons, les dates et les types des opérations, les numéros de versions. \n\nLa géométrie des tronçons affectés par les opérations de mise à jour n'est pas enregistrée dans le journal et en conséquence **_cet ensemble de données ne contient pas de l'information géospatiale_**.\n\nSeulement les opérations effectuées après le **_25 octobre 2017_**, à partir de la version **_618_**, sont inclues dans l'ensemble de données __Géobase - gestion tronçons__.\n\nEnsembles de données connexes:\n\n- [Géobase - réseau routier](http://donnees.montreal.ca/dataset/geobase)\n\n- [Géobase double - côtés de rue du réseau routier](http://donnees.montreal.ca/dataset/geobase-double)\n\n- [Géobase - pôles](http://donnees.montreal.ca/dataset/geobase-pole)\n\n- [Géobase - tronçons détruits](http://donnees.montreal.ca/dataset/geobase-troncon-detruit)\n\n- [Géobase - noeuds](http://donnees.montreal.ca/dataset/geobase-noeud)\n\n __Avertissements__\n\n- Les données diffusées (Géobase - gestion tronçons) doivent être utilisées en respectant la politique et la licence en matière de données ouvertes de la Ville de Montréal.\n\n- Les données diffusées (Géobase - gestion tronçons) sont celles qui se trouvent en notre possession et ne sont pas nécessairement à jour sur l'ensemble du territoire.\n\n- Les données diffusées (Géobase - gestion tronçons) sont fournies seulement à titre indicatif et ne devraient pas être utilisées aux fins de conception ou réalisation des travaux, ni aux fins de localisation des actifs.\n\n- La Ville de Montréal et la Division de la géomatique ne pourront pas être tenues responsables des imprécisions ou inexactitudes des données diffusées (Géobase - gestion tronçons)."
+  ],
+  "dct_identifier_sm": [
+    "https://open.canada.ca/data/en/dataset/72928aba-53aa-4480-98ca-9a430ba331d8"
+  ],
+  "dct_issued_s": "2019-03-29",
+  "dct_publisher_sm": [
+    "Government and Municipalities of Québec | Gouvernement et municipalités du Québec"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://open.canada.ca/data/en/dataset/72928aba-53aa-4480-98ca-9a430ba331d8\"}",
+  "dct_rights_sm": [
+    "Creative Commons 4.0 Attribution (CC-BY) licence – Quebec https://www.donneesquebec.ca/fr/licence/"
+  ],
+  "dct_subject_sm": [
+    "form_descriptors",
+    "nature_and_environment",
+    "science_and_technology"
+  ],
+  "dct_title_s": "Géobase - gestion tronçons",
+  "gbl_mdModified_dt": "2026-11-25T19:05:47Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "da8aecdd-b4a2-5fa1-a901-60c21ed8eff2",
+  "locn_geometry": "ENVELOPE(-74.0, -73.46, 45.72, 45.36)",
+  "schema_provider_s": "Open Data Canada"
+}

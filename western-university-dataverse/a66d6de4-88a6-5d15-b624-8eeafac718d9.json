@@ -1,0 +1,50 @@
+{
+  "dcat_bbox": "ENVELOPE(-141.018073, -52.619409, 83.135502, 41.681436)",
+  "dcat_keyword_sm": [
+    "Geographic lineage",
+    "CSV",
+    "Concordance",
+    "Census Subdivision (CSD)",
+    "Census"
+  ],
+  "dct_accessRights_s": "Public",
+  "dct_creator_sm": [
+    "UNI-CEN Project (Western University)."
+  ],
+  "dct_description_sm": [
+    "The UNI-CEN Geographic Lineage Concordance links census subdivisions (CSD) across census years 1851-2021. The concordance file assigns each unit-year a lineage identifier (geouid) with its predecessor and successor; the events file records renames, splits, amalgamations, absorptions and redraws, with area shares where boundaries exist. Unit identifiers (geosid) join to the UNI-CEN Standardized Census Data Tables and Digital Boundary Files.<br><br>Documentation: <a href=\"https://borealisdata.ca/dataverse/unicen_docs\">https://borealisdata.ca/dataverse/unicen_docs</a>. Project: <a href=\"https://observatory.uwo.ca/unicen\">https://observatory.uwo.ca/unicen</a>."
+  ],
+  "dct_identifier_sm": [
+    "1280819_201809_290067_1280813",
+    "https://doi.org/10.5683/SP4/EDBMKA"
+  ],
+  "dct_issued_s": "2026-11-19",
+  "dct_language_sm": [
+    "eng"
+  ],
+  "dct_publisher_sm": [
+    "Borealis"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.5683/SP4/EDBMKA\"}",
+  "dct_rights_sm": [
+    "CC-BY 4.0"
+  ],
+  "dct_spatial_sm": [
+    "Canada"
+  ],
+  "dct_subject_sm": [
+    "Social Sciences"
+  ],
+  "dct_title_s": "UNI-CEN Geographic Lineage Concordance - Census Subdivision (CSD) - 1851-2021",
+  "gbl_mdModified_dt": "2026-11-19T14:32:26Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "a66d6de4-88a6-5d15-b624-8eeafac718d9",
+  "locn_geometry": "ENVELOPE(-141.018073, -52.619409, 83.135502, 41.681436)",
+  "pcdm_memberOf_sm": [
+    "Network for Economic and Social Trends (NEST) Dataverse // UNI-CEN: Unified Infrastructure for Canadian Census Research // UNI-CEN Ancillary Data"
+  ],
+  "schema_provider_s": "Western University Dataverse"
+}

@@ -1,0 +1,76 @@
+{
+  "dcat_bbox": "ENVELOPE(-129.2435547, 0.0, 50.29068115, 0.0)",
+  "dct_accessRights_s": "Restricted",
+  "dct_creator_sm": [
+    "Riedel, Michael (GEOMAR - Helmholtz Centre for Ocean Research Kiel). ORCID: https://orcid.org/0000-0001-5729-4482",
+    "Klaucke, Ingo (GEOMAR - Helmholtz Centre for Ocean Research Kiel). ORCID: https://orcid.org/0000-0002-2631-6615",
+    "Douglas, Karen Louise (Geological Survey of Canada).",
+    "Kehew, Jessie (University of Ottawa).",
+    "Schumacher, Mia (GEOMAR - Helmholtz Centre for Ocean Research Kiel). ORCID: https://orcid.org/0009-0007-5920-0719"
+  ],
+  "dct_description_sm": [
+    "Raw multibeam bathymetry data were collected aboard RV SONNE during cruise SO294 using a Kongsberg EM 122 multibeam echosounder. The expedition took place during 13.09. 2022 – 27.10. 2022 from Vancouver (Canada) – Port Hueneme (USA) in the central Pacific Ocean. The main objective of SO294 was designated towards the project CLOCKS: \"Northern Cascadia: Extent of locked zone, prism deformation, slip-to-toe, and the edge of subduction\". A secondary user project was added to SO294 to utilise the opportunity provided by the vessel operating off the West Coast of Canada. This project is a collaborative study between GEOMAR and Ocean Networks Canada (ONC) on potential CO2 storage in marine basalt complexes called CASCADIA CO2 (CCO2). Data were recorded within the Canadian EEZ. Sound velocity profiles (SVP) were applied on the data for calibration. Please see environmental data and the cruise report for details. The data are unprocessed and can therefore contain incorrect depth measurements (artifacts) if not further processed. Note that refraction errors may occur when no proper SVP is applied. Acquisition and provision of the data are part of the DAM Underway Project and published according to the FAIR principles.",
+    "These data should not be used for navigational purposes."
+  ],
+  "dct_identifier_sm": [
+    "10.1594/pangaea.965800",
+    "https://doi.org/10.1594/pangaea.965800"
+  ],
+  "dct_issued_s": "2024-11-28",
+  "dct_publisher_sm": [
+    "PANGAEA"
+  ],
+  "dct_references_s": "{\"http://schema.org/url\": \"https://doi.org/10.1594/pangaea.965800\"}",
+  "dct_subject_sm": [
+    "Stop of data file recording, longitude",
+    "Stop of data file, depth",
+    "Stop of data file recording, date/time",
+    "Kongsberg datagram raw file name",
+    "Release",
+    "Ship speed",
+    "Comment",
+    "Extracted from file",
+    "Binary Object (Media Type)",
+    "KONGSBERG EM122",
+    "Start of data file recording, date/time",
+    "DAM Underway Research Data (DAM_Underway)",
+    "Extracted with MB-System",
+    "raw data",
+    "Stop of data file, heading",
+    "Start of data file, depth",
+    "Binary Object",
+    "Stop of data file recording, latitude",
+    "DAM",
+    "Start of data file recording, latitude",
+    "Start of data file recording, longitude",
+    "File content",
+    "Multibeam",
+    "ELEVATION",
+    "SO294",
+    "Ocean bottom seismometer",
+    "Data file recording duration",
+    "DataHub Earth and Environment of the Helmholtz Association (DataHub)",
+    "Binary Object (File Size)",
+    "Number of pings",
+    "CTD/Rosette",
+    "DATE/TIME",
+    "Start of data file, heading",
+    "Bathymetry",
+    "Gravity corer",
+    "Data file recording distance",
+    "Sonne_2",
+    "EM122",
+    "LATITUDE",
+    "LONGITUDE",
+    "Event label"
+  ],
+  "dct_title_s": "Multibeam bathymetry raw data (Kongsberg EM 122 entire dataset) of RV SONNE during cruise SO294",
+  "gbl_mdModified_dt": "2025-12-12T03:19:53Z",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "id": "afe9162d-e47b-5f24-9d13-2f97b012c1d6",
+  "locn_geometry": "ENVELOPE(-129.2435547, 0.0, 50.29068115, 0.0)",
+  "schema_provider_s": "PANGAEA"
+}
